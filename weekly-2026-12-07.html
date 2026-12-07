@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>豆豆龙周报 · 2026-12-07</title>
+<title>交易制度 · 美股 23/5 正式启动｜豆豆龙周报 2026-12-07</title>
+<meta name="description" content="本周最重的一件事是「交易的时钟变了」：12-07 上午 10 点，纳斯达克、NYSE Arca、Cboe 旗下 EDGX、MEMX 与 24X 五家美股交易所正式启动每周 5 天、每天 23 小时的「23/5」交易制度，全天只保留 20:00—21:00 一小时休市窗口，新增夜盘时段（美东 21:0">
+<meta name="keywords" content="交易制度, 美股 23/5 正式启动">
 <style>
 body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
 h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
@@ -221,7 +223,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| <code>原始素材/daily-news-push/</code> 时间戳命名件 | 14 | 5,524 | 推送链哨兵 ×12（2,352）+ SuperAgent 观察期体检 ×1（1,380）+ Hunter 取证新文 ×1（1,792） |</p>
 <p>| <strong>合计</strong> | <strong>46 份</strong> | <strong>245,034</strong> | 另有 <code>daily-brief/README.md</code> 索引更新 |</p>
 <p><strong>素材内容来源</strong>：每日早报（宏观数据 / 政策与央行 / 市场表现 / 要闻速览 Top 10 / 今日点评）、36 氪科技速览早报与快讯、GitHub 热榜（日榜 + 增速榜 + 具身/触觉专题）、韭研公社当日热帖（盘面速览 / 个股研究 / 题材行业 / 资讯荟萃 / 盘中信息差速览）、财联社、东方财富、证券时报、澎湃新闻、路透社、界面新闻、第一财经、新华社、央视新闻、cninfo。</p>
-<p><strong>运行数据源</strong>：<code>~/.hermes/profiles/writer/cron/executions.db</code>（执行记录）、<code>~/.hermes/profiles/writer/cron/deliveries.db</code>（投递记录）、<code>~/.hermes/profiles/writer/cron/jobs.json</code>（任务配置）、<code>~/.hermes/profiles/writer/state/</code>（任务状态文件）。</p>
+<p><strong>运行数据源</strong>：<code>本机配置文件 executions.db</code>（执行记录）、<code>本机配置文件 deliveries.db</code>（投递记录）、<code>本机配置文件 jobs.json</code>（任务配置）、<code>本机运行目录</code>（任务状态文件）。</p>
 <hr>
 <h2>链路诊断（本窗口）</h2>
 <h3>✅ 健康项</h3>
@@ -238,7 +240,7 @@ nav a { color: #0A2540; text-decoration: none }
 </ul>
 <p>  → <strong>修法方向（承前几个窗口，本次已拿到完整证据）</strong>：<strong>把「发现 N 个失败任务」用 exit 0 + 正文表达，把 exit code 专门留给「告警脚本自身跑不起来」。</strong> 12-07 08:00 之后 <code>7bdafa336586</code> 已恢复，该告警任务在 12-08 08:00 运行时应当自然归零 —— <strong>本窗口未改动任何 cron 配置</strong>（按约定只记录不修复）。</p>
 <ul>
-<li>🔴 <strong><code>7bdafa336586</code> 连续 17 次失败的根因（本窗口查明，与前两个窗口的推断不同）</strong>：此前记录为「<code>-c</code> 内联脚本第 16 行 Traceback → 纯脚本语法/运行期错误 → 修法是落成 .py 文件执行」。<strong>本次调取完整 traceback 后修正：脚本本身没问题，<code>lan_scan.py</code> 第 110 行 <code>save_state(scan_ips)</code> 调用第 28 行 <code>open(STATE_FILE, "w")</code> 时抛出 <code>PermissionError: [Errno 13] Permission denied: '/home/semperaug/.hermes/profiles/writer/state/lan_scan_state.json'</code></strong> —— <strong>是状态文件写权限问题，不是脚本问题</strong>。该文件当前属主已是 <code>semperaug:semperaug</code>、权限 <code>-rw-rw-r--</code>、21:35 正常重写，<strong>说明 12-07 08:41 前后有一次属主/权限修复</strong>（同一时段 <code>state/asset-snapshots/</code> 目录于 08:42 创建），<strong>此后 18 轮全绿，问题已闭环。</strong></li>
+<li>🔴 <strong><code>7bdafa336586</code> 连续 17 次失败的根因（本窗口查明，与前两个窗口的推断不同）</strong>：此前记录为「<code>-c</code> 内联脚本第 16 行 Traceback → 纯脚本语法/运行期错误 → 修法是落成 .py 文件执行」。<strong>本次调取完整 traceback 后修正：脚本本身没问题，<code>lan_scan.py</code> 第 110 行 <code>save_state(scan_ips)</code> 调用第 28 行 <code>open(STATE_FILE, "w")</code> 时抛出 <code>PermissionError: [Errno 13] Permission denied: '本机配置文件 lan_scan_state.json'</code></strong> —— <strong>是状态文件写权限问题，不是脚本问题</strong>。该文件当前属主已是 <code>semperaug:semperaug</code>、权限 <code>-rw-rw-r--</code>、21:35 正常重写，<strong>说明 12-07 08:41 前后有一次属主/权限修复</strong>（同一时段 <code>state/asset-snapshots/</code> 目录于 08:42 创建），<strong>此后 18 轮全绿，问题已闭环。</strong></li>
 <li>🔴 <strong><code>ea2aa4805ecc</code> EigenFlux 收件箱本窗口 2 次 failed</strong> —— 12-06 13:04 <code>cron fire ownership was lost</code>、12-06 17:53 与 12-07 15:46 <code>Response remained truncated after 4 continuation attempts</code>。<strong>属框架/模型侧质量，非采集断链</strong>；该任务 12-07 当日另有 38 次 completed。</li>
 <li>🔴 <strong><code>2b67862aebb8</code> 连续第 3 天 failed（12-06 / 12-07）</strong>，<strong>failure_streak = 2</strong>，根因同上（自我放大回路）。</li>
 </ul>

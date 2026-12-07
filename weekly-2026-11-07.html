@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>豆豆龙周报 · 2026-11-07</title>
+<title>主线 ⑥ 链路诊断｜豆豆龙周报 2026-11-07</title>
+<meta name="description" content="11-07 是&quot;泡沫成因被钉死、但采集链路先崩&quot;的一天——宏观侧：10 月美国非农新增 +16.5 万人远超预期 +6.5 万人（道琼斯口径）、前值 +2.9 万，">
+<meta name="keywords" content="主线 ⑥ 链路诊断">
 <style>
 body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
 h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
@@ -132,7 +134,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>核心论点</strong>：<strong>本窗口最重要的发现不是任何一条新闻，而是素材生产链在 11-07 整体失败。</strong> 必须与上一窗口已经定案的 <code>KEEPALIVE_INEFFECTIVE</code> 严格区分：<strong>上一窗口的问题是"出站保活无效、推送因入站会话空闲而失败"（推不出去）；本窗口的问题是"网络中断导致任务本身跑不起来"（连采集都没发生）。两者在同一天上叠加，但机理与修法完全不同。</strong></p>
 <p><strong>证据一：6 个 agent 型任务全部以同一个错误失败。</strong> 11-07 cron 输出存档：<code>f0c7de023e77</code>（主推送，2134 B）、<code>b40fc09f48b8</code>（每日十大热点汇编，2848 B）、<code>85bab5f7e08a</code>（36氪，2078 B）、<code>68f676cab791</code>（GitHub 热榜，2407 B）、<code>30fcd05af8da</code>（上海天气，2120 B）、<code>c29f80fe0f7f</code>（宏观早报，4345 B）、<code>edeedc6bbb9e</code>（cron 体检，2409 B）——<strong>全部在 <code>2026-11-07 20:29:47</code> 这一秒被统一回收，错误为 <code>RuntimeError: Operation interrupted: waiting for model response (26900.4~26900.8s elapsed)</code>，来源 <code>cron/scheduler.py:2068</code> <code>_final_response_from_result</code>。</strong></p>
 <p><strong>证据二：26900 秒这个数字本身就是诊断。</strong> 26900 秒 ≈ 7 小时 28 分钟。<strong>这些任务本应在 06:50 / 07:30 / 08:30 / 09:31 / 11:00 执行，它们的文件时间戳却统一是 20:29:47</strong> ——<strong>这意味着任务在预定时间被触发后，模型请求发出去了，但响应永远没回来，调度器等满约 7.5 小时后统一标记失败。</strong> 配合证据三，可以完整还原当天的时间线。</p>
-<p><strong>证据三：本机实测证实是网络中断。</strong> 本次运行（22:00）实测：<code>www.baidu.com</code> 返回 <strong>200</strong>（DNS 正常解析到 36.152.44.132/93）；<code>api.anthropic.com</code> 报 <strong><code>curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading</code></strong>。<strong>百度能通、上游 API 的 TLS 握手被中断——这正是"web_search 那一步能过、模型响应那一步过不去"的完美复现。</strong> 更直接的证据来自微信 token 保活脚本 <code>2587c202fe16</code>（13:01:34 执行，no_agent 模式，不依赖模型）：<strong>脚本以 <code>socket.gaierror: [Errno -3] Temporary failure in name resolution</code> 失败</strong>，堆栈指向 <code>aiohttp/connector.py:1592 _create_direct_connection</code> → <code>getaddrinfo</code> → <code>weixin_keepalive.py:245 check_session</code>。<strong>一个完全不经过 LLM 的纯脚本任务也在同一个时段死于 DNS 解析失败——这就排除了"模型/API 额度问题"，把原因锁定在网络层。</strong></p>
+<p><strong>证据三：本机实测证实是网络中断。</strong> 本次运行（22:00）实测：<code>www.baidu.com</code> 返回 <strong>200</strong>（DNS 正常解析到 内网地址/93）；<code>api.anthropic.com</code> 报 <strong><code>curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading</code></strong>。<strong>百度能通、上游 API 的 TLS 握手被中断——这正是"web_search 那一步能过、模型响应那一步过不去"的完美复现。</strong> 更直接的证据来自微信 token 保活脚本 <code>2587c202fe16</code>（13:01:34 执行，no_agent 模式，不依赖模型）：<strong>脚本以 <code>socket.gaierror: [Errno -3] Temporary failure in name resolution</code> 失败</strong>，堆栈指向 <code>aiohttp/connector.py:1592 _create_direct_connection</code> → <code>getaddrinfo</code> → <code>weixin_keepalive.py:245 check_session</code>。<strong>一个完全不经过 LLM 的纯脚本任务也在同一个时段死于 DNS 解析失败——这就排除了"模型/API 额度问题"，把原因锁定在网络层。</strong></p>
 <p><strong>证据四：唯一成功的任务是那个不依赖 web_search 的。</strong> <code>c29f80fe0f7f</code>（宏观早报）在 <strong>00:37:22</strong> 就成功产出了 16033 B / 6208 字符的完整早报并在 00:39:32 又跑了一次，随后在 20:29:47 那次统一回收时被标记为 FAILED。<strong>注意：00:37 是 11-07 凌晨，网络中断尚未发生；06:50 之后中断开始，所有需要 web_search + 模型响应的任务全部挂死。</strong> 这条时间线把因果关系钉死了。</p>
 <p><strong>证据五：素材落盘的三条链路同时断。</strong> <code>daily-brief/2026-11-07.md</code> <strong>未生成</strong>（<code>ls</code> 确认目录最新只到 11-06）；<code>daily-news-push/</code> 目录仍只有 4 份历史文件（10-26 / 10-30 / 11-02 / 11-04），<strong>连续第 7 次未落盘</strong>；36氪（2078 B）、GitHub 热榜（2407 B）、上海天气（2120 B）三任务<strong>仅存于 cron 输出存档且内容为错误堆栈</strong>，无实际内容可补录。</p>
 <p><strong>证据六：推送侧的好消息与坏消息。</strong> <code>deliveries.db</code> 实测：11-07 00:00:30、00:01:28、00:37:22、00:39:32 四条<strong>均 <code>status='delivered'</code>、<code>error=None</code></strong>（其中两条 <code>for_failure=1</code>，是失败重试兜底路径）；20:29:49-20:32:49 三条<strong>也是 <code>delivered</code></strong>。<strong>对比 11-02 与 11-04 的 <code>failed</code>（<code>iLink sendmessage session not ready: ret=-2 ... the user must send the bot a message first</code>），11-07 的推送侧完全健康——这直接验证了上一窗口的结论：</strong>入站会话只要在 30 小时内有消息刷新就会持续健康，与出站网络无关；而 11-07 入站显然是活跃的（00:00-00:39 连续四条 delivered 说明有入站流量在刷新 token）。**</p>
@@ -141,7 +143,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>关键节点</strong>：</p>
 <ul>
 <li><strong>11-07</strong> <strong>6 个 agent 型 cron 任务在 20:29:47 统一失败：<code>RuntimeError: Operation interrupted: waiting for model response (26900.4~26900.8s elapsed)</code>（<code>cron/scheduler.py:2068</code>）</strong></li>
-<li><strong>11-07</strong> <strong>实测网络状态：<code>www.baidu.com</code> 200（DNS 正常，36.152.44.132/93）；<code>api.anthropic.com</code> TLS <code>unexpected eof while reading</code>（curl 35）</strong></li>
+<li><strong>11-07</strong> <strong>实测网络状态：<code>www.baidu.com</code> 200（DNS 正常，内网地址/93）；<code>api.anthropic.com</code> TLS <code>unexpected eof while reading</code>（curl 35）</strong></li>
 <li><strong>11-07</strong> <strong>纯脚本任务 <code>2587c202fe16</code>（微信 token 保活，13:01:34，no_agent 不经 LLM）同样失败：<code>socket.gaierror: [Errno -3] Temporary failure in name resolution</code>（<code>weixin_keepalive.py:245</code> → <code>aiohttp/connector.py:1592</code>）—— 排除模型/API 额度问题，锁定网络层</strong></li>
 <li><strong>11-07</strong> <strong>唯一成功产出：<code>c29f80fe0f7f</code> 宏观经济早报，00:37:22 运行，16033 B / 6208 字符，delivered（00:39:32 二次运行亦 delivered）</strong></li>
 <li><strong>11-07</strong> <strong>推送侧健康：<code>deliveries.db</code> 11-07 共 7 条记录（00:00:30 / 00:01:28 / 00:37:22 / 00:39:32 / 20:29:49 / 20:31:49 / 20:32:49）全部 <code>delivered</code>、<code>error=None</code>；无 <code>failed</code> 记录——印证 KEEPALIVE_INEFFECTIVE 结论（入站活跃则会话持续健康）</strong></li>
@@ -202,7 +204,7 @@ nav a { color: #0A2540; text-decoration: none }
 </ul>
 <hr>
 <h2>📚 数据源</h2>
-<h3>原始素材（<code>~/openclaw-kb/原始素材/</code>，最近 7 天新增 <strong>6 份</strong> / 56571 字节 / 62 条）</h3>
+<h3>原始素材（<code>知识库目录</code>，最近 7 天新增 <strong>6 份</strong> / 56571 字节 / 62 条）</h3>
 <p>| 日期 | 文件 | 字节 | 条数 | 备注 |</p>
 <p>|------|------|------|------|------|</p>
 <p>| 11-06 | <code>daily-brief/2026-11-06.md</code> | 8463 | 12 | 四段式结构（科技·AI 5 / 财经·宏观 4 / 社会·时政 3 + 3 段点评） |</p>
@@ -214,9 +216,9 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| <strong>11-07</strong> | <strong>—</strong> | <strong>—</strong> | <strong>—</strong> | ⚠️ <strong>文件未生成</strong>（采集任务失败，见主线⑥） |</p>
 <p><strong>合计：6 份 / 56571 字节 / 62 条</strong>（覆盖 6/7 天）</p>
 <h3>daily-news-push 归档（窗口内实际存在 <strong>0 份</strong> 新增）</h3>
-<p><code>~/openclaw-kb/原始素材/daily-news-push/</code> 目录当前仍仅有 4 份历史文件：<strong>10-26（5157 B）、10-30（10652 B）、11-02（5461 B）、11-04（5726 B）</strong>。</p>
+<p><code>知识库目录</code> 目录当前仍仅有 4 份历史文件：<strong>10-26（5157 B）、10-30（10652 B）、11-02（5461 B）、11-04（5726 B）</strong>。</p>
 <p><strong>本窗口（11-01 → 11-07）该目录新增 0 份</strong>，且 11-07 因任务失败连"推送成功却未落盘"都没走到。<strong>连续第 7 次未落盘。</strong></p>
-<h3>cron 输出存档补录（<code>~/.hermes/profiles/writer/cron/output/</code>）</h3>
+<h3>cron 输出存档补录（<code>本机运行目录</code>）</h3>
 <p><strong>✅ 有效内容 1 份 / 16033 字节</strong></p>
 <p>| Job ID | 文件 | 字节 | 内容 |</p>
 <p>|--------|------|------|------|</p>
@@ -283,10 +285,10 @@ nav a { color: #0A2540; text-decoration: none }
 <hr>
 <h2>📌 附：本次执行自检</h2>
 <ul>
-<li>✅ <strong>强制顺序 (1)</strong>：weekly 文件已生成 —— <code>~/openclaw-kb/编译产物/ai-trends/weekly-2026-11-07.md</code></li>
-<li>✅ <strong>强制顺序 (2)</strong>：<code>~/openclaw-kb/编译产物/ai-trends/README.md</code> 索引已在 11 月表追加 11-07 行（+ 11-07_beta1.0 副本行）</li>
-<li>⚠️ <strong>强制顺序 (3)</strong>：<code>~/openclaw-kb/原始素材/daily-brief/2026-11-07.md</code> <strong>不存在</strong>（采集任务 06:50 起因网络中断全挂，未生成）→ 按任务约定"存在则追加一行"，本轮<strong>不追加</strong> <code>daily-brief/README.md</code> 索引行。<strong>这是本日唯一的索引未更新项，原因是素材不存在而非执行遗漏。</strong></li>
-<li>✅ <strong>数据范围</strong>：读 <code>~/openclaw-kb/原始素材/</code> 最近 7 天新增 .md —— 11-01 → 11-06 共 6 份 daily-brief（56571 B / 62 条）+ <code>daily-news-push/</code> 全目录扫描（窗口内 0 新增）+ cron 输出存档扫描（11-07 全部 12 个 job 目录，1 份有效内容 + 6 份失败存档）</li>
+<li>✅ <strong>强制顺序 (1)</strong>：weekly 文件已生成 —— <code>知识库目录</code></li>
+<li>✅ <strong>强制顺序 (2)</strong>：<code>知识库目录</code> 索引已在 11 月表追加 11-07 行（+ 11-07_beta1.0 副本行）</li>
+<li>⚠️ <strong>强制顺序 (3)</strong>：<code>知识库存档 2026-11-07.md</code> <strong>不存在</strong>（采集任务 06:50 起因网络中断全挂，未生成）→ 按任务约定"存在则追加一行"，本轮<strong>不追加</strong> <code>daily-brief/README.md</code> 索引行。<strong>这是本日唯一的索引未更新项，原因是素材不存在而非执行遗漏。</strong></li>
+<li>✅ <strong>数据范围</strong>：读 <code>知识库目录</code> 最近 7 天新增 .md —— 11-01 → 11-06 共 6 份 daily-brief（56571 B / 62 条）+ <code>daily-news-push/</code> 全目录扫描（窗口内 0 新增）+ cron 输出存档扫描（11-07 全部 12 个 job 目录，1 份有效内容 + 6 份失败存档）</li>
 <li>✅ <strong>无新增时也产出</strong>：本窗口素材部分充足（7 份 / 72369 B，含 1 份 16033 B 的完整宏观早报），<strong>非"无新增"状态报告</strong></li>
 <li>✅ <strong>版本化约定</strong>：原文件 <code>weekly-2026-11-07.md</code> 为主本，另存 <code>weekly-2026-11-07_beta1.0.md</code> 版本化副本，不覆盖任何既有文件</li>
 <li>✅ <strong>deliver: local</strong>：本任务不推送微信，仅写文件 + 回报</li>

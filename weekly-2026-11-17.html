@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>豆豆龙周报 · 2026-11-17</title>
+<title>从治理危机到算力叙事被下调｜豆豆龙周报 2026-11-17</title>
+<meta name="description" content="AI 交易的本窗口主题从「治理危机的定价」走到「算力叙事本身被下调」——SemiAnalysis 11-13 把 2028 年全球 AI 加速器资本开支预测从 1.054 万亿美元砍到 7580 亿美元（-28%）、英伟达 2027—2030 年出货预测分别下调 22%/39%/56%/66%，">
+<meta name="keywords" content="算力, Anthropic">
 <style>
 body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
 h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
@@ -78,7 +80,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>  - <strong>llama-modchip</strong>（HN 487 分/200+ 评论）：把 DeepSeek-V4-Flash 284B 从 76.87GiB 压到 <strong>56.56GiB</strong>，宣称 64GB 内存零显卡、解码 9.06–14.7 tok/s。<strong>争议极大且至今没翻案</strong>：26 条 issue 与 24 行榜单<strong>没有一条是作者以外的第三方跑通 284B 本身</strong>；14.7 tok/s 是投机解码、裸解码 9.06；44.36 tok/s prefill 是<strong>热缓存</strong>数据（403 个 KV token 里 339 个已缓存），冷启动基线 25.05；自评「100/100 质量无损」给基线模型也是满分——<strong>这是一个区分不出差别的测试</strong>；「lossless」只对比同一份 1.71-bit 文件打补丁前后，<strong>从未与全精度模型对比</strong>；量化文件用了私有 tensor 类型，<strong>原版 llama.cpp / Ollama / LM Studio 直接报 unknown tensor type</strong>；有评论者直称 "AI-generated slop"，四个贡献者里包含 Claude。</p>
 <p>  - <strong>smolmaxxing</strong>（HN 482 分/180 评论，<strong>本窗口最扎实的一个</strong>）：全部是 llama.cpp 的 patch，<strong>所有数字都是在自己设备上实测的</strong>——小米电视盒子 S3（Amlogic S7D / 1.9GB RAM / 可用约 1GB）跑 Ling-mini-2.0 16B MoE <strong>5.1 tok/s</strong>、Qwen3.5-2B 7.7 tok/s；2013 款 iPad Air（A7 双核 / 1GB RAM / 越狱 iOS 12.5.7）跑 Bonsai-1.7B 1-bit <strong>24–26 tok/s</strong>、16B MoE 2.6–4.5 tok/s；一加 Nord CE 2 上 80B MoE 2.6–3.1 tok/s。技术手段：1-bit 查表内核、裁剪 LM head（省 0.2–0.5GB，代价约 1% 英文 token）、<strong>MoE 专家分页器</strong>（flash 命中率从 13% 压到 2%）、权重流式加载 278MB/s。文档 53 组实验逐条记录，含「2-bit 专家在 250–300 字后开始循环」这类失败模式。<strong>与 llama-modchip 的关键差别：每条数据可追溯到具体设备、具体实验编号，并公开「哪一步失败了」。</strong></p>
 <p>  - <strong>uBlock Origin 通用 XSS（GHSA-cmqw-9r2w-6wv2，High）</strong>：本质是<strong>扩展的信任边界设计错误</strong>——Firefox MV2 版元素拾取器通过 <code>moz-extension://.../web_accessible_resources/epicker-ui.html</code> 暴露给网页，<code>postMessage</code> 监听器<strong>只检查消息类型、不校验来源、无密钥</strong>；UUID 本身会泄露（uBO 自带规则发起 <code>moz-extension://</code> XHR，页面 hook <code>XMLHttpRequest.prototype.open</code> 即可读出）；最后一步是<strong>换行符注入</strong>（<code>opt</code> 字段传入 <code>"image\ngoogle.com##+js(trusted-rpnt, script, ...)"</code> smuggle 出任意域名的<strong>可信脚本规则</strong>，而元素拾取器加的规则默认受信任 = 全站 XSS）。修复三步（1.75.2 堵 UUID 泄露 → 1.75.4 引入 per-session secret token → 1.76.0 加静态过滤器解析器），从 11-01 报告到 11-08 补齐纵深防御共 7 天。<strong>命中条件：Firefox MV2 版 + 装了 uBO + 访问过恶意页面 + 有过一次点击；一键攻击不是零点击，公开 PoC 只在 Firefox 验证过，无在野利用证据，未分配 CVE；但可信过滤器会一直存活到重新编译。</strong></p>
-<p>  - <strong>OpenCode Browse</strong>：架构跟所有主流浏览器 agent 反着来——<strong>不用无头沙箱，直接接管日常浏览器</strong>（Chrome/Edge/Brave/Arc/Vivaldi/Chromium），agent 天然继承登录态、Cookie、已装扩展；三层实现（MCP server stdio → 本地 relay 127.0.0.1:19988 冒充 DevTools endpoint → 扩展用 <code>chrome.debugger</code> 驱动标签页），所以 agent 一次 <code>execute</code> 就能跑完整段 Playwright 代码；标签页 10 分钟无交互自动关闭，遇登录/2FA/支付主动交还用户。<strong>安全边界争议</strong>：README 自承「agent 跑的代码和 relay 共享进程，不是安全边界」，<code>OPENCODE_BROWSER_ALLOW_NODE=1</code> 一开就给全文件系统访问。</p>
+<p>  - <strong>OpenCode Browse</strong>：架构跟所有主流浏览器 agent 反着来——<strong>不用无头沙箱，直接接管日常浏览器</strong>（Chrome/Edge/Brave/Arc/Vivaldi/Chromium），agent 天然继承登录态、Cookie、已装扩展；三层实现（MCP server stdio → 本地 relay 内网地址 冒充 DevTools endpoint → 扩展用 <code>chrome.debugger</code> 驱动标签页），所以 agent 一次 <code>execute</code> 就能跑完整段 Playwright 代码；标签页 10 分钟无交互自动关闭，遇登录/2FA/支付主动交还用户。<strong>安全边界争议</strong>：README 自承「agent 跑的代码和 relay 共享进程，不是安全边界」，<code>OPENCODE_BROWSER_ALLOW_NODE=1</code> 一开就给全文件系统访问。</p>
 <h3>主题 G｜数据口径与自我修正（本窗口的元层面）</h3>
 <ul>
 <li><strong>读法第五次换代（本档案读法修订频率已到「每窗口一次」量级）</strong>：见主题 A 末条 —— 三变量 + vendor financing 之外，追加第 5 条「<strong>算力供给预期的可修正性</strong>」。<strong>判读规则</strong>：当同一天出现「治理事件」与「供给预期下修」两条独立负面信息时，<strong>不要合并成一条叙事</strong>（如「治理危机导致算力需求下降」），前者定价组织风险、后者定价行业久期，两者的对冲程度不同。</li>
@@ -132,7 +134,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>4. <strong>A 股「业绩可验证度」主线与「英伟达 11-17 盘后财报」同日同框</strong> —— 中芯 Q3 全面超预期（产能利用率 97.3%）vs 英伟达用 156.14 美元等一个答案。</p>
 <hr>
 <h2>数据源</h2>
-<h3>窗口内原始素材（<code>~/openclaw-kb/原始素材/</code>）</h3>
+<h3>窗口内原始素材（<code>知识库目录</code>）</h3>
 <p><strong>daily-brief × 7 = 113825 字节 / 70 条 Top 10 要闻</strong></p>
 <p>| 日期 | 文件 | 字节 | 条数 |</p>
 <p>|------|------|------|------|</p>
@@ -160,7 +162,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| <strong>11-17</strong> | <strong><code>2026-11-17_digest_midday.md</code></strong> | <strong>6930</strong> |</p>
 <p>| <strong>11-17</strong> | <strong><code>2026-11-17_digest_evening.md</code></strong> | <strong>7551</strong> |</p>
 <blockquote>🆕 <strong>11-17 出现三类新命名的汇总文件</strong>（<code>digest_morning</code> / <code>digest_midday</code> / <code>digest_evening</code>），是本档案首次见到的「一天三段式」落盘格式：早间汇总（宏观 + 要闻）、午间汇总（36 氪 + GitHub 热榜）、晚间汇总（韭研公社）。<strong>落盘范式「先保存文件再输出正文」在这三个新任务上已生效</strong>（11-17 落盘 4 份：宏观早报 + 三段汇总），<strong>而传统命名的「每日新闻_AI要闻」在 11-17 未出现</strong> —— 采集链路可能正在从「按 job 命名」切换到「按时段命名」，<strong>建议下周复查这一命名迁移是否完成，以及旧命名的 job 是否已下线</strong>。</blockquote>
-<h3>从 cron 输出存档补录（<code>~/.hermes/profiles/writer/cron/output/</code>，产出正常但未落盘至原始素材）</h3>
+<h3>从 cron 输出存档补录（<code>本机运行目录</code>，产出正常但未落盘至原始素材）</h3>
 <p>| 任务 | job_id | 份数 | 字节 |</p>
 <p>|------|--------|------|------|</p>
 <p>| 宏观经济早报 | <code>c29f80fe0f7f</code> | 7 | 173655 |</p>

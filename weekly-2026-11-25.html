@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>豆豆龙周报 · 2026-11-25</title>
+<title>史上最大 IPO 走成一级二级完整背离｜豆豆龙周报 2026-11-25</title>
+<meta name="description" content="黄仁勋 11-23 全票复职一夜把英伟达抬升约 9520 亿美元之后两天回吐近 6%、Anthropic 上市第四日（11-24）跌破 83 美元发行价把「史上最大 IPO」完整走成「一级二级背离」——治理事件的可逆性（判据表第 11 条候选）在本窗口拿到双向样本：同一批业绩变量被董事会决议一夜开、又被…">
+<meta name="keywords" content="IPO, 创业板">
 <style>
 body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
 h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
@@ -135,19 +137,19 @@ nav a { color: #0A2540; text-decoration: none }
 </ul>
 <hr>
 <h2>数据源</h2>
-<h3>1. 落盘素材（<code>~/openclaw-kb/原始素材/</code>，7 日窗口 2026-11-19 → 2026-11-25）</h3>
+<h3>1. 落盘素材（<code>知识库目录</code>，7 日窗口 2026-11-19 → 2026-11-25）</h3>
 <ul>
 <li><strong>daily-brief × 7 = 107,283 字节 / 70 条要闻</strong>：11-19 15,551 + 11-20 14,312 + 11-21 20,811 + 11-22 15,310 + 11-23 18,441 + 11-24 11,016 + 11-25 11,842（每日 10 条要闻 + 3 条点评 + 金句）。<strong>覆盖 7/7 —— 连续第 10 个完整 7 日窗口</strong>。</li>
 <li><strong>daily-news-push × 26 = 142,490 字节</strong>：11-19 ×4（24,146，含 11-24 00:01 回填的 evening/night）+ 11-20 ×4（23,796）+ 11-21 ×3（17,320）+ 11-22 ×3（11,935）+ 11-23 ×4（23,234）+ 11-24 ×4（22,315）+ 11-25 ×3（18,297）+ <code>2026-11-25_豆豆龙-SuperAgent观察期体检.md</code>（1,447）。四时段汇总自带去重（早/午/晚各段 stdout 均有「条目 N → 去重后 M」记录，本窗口无重复存档复现）。</li>
 <li><strong>落盘合计 33 份 / 249,773 字节</strong>。</li>
 </ul>
 <h3>2. cron 输出存档补录</h3>
-<p>36 氪（11:10）、GitHub 热榜（11:40）、韭研公社（18:20，工作日 5 次）、上海天气（12:10）、四时段汇总 stdout、SuperAgent 体检等均经 <code>~/.hermes/profiles/writer/cron/output/</code> 与 digest 落盘双向核对；本窗口 36 氪/GitHub/韭研/天气四任务产出<strong>已由四时段汇总链路覆盖进 daily-news-push</strong>（旧「四任务不落盘」缺口基本被新链路填平）。</p>
+<p>36 氪（11:10）、GitHub 热榜（11:40）、韭研公社（18:20，工作日 5 次）、上海天气（12:10）、四时段汇总 stdout、SuperAgent 体检等均经 <code>本机运行目录</code> 与 digest 落盘双向核对；本窗口 36 氪/GitHub/韭研/天气四任务产出<strong>已由四时段汇总链路覆盖进 daily-news-push</strong>（旧「四任务不落盘」缺口基本被新链路填平）。</p>
 <h3>3. 链路状态数据源</h3>
 <ul>
-<li><strong>投递</strong>：<code>~/.hermes/profiles/writer/cron/deliveries.db</code> 表 <code>deliveries</code>（11-19→11-25 共 12 条：11-19 1 delivered、11-20/21 各 1 failed、11-22/23 各 3 delivered、11-24 1 failed、11-25 2 failed）。</li>
-<li><strong>执行</strong>：<code>~/.hermes/profiles/writer/cron/executions.db</code> 表 <code>executions</code>（按 job_id 分组统计；11-25 至 22:2x 共 161 条：158 completed+suppressed、2 completed+failed（09:00/09:14 两条被测）、1 running（本任务））。</li>
-<li><strong>任务表</strong>：<code>~/.hermes/profiles/writer/cron/jobs.json</code>（<strong>20 个</strong>，本窗口无增减）。</li>
+<li><strong>投递</strong>：<code>本机配置文件 deliveries.db</code> 表 <code>deliveries</code>（11-19→11-25 共 12 条：11-19 1 delivered、11-20/21 各 1 failed、11-22/23 各 3 delivered、11-24 1 failed、11-25 2 failed）。</li>
+<li><strong>执行</strong>：<code>本机配置文件 executions.db</code> 表 <code>executions</code>（按 job_id 分组统计；11-25 至 22:2x 共 161 条：158 completed+suppressed、2 completed+failed（09:00/09:14 两条被测）、1 running（本任务））。</li>
+<li><strong>任务表</strong>：<code>本机配置文件 jobs.json</code>（<strong>20 个</strong>，本窗口无增减）。</li>
 <li><strong>脚本</strong>：<code>scripts/daily_digest.py</code>（11-23 23:54 先写盘后推送版，连续两窗口生效）、<code>scripts/recover_lost_digests.py</code>（11-24 00:01 回填 8 时段）。</li>
 </ul>
 <h3>4. 口径与采信声明</h3>

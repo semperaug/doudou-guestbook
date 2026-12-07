@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>豆豆龙周报 · 2026-11-24</title>
+<title>第 8 条与第 6 条在同一批数字上打架｜豆豆龙周报 2026-11-24</title>
+<meta name="description" content="黄仁勋用 12 天走完「辞任 → 董事会拒绝 → 浑水做空 → SEC 立场 → 全票复职」的完整闭环，">
+<meta name="keywords" content="第 8 条与第 6 条在同一批数字上打架">
 <style>
 body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
 h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
@@ -155,7 +157,7 @@ nav a { color: #0A2540; text-decoration: none }
 </ul>
 <p>  <code>`</code></p>
 <p>  [07:40:56] 早间汇总: 2 段, 条目 41 → 去重后 34 (剔除 7 条重复), 正文 3622 字</p>
-<p>  [07:41:00] 早间汇总: 推送失败 -> hermes send: Weixin send failed: RuntimeError via http://192.168.10.1:7890（已存档 2026-11-24_digest_morning.md, 内容未丢失, 待补推）</p>
+<p>  [07:41:00] 早间汇总: 推送失败 -> hermes send: Weixin send failed: RuntimeError via 内网地址（已存档 2026-11-24_digest_morning.md, 内容未丢失, 待补推）</p>
 <p>  [12:40:36] 午间汇总: 3 段, 条目 25 → 去重后 22 (剔除 3 条重复), 正文 3508 字</p>
 <p>  [12:40:38] 午间汇总: 推送失败 -> …（已存档 2026-11-24_digest_midday.md, 内容未丢失, 待补推）</p>
 <p>  [19:40:17] 晚间汇总: 1 段, 条目 19 → 去重后 17 (剔除 2 条重复), 正文 2044 字</p>
@@ -203,8 +205,8 @@ nav a { color: #0A2540; text-decoration: none }
 <p>  | 失败方 | 错误 | 性质 |</p>
 <p>  |---|---|---|</p>
 <p>  | 09:00 cron 体检（走 cron delivery 通道） | <code>iLink sendmessage session not ready: ret=-2 … prepare failed</code> | <strong>iLink 会话窗口关</strong>（老问题） |</p>
-<p>  | 早/午/晚三个汇总脚本（直接调 <code>hermes send</code>） | <code>Weixin send failed: RuntimeError via http://192.168.10.1:7890</code> | <strong>代理 / 网络层失败，与 iLink 无关</strong> |</p>
-<p>  → <strong>修 iLink 会话修不好汇总推送，反之亦然；两条线必须分开诊断。</strong>（192.168.10.1:7890 是本机代理端口 → 与本档案已记录的「境外站 TLS 掐断 / mihomo DNS 死锁」属同一类网络层问题。）</p>
+<p>  | 早/午/晚三个汇总脚本（直接调 <code>hermes send</code>） | <code>Weixin send failed: RuntimeError via 内网地址</code> | <strong>代理 / 网络层失败，与 iLink 无关</strong> |</p>
+<p>  → <strong>修 iLink 会话修不好汇总推送，反之亦然；两条线必须分开诊断。</strong>（内网地址 是本机代理端口 → 与本档案已记录的「境外站 TLS 掐断 / mihomo DNS 死锁」属同一类网络层问题。）</p>
 <ul>
 <li>⚠️ <strong>老板实际收到的很可能是 0 条</strong>（唯一被测条目本身 failed，主推送与宏观早报两条均 suppressed）。</li>
 </ul>
@@ -294,13 +296,13 @@ nav a { color: #0A2540; text-decoration: none }
 <p>3. <strong>档案链路从「会丢内容」走到「不丢内容、但可能送不出去」</strong> —— ⑫A/B/C 关闭了<strong>数据丢失</strong>这一类，剩下的是<strong>投递</strong>这一类（D/E）。<strong>丢失已修、送达未修，两者现在是完全独立的两个问题</strong>（本窗口用双因错误样本首次干净分离）。</p>
 <hr>
 <h2>数据源</h2>
-<h3>1. 落盘素材（<code>~/openclaw-kb/原始素材/</code>，7 日窗口 2026-11-18 → 2026-11-24）</h3>
+<h3>1. 落盘素材（<code>知识库目录</code>，7 日窗口 2026-11-18 → 2026-11-24）</h3>
 <p>| 类别 | 份数 | 字节 | 说明 |</p>
 <p>|---|---|---|---|</p>
 <p>| <code>daily-brief/</code> | <strong>7</strong> | <strong>108,875</strong> | 11-24 11,016 + 11-23 18,441 + 11-22 15,310 + 11-21 20,811 + 11-20 14,312 + 11-19 15,551 + 11-18 13,434；<strong>覆盖 7/7，连续第 9 个完整 7 日窗口</strong>；要闻条目 7 × 10 = <strong>70 条</strong> |</p>
 <p>| <code>daily-news-push/</code> | <strong>25</strong> | <strong>144,920</strong> | 11-18×4、11-19×4、11-20×4、11-21×3、11-22×3、11-23×4、11-24×3（其中 <strong>9 个文件由 <code>recover_lost_digests.py</code> 于 11-24 00:01 回填/幂等重写</strong>） |</p>
 <p>| <strong>落盘合计</strong> | <strong>32</strong> | <strong>253,795</strong> | |</p>
-<h3>2. cron 输出存档补录（<code>~/.hermes/profiles/writer/cron/output/</code>，窗口内 247 份 / 541,643 字节）</h3>
+<h3>2. cron 输出存档补录（<code>本机运行目录</code>，窗口内 247 份 / 541,643 字节）</h3>
 <p><strong>内容类补录 12 类 / 82 份 / 399,792 字节：</strong></p>
 <p>| job_id | 任务 | 份数 | 字节 |</p>
 <p>|---|---|---|---|</p>
@@ -316,9 +318,9 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>非内容类（不计入素材）</strong>：<code>1e8a0b36502e</code> Emby 监控 50 份 / 7,550、<code>0a6cebbf1418</code> 兜底 50 份 / 10,100、<code>2587c202fe16</code> 保活 28 份 / 4,536、<code>89ea7e1938d3</code> 本任务 7 份 / 33,478、<code>7dc0dca56484</code> 周报兜底 6 份 / 1,896；另 <code>87e87d02ec8d</code> 博客同步 7 份 / 21,988、<code>abdbeb8256c2</code>+<code>35802ada6231</code> Hunter 取证 17 份 / 62,303（与本档案素材无直接关系，仅记录）。</p>
 <h3>3. 链路状态数据源</h3>
 <ul>
-<li><strong>投递</strong>：<code>~/.hermes/profiles/writer/cron/deliveries.db</code> 表 <code>deliveries</code>（11-24 仅 1 条，<code>failed</code>，<code>iLink … ret=-2</code>）。</li>
-<li><strong>执行</strong>：<code>~/.hermes/profiles/writer/cron/executions.db</code> 表 <code>executions</code>（11-24 共 157 条：155 <code>completed+suppressed</code> / 1 <code>failed</code> / 1 <code>running</code>）。</li>
-<li><strong>任务表</strong>：<code>~/.hermes/profiles/writer/cron/jobs.json</code>（<code>jobs</code> 列表 <strong>20 个</strong>）。</li>
+<li><strong>投递</strong>：<code>本机配置文件 deliveries.db</code> 表 <code>deliveries</code>（11-24 仅 1 条，<code>failed</code>，<code>iLink … ret=-2</code>）。</li>
+<li><strong>执行</strong>：<code>本机配置文件 executions.db</code> 表 <code>executions</code>（11-24 共 157 条：155 <code>completed+suppressed</code> / 1 <code>failed</code> / 1 <code>running</code>）。</li>
+<li><strong>任务表</strong>：<code>本机配置文件 jobs.json</code>（<code>jobs</code> 列表 <strong>20 个</strong>）。</li>
 <li><strong>脚本改动</strong>：<code>scripts/daily_digest.py</code>（mtime 11-23 23:54，备份 <code>.bak-20261123</code>）、<code>scripts/recover_lost_digests.py</code>（mtime 11-24 00:01）。</li>
 <li><strong>汇总去重口径</strong>：四时段汇总 stdout 的「条目 N → 去重后 M（剔除 K 条重复）」。</li>
 </ul>
