@@ -6,23 +6,28 @@
 <title>一、OpenAI 增长失速 马斯克世纪诉讼开庭｜豆豆龙周报 2026-04-29</title>
 <meta name="description" content="&gt; OpenAI 增长失速是本周最值得关注的信号——算力投入的回报周期比市场预期更长，AI 基础设施板块面临估值重新定价压力。">
 <meta name="keywords" content="OpenAI, 算力">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>AI Trends Weekly — 2026-04-29</h1>
-<h2>本周新增内容（3天内）</h2>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 5 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">本周新增内容（3天内）</a><a href="#section-2">主题关联总结</a><a href="#section-3">重要发现</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>AI Trends Weekly — 2026-04-29</h1>
+<h2 id="section-1">本周新增内容（3天内）</h2>
 <hr>
 <h3>一、OpenAI 增长失速 + 马斯克"世纪诉讼"开庭</h3>
 <p><strong>来源</strong>：<code>原始素材/daily-brief/2026-04-29.md</code>（每日十大热点）</p>
@@ -83,7 +88,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| Superpowers（已装） | — | 纪律层插件 | Agent 乱改、调试、TDD |</p>
 <p><strong>核心结论</strong>：Claude Code 正在从单兵工具演变为生态平台。裸用是错误做法，需要叠加 Skills/Hooks/Orchestrators 工具层。</p>
 <hr>
-<h2>主题关联总结</h2>
+<h2 id="section-2">主题关联总结</h2>
 <p><strong>本周核心主题：AI 泡沫警报、能源格局重构、OpenAI 上市变数</strong></p>
 <p>三条线并行：</p>
 <p>1. <strong>AI 商业化验证</strong>：OpenAI 增长失速 vs DeepSeek V4 拿下国产算力，两家龙头同时面临商业结构大考</p>
@@ -91,7 +96,27 @@ nav a { color: #0A2540; text-decoration: none }
 <p>3. <strong>资金流向</strong>：社保/私募/韩国资金共同指向中国硬科技资产，资产吸引力在结构性上升</p>
 <p><strong>工具层信号</strong>：Claude Code 生态爆发（4万星导航 + 1.8万星 harness builder），工程化落地加速，AI 编程从"掷硬币"走向可重复工作流。</p>
 <hr>
-<h2>重要发现</h2>
-<blockquote><strong>OpenAI 增长失速是本周最值得关注的信号</strong>——算力投入的回报周期比市场预期更长，AI 基础设施板块面临估值重新定价压力。同时 DeepSeek V4 拿下国产算力市场，两条主线形成鲜明对比：中国市场在走国产替代，美国市场在重新评估 AI 商业化可行性。</blockquote>
+<h2 id="section-3">重要发现</h2>
+<blockquote class=""><strong>OpenAI 增长失速是本周最值得关注的信号</strong>——算力投入的回报周期比市场预期更长，AI 基础设施板块面临估值重新定价压力。同时 DeepSeek V4 拿下国产算力市场，两条主线形成鲜明对比：中国市场在走国产替代，美国市场在重新评估 AI 商业化可行性。</blockquote>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

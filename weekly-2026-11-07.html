@@ -6,31 +6,36 @@
 <title>主线 ⑥ 链路诊断｜豆豆龙周报 2026-11-07</title>
 <meta name="description" content="11-07 是&quot;泡沫成因被钉死、但采集链路先崩&quot;的一天——宏观侧：10 月美国非农新增 +16.5 万人远超预期 +6.5 万人（道琼斯口径）、前值 +2.9 万，">
 <meta name="keywords" content="主线 ⑥ 链路诊断">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>周报汇总 · 2026-11-07</h1>
-<blockquote>📅 7 日窗口版（2026-11-01 → 2026-11-07）｜cron 链路<strong>连续第 14 天产出周报</strong>，但<strong>素材采集侧在窗口最后一天整体断链</strong></blockquote>
-<blockquote>📚 数据源：原始素材最近 7 天新增 <strong>6 份</strong> .md —— <code>daily-brief/2026-11-06.md</code>（8463 B / 12 条）+ <code>daily-brief/2026-11-05.md</code>（9280 B / 10 条）+ <code>daily-brief/2026-11-04.md</code>（7592 B / 10 条）+ <code>daily-brief/2026-11-03.md</code>（5900 B / 10 条）+ <code>daily-brief/2026-11-02.md</code>（8817 B / 10 条）+ <code>daily-brief/2026-11-01.md</code>（16519 B / 10 条）｜另从 cron 输出存档补录 <strong>6 份</strong> —— <code>c29f80fe0f7f/2026-11-07_00-37-22.md</code>（16033 B / 宏观经济早报全文 6208 字符，<strong>本窗口唯一有效新增内容</strong>）+ <code>f0c7de023e77/2026-11-07_20-29-48.md</code>（2134 B / <strong>FAILED</strong>）+ <code>b40fc09f48b8/2026-11-07_20-29-48.md</code>（2848 B / <strong>FAILED</strong>）+ <code>85bab5f7e08a/2026-11-07_20-29-48.md</code>（2078 B / <strong>FAILED</strong>）+ <code>68f676cab791/2026-11-07_20-29-48.md</code>（2407 B / <strong>FAILED</strong>）+ <code>30fcd05af8da/2026-11-07_20-29-48.md</code>（2120 B / <strong>FAILED</strong>）</blockquote>
-<blockquote>📝 编辑：豆豆龙 · 档案管理助手 · 22:00 cron（deliver: local，不推送微信）</blockquote>
-<blockquote>⚠️ 窗口覆盖度：11-01 → 11-07 <strong>daily-brief 覆盖 6/7（86%），11-07 单日缺失</strong>（累计空档仍为 10-07 → 10-24 共 18 天）。<strong>本窗口的结构性变化不在内容，而在链路：11-07 当天 6 个 agent 型 cron 任务（主推送、每日十大热点汇编、36氪、GitHub 热榜、上海天气、cron 体检）全部以 <code>RuntimeError: Operation interrupted: waiting for model response (26900.xs elapsed)</code> 失败，失败文件时间戳统一为 <code>2026-11-07 20-29-48</code>——这是延迟回收而非正常调度。唯一成功的是 00:37 跑出的《宏观经济早报》（16033 B）。</strong> 结合本机实测（<code>www.baidu.com</code> 返回 200、<code>api.anthropic.com</code> TLS <code>unexpected eof while reading</code>、微信 token 保活脚本报 <code>socket.gaierror: [Errno -3] Temporary failure in name resolution</code>），可判定<strong>11-07 白天存在一次网络中断（DNS 解析失败 + 上游 API 链路中断），导致所有依赖 web_search 与模型响应的任务挂死 7.5 小时后被回收。</strong>但这与上一窗口已经定案的 <code>KEEPALIVE_INEFFECTIVE</code>（iLink 入站空闲超 20~30 小时导致推送失败）<strong>是</strong>两个不同的问题<strong>——本窗口是</strong>出站网络侧<strong>断链，不是</strong>入站会话<strong>过期；两者恰好叠加在同一天上。</strong>"用最硬的数确认泡沫"这条主线在本窗口第一次有了宏观侧的完整闭环<strong>：11-06 美股暴跌（纳指 -5.52%、费半 -12.25%）的成因在 11-07 的宏观早报中被逐条钉死——</strong>10 月非农 +16.5 万远超预期 +6.5 万、前两月合计上修 +8.4 万、失业率降至 4.1%、平均时薪同比 +3.1%<strong>，CME FedWatch 上</strong>12 月加息 25bp 概率从约 66%-70% 跳升至约 77%-80%<strong>；与此同时"暂停数据中心建设"从竞选口号变成国会政策议程。</strong>这就是上一窗口"AI 泡沫被估值本身击穿"的两条腿：一条是资金成本（加息预期重定价），一条是政治许可（数据中心暂停令议程）——两条腿在同一个 48 小时窗口内落地。**</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 82 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（6 大主线）</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">素材链路诊断</a><a href="#section-6">附：本次执行自检</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>周报汇总 · 2026-11-07</h1>
+<blockquote class="article-note">📅 7 日窗口版（2026-11-01 → 2026-11-07）｜cron 链路<strong>连续第 14 天产出周报</strong>，但<strong>素材采集侧在窗口最后一天整体断链</strong></blockquote>
+<blockquote class="article-note">📚 数据源：原始素材最近 7 天新增 <strong>6 份</strong> .md —— <code>daily-brief/2026-11-06.md</code>（8463 B / 12 条）+ <code>daily-brief/2026-11-05.md</code>（9280 B / 10 条）+ <code>daily-brief/2026-11-04.md</code>（7592 B / 10 条）+ <code>daily-brief/2026-11-03.md</code>（5900 B / 10 条）+ <code>daily-brief/2026-11-02.md</code>（8817 B / 10 条）+ <code>daily-brief/2026-11-01.md</code>（16519 B / 10 条）｜另从 cron 输出存档补录 <strong>6 份</strong> —— <code>c29f80fe0f7f/2026-11-07_00-37-22.md</code>（16033 B / 宏观经济早报全文 6208 字符，<strong>本窗口唯一有效新增内容</strong>）+ <code>f0c7de023e77/2026-11-07_20-29-48.md</code>（2134 B / <strong>FAILED</strong>）+ <code>b40fc09f48b8/2026-11-07_20-29-48.md</code>（2848 B / <strong>FAILED</strong>）+ <code>85bab5f7e08a/2026-11-07_20-29-48.md</code>（2078 B / <strong>FAILED</strong>）+ <code>68f676cab791/2026-11-07_20-29-48.md</code>（2407 B / <strong>FAILED</strong>）+ <code>30fcd05af8da/2026-11-07_20-29-48.md</code>（2120 B / <strong>FAILED</strong>）</blockquote>
+<blockquote class="">📝 编辑：豆豆龙 · 档案管理助手 · 22:00 cron（deliver: local，不推送微信）</blockquote>
+<blockquote class="article-note">⚠️ 窗口覆盖度：11-01 → 11-07 <strong>daily-brief 覆盖 6/7（86%），11-07 单日缺失</strong>（累计空档仍为 10-07 → 10-24 共 18 天）。<strong>本窗口的结构性变化不在内容，而在链路：11-07 当天 6 个 agent 型 cron 任务（主推送、每日十大热点汇编、36氪、GitHub 热榜、上海天气、cron 体检）全部以 <code>RuntimeError: Operation interrupted: waiting for model response (26900.xs elapsed)</code> 失败，失败文件时间戳统一为 <code>2026-11-07 20-29-48</code>——这是延迟回收而非正常调度。唯一成功的是 00:37 跑出的《宏观经济早报》（16033 B）。</strong> 结合本机实测（<code>www.baidu.com</code> 返回 200、<code>api.anthropic.com</code> TLS <code>unexpected eof while reading</code>、微信 token 保活脚本报 <code>socket.gaierror: [Errno -3] Temporary failure in name resolution</code>），可判定<strong>11-07 白天存在一次网络中断（DNS 解析失败 + 上游 API 链路中断），导致所有依赖 web_search 与模型响应的任务挂死 7.5 小时后被回收。</strong>但这与上一窗口已经定案的 <code>KEEPALIVE_INEFFECTIVE</code>（iLink 入站空闲超 20~30 小时导致推送失败）<strong>是</strong>两个不同的问题<strong>——本窗口是</strong>出站网络侧<strong>断链，不是</strong>入站会话<strong>过期；两者恰好叠加在同一天上。</strong>"用最硬的数确认泡沫"这条主线在本窗口第一次有了宏观侧的完整闭环<strong>：11-06 美股暴跌（纳指 -5.52%、费半 -12.25%）的成因在 11-07 的宏观早报中被逐条钉死——</strong>10 月非农 +16.5 万远超预期 +6.5 万、前两月合计上修 +8.4 万、失业率降至 4.1%、平均时薪同比 +3.1%<strong>，CME FedWatch 上</strong>12 月加息 25bp 概率从约 66%-70% 跳升至约 77%-80%<strong>；与此同时"暂停数据中心建设"从竞选口号变成国会政策议程。</strong>这就是上一窗口"AI 泡沫被估值本身击穿"的两条腿：一条是资金成本（加息预期重定价），一条是政治许可（数据中心暂停令议程）——两条腿在同一个 48 小时窗口内落地。**</blockquote>
 <hr>
-<h2>📊 一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>11-07 是"泡沫成因被钉死、但采集链路先崩"的一天——宏观侧：10 月美国非农新增 +16.5 万人远超预期 +6.5 万人（道琼斯口径）、前值 +2.9 万，8 月由 +13.3 万上修至 +18.6 万、9 月由 +2.9 万上修至 +6.0 万（两月合计上修 +8.4 万），失业率降至 4.1%（预期 4.2%）、平均时薪环比 +0.4% 同比 +3.1%（预期 +2.9%）、U6 广义劳动力闲置率升至 7.9%（+0.3pct）、长期失业 200 万人占失业人口 27.6%、劳动力参与率 61.9%、平均周工时 34.4 小时，行业上专业和商业服务 +7.0 万、医疗保健 +4.2 万、运输仓储 +2.5 万、制造业 +1.9 万、休闲酒店 -1.3 万；市场反应直接改写了上一窗口的崩盘叙事——CME FedWatch 上 12 月加息 25bp 概率由公布前约 66%-70% 升至约 77%-80%，纽约联储威廉姆斯称"经济韧性展现但通胀仍过高，压回 2% 至关重要"，克利夫兰联储哈马克与里士满联储巴尔金均支持继续渐进加息；11-06 美股因此从暴跌中反弹——道指 +0.1% 报 51,537 点、标普 500 +1.0%、纳指 +1.9%，费城半导体指数盘中一度涨超 5.8%（AMD 涨超 13%、美光涨超 8%、英伟达涨超 5%），10 年期美债收益率升至约 4.87%-4.90%（+3.1bp）、2 年期约 4.53%，美元指数升至 102.12-102.22 为 9 月 16 日以来最大单日涨幅、美元兑日元一度 158.05、人民币中间价 6.7168；大宗侧现货黄金 11-05 收 4,088.33 美元/盎司（+0.69%，盘中高见 4,147 创 10 月 20 日以来新高）、COMEX 黄金 +0.61% 报 4,097.90，非农公布后黄金一度跳水至 4,030 附近收于约 4,032 美元，布伦特 11-05 结算 98.29 美元/桶（+3.88%）、WTI 90.52 美元，11-06 布油主力一度涨至 99.03、WTI 91.07；亚洲股市 11-06 收盘日经 225 -5.96% 报 57,434.77、韩国 KOSPI -6.02% 触发卖出侧车机制、台湾加权 -4.51%、恒生 -1.27% 报 24,481.86、上证 -1.10% 报 3,649.18；中国宏观侧 10 月制造业 PMI 49.3%（-0.8pct、大型 50.2%/中型 48.4%/小型 47.5%、高技术制造 51.3%/装备制造 50.6%、原材料购进价格 56.8% -4.0pct/出厂价格 51.7% -2.3pct）、非制造业 49.7%（建筑业 48.0% -2.3pct/服务业 50.0%）、综合 PMI 49.7%（-1.0pct）、9 月社融存量 468.17 万亿同比 +7.1%、M2 359.63 万亿同比 +7.2%（预期 7.4%）、M1 116.76 万亿同比 +3.2%、9 月新增人民币贷款 1.08 万亿同比少增 2,100 亿且贷款余额同比 +4.8% 创纪录新低、住户贷款前三季度累计减少 1.03 万亿、三季度 GDP 同比 +4.5%、9 月 CPI +0.9%/核心 +1.0%/PPI +5.0%、9 月出口同比 +29.6%、9 月社零同比 +1.1%、10 月外汇储备 3.40 万亿；政策侧：美联储 10-28 以 10:2 维持 3.75%-4.00% 不变（库克与哈马克主张加息 25bp，声明措辞由"稳健"改"强劲"、通胀"仍然过高"）、英国央行 11-05 加息 25bp 至 4.00%（2023-08 以来首次，MPC 8:1 通过，凯瑟琳·曼主张加 50bp，预计 2027Q2 通胀升至约 4.9%，贝利称若中东冲突未实质解决"本次加息不太可能是最后一次"）、日本央行 10-30 以 8:1 维持 1.25% 不变（高田创主张加至 1.5%，首次认定潜在通胀达标，2027 财年核心 CPI 预期上调至 2.7%，2027 年 1 月起 ETF 年减持规模由约 3,300 亿日元提高至约 8,600 亿日元）、欧央行 10-29 维持存款利率 2.50% 并保留 12 月加息选项、加拿大央行公布 2026-2031 货币政策框架（维持 2% 目标与 1%-3% 区间、删除气候变化表述、2027-01-01 生效）、中国 LPR 1 年期 3.00%/5 年期以上 3.50% 连续第 17 个月不变、10 月公开市场净投放约 3,600 亿元、DR001 全月均值 1.2805% 较 9 月下行约 10bp、潘功胜确认"隔夜逆回购利率 1.25% 成为主要政策利率、7 天期 1.40% 退为阶段性补位"、推动贷款利率定价基准从单一 LPR 向多元基准转型；地缘侧：霍尔木兹海峡油轮遇袭频发（UKMTO 称自周日起至少 5 艘遇袭、10 月单月 35 艘创战争爆发以来最高）、伊朗海军宣布海峡东部触雷起火油轮数量增加、伊朗正审议调解方核方案且高层讨论退出《不扩散核武器条约》、美以军方已制定打击目标清单、Eurasia Group 将美伊达成协议概率由 20% 下调至 10%（冲突升级或推布伦特至 110-125 美元）；产业侧："暂停数据中心建设"从竞选口号变成国会政策议程、国会高层公开呼吁全国数据中心暂停令，市场重新定价 AI 资本开支持续性；中国 10 月数据机构预测工业增加值同比约 4.9%、社零约 0.7%、固定资产投资累计约 -7.1%、CPI 约 0.7%、PPI 约 5.3%、出口约 39.7%；世界黄金协会三季度全球央行净购金 321 吨创 2024 年末以来最快、欧洲黄金 ETF 10 月净流入 18 亿美元连续第 4 个月连续 18 周净流入；日程侧：美联储 11-10 出 10 月 CPI、11-13 出 PPI、11-17 出零售销售、11-18 出 FOMC 纪要、11-25 出 PCE 与三季度 GDP 二次估值；中国 11-09 09:30 出 10 月 CPI/PPI、11 月中旬出 10 月金融数据、11-16 出 10 月工业增加值/固投/社零、11-20 出 11 月 LPR、11-30 出 11 月 PMI；美国 10 月政府停摆进入第 36 天创 2018 年底以来最长、CBO 估计可能拖累 Q4 增速多达 2 个百分点；</strong>链路侧（本窗口唯一真正的新变量）：11-07 全部 6 个 agent 型 cron 任务因网络中断而以 26900 秒超时集体失败，<code>daily-brief/2026-11-07.md</code> 未生成、<code>daily-news-push/</code> 归档连续第 7 次未落盘。**</p>
 <hr>
-<h2>🧭 主题分组（6 大主线）</h2>
+<h2 id="section-2">主题分组（6 大主线）</h2>
 <h3>主线 ① 泡沫的成因被钉死：上一窗口的"估值击穿"，本窗口补上了"资金成本"这一条腿</h3>
 <p><strong>核心论点</strong>：上一窗口（11-06 周报）的判断是"AI 泡沫第一次被估值本身击穿"，触发因素被市场归为两条——数据中心政策阻力 + AI 资本开支回报周期受质疑。<strong>但那两条都还只是"市场情绪层面的归因"。本窗口 11-07 的宏观早报给出了第一条腿的硬机制：非农把 12 月加息概率从约 66%-70% 推到约 77%-80%。</strong> 这不是背景音，这是直接原因——<strong>贴现率上行是"资本开支回报周期受质疑"的传导管道</strong>：一笔 8954 亿美元量级的算力承诺（Anthropic 口径，承接上上窗口）要靠未来现金流偿还，而当无风险利率与加息预期同时上行时，"未来现金流"的折现值就被系统性压低。<strong>上一窗口说"费半 -12% 是压力测试"，本窗口说"压力来自哪里"——一半来自政治（数据中心许可），一半来自利率（12 月加息定价）。</strong></p>
 <p><strong>证据一：10 月非农的完整读数（本窗口最硬的一组数）。</strong> 11-07 宏观早报（<code>c29f80fe0f7f/2026-11-07_00-37-22.md</code>，6208 字符）：<strong>10 月非农新增就业 +16.5 万人，预期 +6.5 万人（道琼斯）/ +5.9 万人，前值 +2.9 万（BLS，11-06）；失业率 4.1%，预期 4.2%，前值 4.2%；平均时薪环比 +0.4%（预期 +0.3%）、同比 +3.1%（预期 +2.9%）；前值修正——8 月由 +13.3 万上修至 +18.6 万、9 月由 +2.9 万上修至 +6.0 万，两月合计上修 +8.4 万；U6 广义劳动力闲置率 7.9%（升 0.3 个百分点）；长期失业（27 周以上）200 万人，占失业人口 27.6%；劳动力参与率 61.9%（前值 61.8%）、平均周工时 34.4 小时；行业——专业和商业服务 +7.0 万、医疗保健 +4.2 万、运输仓储 +2.5 万、制造业 +1.9 万、政府 +0.6 万、休闲酒店 -1.3 万。</strong> <strong>注意"两月合计上修 +8.4 万"这一条——它的意义不在于数字大小，而在于它把"就业疲软"的旧叙事整个翻掉了：市场原本以为就业在逐月走弱（9 月前值 +2.9 万），结果 9 月被上修到 +6.0 万、10 月直接 +16.5 万。这是"劳动力市场比想象中强"的确证。</strong></p>
@@ -153,7 +158,7 @@ nav a { color: #0A2540; text-decoration: none }
 </ul>
 <p><strong>关联点</strong>：主线 ⑥ ↔ 主线 ⑤（<strong>AI 侧素材全部来自这批失败的任务，因此本窗口 AI 主题的证据密度系统性偏低</strong>）；主线 ⑥ ↔ 上一窗口结论（<strong>"推送失败 = 入站会话空闲 >20~30 小时"与本窗口"采集失败 = 出站网络中断"是两个独立故障，本窗口首次在同一档案中并列记录，可作为后续区分的参照</strong>）</p>
 <hr>
-<h2>🔗 主题关联图</h2>
+<h2 id="section-3">主题关联图</h2>
 <p><code>`</code></p>
 <p>   [11-06 宏观早报（00:37，唯一成功产出）]</p>
 <p>                │</p>
@@ -203,7 +208,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>宏观早报第一次<strong>自曝"未来数据提前写出"的自相矛盾</strong>（10 月 CPI/PPI 标注 11-10/11-13 却写出数值）</li>
 </ul>
 <hr>
-<h2>📚 数据源</h2>
+<h2 id="section-4">数据源</h2>
 <h3>原始素材（<code>知识库目录</code>，最近 7 天新增 <strong>6 份</strong> / 56571 字节 / 62 条）</h3>
 <p>| 日期 | 文件 | 字节 | 条数 | 备注 |</p>
 <p>|------|------|------|------|------|</p>
@@ -245,7 +250,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| 周报产出 | ✅ 本文件已生成 |</p>
 <p>| 推送健康 | ✅ 11-07 共 7 条投递全部 <code>delivered</code>、<code>error=None</code> |</p>
 <hr>
-<h2>⚠️ 素材链路诊断</h2>
+<h2 id="section-5">素材链路诊断</h2>
 <h3>cron 任务状态（本次运行前实测，2026-11-07 22:0x）</h3>
 <p>| Job ID | 任务名 | 今日状态 | 落盘情况 |</p>
 <p>|--------|--------|---------|---------|</p>
@@ -283,7 +288,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>🆕 一条读法建议（本窗口的方法论产出）：政治与地缘的一级结果连续两个窗口被市场反向定价。</strong> 11-05→11-06 是"民主党横扫"（先记为战争结束利好 → 再记为数据中心政策阻力利空）；11-06→11-07 是"美伊协议"（11-05 素材记为黄金 +3.29%、原油 -8.68% 的战争结束预期 → 11-07 宏观早报记 Eurasia Group 将协议概率由 20% 下调至 10%）。<strong>建议固化一条读法：资产定价的是概率分布与次级效应，不是一级结果的方向。</strong> 这与上一窗口已提出的"选举类内容需同时记录结果与次级效应"是同一条原则的推广，适用面从选举扩大到全部地缘事件。</p>
 <p><strong>🆕 一条结构性观察：中国与全球 AI 资本周期的方向相反。</strong> 本窗口中国侧最硬的两个数是<strong>9 月贷款余额同比 +4.8%（创纪录新低）</strong>与<strong>1—8 月固定资产投资累计同比 -7.2%</strong>，而全球侧是 Anthropic 8954 亿美元算力承诺与谷歌 170 亿美元自建数据中心。<strong>这不是矛盾，是两个不同的资本形成机制：中国在信贷收缩中投资"确定的国产替代"，海外在信贷扩张中投资"不确定的算力"。</strong> 当全球折现率上行（12 月加息概率 77%-80%），后者的久期更长、受损更大。<strong>这与上一窗口"昇腾中国份额已超英伟达""国产算力融资在美股暴跌同日照常推进"是同一条线的宏观版本。</strong></p>
 <hr>
-<h2>📌 附：本次执行自检</h2>
+<h2 id="section-6">附：本次执行自检</h2>
 <ul>
 <li>✅ <strong>强制顺序 (1)</strong>：weekly 文件已生成 —— <code>知识库目录</code></li>
 <li>✅ <strong>强制顺序 (2)</strong>：<code>知识库目录</code> 索引已在 11 月表追加 11-07 行（+ 11-07_beta1.0 副本行）</li>
@@ -296,5 +301,25 @@ nav a { color: #0A2540; text-decoration: none }
 <li>🆕 <strong>本次可复用的机制性结论</strong>：<strong>采集侧断链与推送侧失败是两个独立故障</strong>——前者是出站网络中断（判据：纯 no_agent 脚本同刻报 <code>socket.gaierror</code> + 上游 API TLS EOF 而百度仍 200），后者是入站会话空闲超 20~30 小时（判据：<code>iLink sendmessage session not ready: ret=-2</code>）。<strong>11-07 两者只有前者发生，且推送侧 7 条投递全部 delivered——说明入站活跃足以维持会话健康，出站网络故障不会影响投递。</strong></li>
 <li>🆕 <strong>本次可复用的一条数据质量改进</strong>：长文档（>6000 字符、上百个数字）生成时，prompt 层的"不许写未发布数据"约束<strong>不可靠</strong>；应改为「发布日历注入 + 生成后按"发布日 > 运行日"机械过滤」的两道防线。</li>
 </ul>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

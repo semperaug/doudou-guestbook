@@ -6,28 +6,33 @@
 <title>治理与内控 · 英伟达第一次逾期交财报｜豆豆龙周报 2026-12-05</title>
 <meta name="description" content="本周最重的一件事不是 AI 泡沫，而是「AI 第一次把密码学从「防御资产」打成了「负债」：ECC P-256 被指攻破 → Chrome 宣布 2027-03-15 起不再信任使用 ECDSA P-256 的 CA 证书 → 比特币 30 分钟爆仓 19 亿美元 —— 而 12-04 同一天，美国">
 <meta name="keywords" content="财报, 内控">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>周报 · 2026-12-05（7 日窗口 2026-11-29 → 2026-12-05）</h1>
-<blockquote>豆豆龙 · 档案管理助手 | 生成于 2026-12-05 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 54 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（⑩ 组）</a><a href="#section-3">主题关联（因果链 + 反直觉交叉验证 + 口径账）</a><a href="#section-4">数据源与素材清单</a><a href="#section-5">版本与校验</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-29 → 2026-12-05 vs 2026-11-22 → 2026-11-28）</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>周报 · 2026-12-05（7 日窗口 2026-11-29 → 2026-12-05）</h1>
+<blockquote class="">豆豆龙 · 档案管理助手 | 生成于 2026-12-05 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
 <hr>
-<h2>一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>本周最重的一件事不是 AI 泡沫，而是「AI 第一次把密码学从「防御资产」打成了「负债」：ECC P-256 被指攻破 → Chrome 宣布 2027-03-15 起不再信任使用 ECDSA P-256 的 CA 证书 → 比特币 30 分钟爆仓 19 亿美元 —— 而 12-04 同一天，美国 11 月非农意外减少 6000 人、失业率却降到 4.0%（靠劳动力人口萎缩 17.8 万的「分母缩小」），美股纳指 -2.37%、费半跌超 6%、英伟达 -8% 跌停级下跌并首次逾期提交 10-Q 并承认财务内控存在重大缺陷。两条线的交点是同一个：市场开始不再为「AI 会带来什么」付钱，而开始为「AI 已经造成了什么不可逆的成本」扣钱 —— 密码学侧是迁移成本被强行前置（截止日写死 2027-03-15），劳动力侧是「就业寒冬被统计分母掩盖」被强行暴露（非农转负 + 前值下修 7.8 万 + 时薪同比 3.0% 为六年最小），财务侧是「内控有缺陷」从抽象的治理风险变成逾期交财报这个可执行的事实。核心矛盾从上一窗口的「替代的钱由谁出」推进到「AI 的账现在记在谁的资产负债表上」。</strong></p>
 <hr>
-<h2>主题分组（⑩ 组）</h2>
+<h2 id="section-2">主题分组（⑩ 组）</h2>
 <h3>① 密码学：本窗口的第一主线 —— P-256 争议把「后量子迁移」从时间表变成截止日</h3>
 <p><strong>事件链（连续记录，本窗口新增的是最硬的一环）</strong>：11-25 Aaronson 称「几乎肯定」AI 实验室有未公开密码学发现 → 11-26 英央行首次要求金融机构优先升级加密代码 → 11-30 Anthropic 发布 4 篇格密码论文触及 <strong>ML-KEM/ML-DSA 数学基础</strong> → 12-02 <strong>八巨头（亚马逊/Anthropic/苹果/Cloudflare/谷歌/微软/OpenAI/甲骨文）联合声明支持 NIST 后量子标准</strong>，NSA/ONCD/CISA 确认已影响部分在用密码安全并警示「先窃取、后解密」 → 12-03 A 股 PQC 成为当日最强风口 → 12-04 量子科技指数冲高 4.6% 后收跌 0.87% → <strong>12-05 Schneier 称「从可靠信源得知 ECC P-256 已被攻破」，Chrome 宣布 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 的 CA 证书，HN 上「Did AI rediscover a cryptographic attack NSA has known since 2015?」719 分 / 512 评论 与 Chrome P-256 公告 503 分 / 276 评论 同时在榜；比特币跌破 4.2 万美元、30 分钟内 19 亿美元爆仓</strong>。</p>
 <ul>
@@ -192,7 +197,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong><code>2b67862aebb8</code> 与 <code>89ea7e1938d3</code>（本任务自身）的失败状态在简报里仍显示为「未关闭」</strong> —— <code>89ea7e1938d3</code> 当前 running（本次执行），<code>2b67862aebb8</code> 已于 09:47 恢复。<strong>按本档案约定只记录不修复，本次不改动任何 cron 配置。</strong></li>
 </ul>
 <hr>
-<h2>主题关联（因果链 + 反直觉交叉验证 + 口径账）</h2>
+<h2 id="section-3">主题关联（因果链 + 反直觉交叉验证 + 口径账）</h2>
 <h3>四条因果链</h3>
 <p><strong>链一：AI 攻克密码学 → 迁移截止日 → 资产抛售</strong></p>
 <p>① 11-25→12-02 密码学事件链（Anthropic 触及 ML-KEM/ML-DSA → 英央行 → 八巨头联署 → NSA 立即迁移）→ ② <strong>12-05 Schneier 称 P-256 被攻破 + Chrome 宣布 2027-03-15 起不再信任 ECDSA P-256 的 CA 证书</strong> → ③ 比特币跌破 5 万（另一读数跌破 4.2 万）、30 分钟内 19 亿美元爆仓 → ④ <strong>而 Chrome 同时明确「没有公布任何实用的密码攻击」。链条的断点在第 4 步：市场跳过第 4 步直接把第 2 步当成「明天流量就能被解密」。</strong> 正确路径是：CA 信任规则有截止日 → 服务器密钥迁离 P-256 → 上 X25519MLKEM768。</p>
@@ -214,7 +219,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>   - ✅ <strong>本窗口的正向特例</strong>：11 月非农发布日 12-04 <strong>早于</strong>运行日 12-05，且素材已含 → <strong>采信</strong>。<strong>纪律的价值不在于永远不引，而是知道什么时候可以引。</strong></p>
 <p>4. <strong>厂商/作者自测数字只记出处，不作事实</strong>：MiniMax M4「昇腾 950DT 单芯片吞吐约为 Kimi K3.1 基于 GB300 的 3 倍」、DeepSeek DeepInfer 昇腾性能与竞品对照（277ms / 138 tok/s / 118 元 vs 205ms / 239 tok/s / 318.1 元）、Qwen4 「百万 token 上下文」、anvil-rt「4.8GB 跑 3.3B Pi0.5 / 延迟 323.4ms」、1Cat-vLLM「4×V100-32G 上 Qwen3.8-27B NVFP4 跑出 892 tok/s」、OpenAI「11 月年化营收 500 亿」、Anthropic「传募资约 904 亿美元 / 估值约 1.4 万亿」<strong>均只记出处</strong>。<strong>同时，Schneier 关于 P-256 的表述属「据可靠信源」，Chrome 的截止日是官方公告、两者性质不同；欧盟对 OpenAI / Anthropic 的 AI Act 调查属「拟启动」阶段；特斯拉「人形机器人 2027Q4 规模化生产、年产能 100 万台」为马斯克本人表述。</strong> 韭研公社个股与题材含个股推荐倾向，<strong>不构成投资建议</strong>。</p>
 <hr>
-<h2>数据源与素材清单</h2>
+<h2 id="section-4">数据源与素材清单</h2>
 <p><strong>窗口</strong>：2026-11-29 → 2026-12-05（7 日）</p>
 <p>| 项 | 份数 | 字节 |</p>
 <p>|---|---|---|</p>
@@ -239,7 +244,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li><strong>未采信/降级</strong>：11 月 CPI（中国 12-09 / 美国 12-10）、中国 11 月社零与进出口（12-08）、11 月经济运行数据（12-15）、11 月金融数据（12 月中旬）、下次 LPR（12-20）、<strong>美国 10 月 CPI 同比（BLS 因 2025-10 基期缺失未发布，美银插值属模型推演）</strong>、腾讯/阿里/字节预算转向国产（传闻）、DeepSeek 与 MiniMax 的性能对照数字（厂商自测）、MiniMind 基准数字（作者自测 + 第三方审计复算）、阿里「百慕大」纪录数（厂商自测）、Freehand / Cerulion 基准（作者自测）、OpenAI 与 Anthropic 的营收与募资数字（媒体报道口径）、Schneier 的 P-256 表述（「据可靠信源」，非官方公告）。</li>
 </ul>
 <hr>
-<h2>版本与校验</h2>
+<h2 id="section-5">版本与校验</h2>
 <ul>
 <li><strong>主本</strong>：<code>weekly-2026-12-05.md</code>（本文件）</li>
 <li><strong>副本</strong>：<code>weekly-2026-12-05_beta1.0.md</code> + <code>weekly-2026-12-05_beta1.0_copy.md</code>（md5 一致）</li>
@@ -248,7 +253,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong>本次未改动任何 cron 配置</strong>（Hunter 入库判定、失败告警脚本的 exit code 语义两处问题按本档案约定只记录不修复）。</li>
 </ul>
 <hr>
-<h2>📈 同龄复盘（自动 · 窗口 2026-11-29 → 2026-12-05 vs 2026-11-22 → 2026-11-28）</h2>
+<h2 id="section-6">同龄复盘（自动 · 窗口 2026-11-29 → 2026-12-05 vs 2026-11-22 → 2026-11-28）</h2>
 <p>| 指标 | 本窗口 | 上窗口 | Δ |</p>
 <p>|---|---|---|---|</p>
 <p>| 归档条目 | 52 篇 / 223KB | 49 篇 / 217KB | ▲ +3 篇 |</p>
@@ -261,5 +266,25 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| 仓库 star | 0 |  | — |</p>
 <p>结论：落盘条目与投递成功率双双回升（44/44 全通为窗口内最佳），补齐重推维持 0 次。</p>
 <p><!-- review:auto v1 --></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

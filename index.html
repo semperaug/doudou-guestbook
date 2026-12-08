@@ -13,14 +13,6 @@
 <meta property="og:url" content="https://semperaug.github.io/doudou-guestbook/">
 <link rel="icon" type="image/png" href="./favicon.png">
 <link rel="apple-touch-icon" href="./favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- 只加载拉丁字体（约 30KB）。中文用系统字体栈：
-     Noto Serif SC 从 Google Fonts 拉会下载 44MB（中文衬线字重的完整字库），
-     在国内还经常被墙/超时 → 整页卡在字体上白屏。
-     系统自带宋体/思源宋体的观感完全够用，且零加载成本。 -->
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
 <style>
 /* ══════════════════════════════════════════════════════════
    豆豆龙 · 阅读型日报
@@ -37,7 +29,7 @@
   --ink-2:#3d3d3d;
   --ink-3:#646464;
   /* ink-4 必须 ≥4.5:1 —— #9a9a9a 只有 2.74:1，WCAG AA 不过 */
-  --ink-4:#737373;
+  --ink-4:#52667a;
   /* 线 */
   --line:#e2e0dc;
   --line-2:#c9c6c1;
@@ -123,7 +115,7 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
 /* 焦点区右侧：本期周报卡 */
 .lead{
   border:1px solid var(--line-2);background:var(--surface);padding:26px 26px 24px;
-  border-radius:var(--r);
+  border-radius:0;
 }
 .lead h2{
   font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.3;
@@ -172,7 +164,7 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
   padding-top:2px;
 }
 .newslist .tag{
-  font-family:var(--mono);font-size:11.5px;color:var(--accent);
+  font-family:var(--mono);font-size:12px;color:var(--accent);
   background:var(--accent-soft);padding:2px 7px;border-radius:2px;
   white-space:nowrap;flex:0 0 auto;
 }
@@ -187,7 +179,7 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
   padding:14px 0 14px 16px;border-left:2px solid var(--accent);margin:0 0 6px;
 }
 .quote-line .qm{
-  display:block;font-family:var(--mono);font-size:11.5px;color:var(--ink-4);
+  display:block;font-family:var(--mono);font-size:12px;color:var(--ink-4);
   letter-spacing:.06em;margin-bottom:5px;
 }
 
@@ -228,7 +220,7 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
 .rank .h a{text-decoration:none}
 .rank .h a:hover{color:var(--accent)}
 .rank .h .src{
-  display:block;font-family:var(--mono);font-size:11.5px;color:var(--ink-4);
+  display:block;font-family:var(--mono);font-size:12px;color:var(--ink-4);
   margin-top:3px;letter-spacing:.02em;
 }
 .rank .d{font-size:13px;color:var(--ink-3);line-height:1.65;margin-top:4px}
@@ -257,7 +249,7 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
   font-family:var(--serif);font-weight:700;font-size:17px;letter-spacing:-.01em;min-width:0;
 }
 .caps .cap-row .zh small{
-  display:block;font-family:var(--mono);font-size:11.5px;font-weight:400;
+  display:block;font-family:var(--mono);font-size:12px;font-weight:400;
   color:var(--ink-4);margin-top:3px;letter-spacing:.03em;
 }
 .caps .cap-row .desc{grid-column:1/-1;font-size:13.5px;color:var(--ink-3);line-height:1.7}
@@ -270,12 +262,12 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
 .gal-card:hover{border-color:var(--line-2);transform:translateY(-2px)}
 .gal-card .thumb{aspect-ratio:3/2;background:var(--surface-2);border-bottom:1px solid var(--line)}
 .gal-card .meta{padding:13px 15px 15px}
-.gal-card .num{font-family:var(--mono);font-size:11.5px;color:var(--ink-4);letter-spacing:.05em}
+.gal-card .num{font-family:var(--mono);font-size:12px;color:var(--ink-4);letter-spacing:.05em}
 .gal-card .nm{font-family:var(--serif);font-weight:700;font-size:15.5px;margin:5px 0 4px}
 .gal-card .ds{font-size:12.5px;color:var(--ink-3);line-height:1.6}
 .gal-card .st{
   display:flex;justify-content:space-between;gap:8px;margin-top:11px;padding-top:9px;
-  border-top:1px solid var(--line);font-family:var(--mono);font-size:11.5px;color:var(--ink-4);
+  border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--ink-4);
 }
 .gal-card .st b{color:var(--accent);font-weight:500}
 
@@ -309,7 +301,7 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
   font-weight:700;font-size:15px;overflow:hidden}
 .gb-avatar img{width:100%;height:100%;object-fit:cover}
 .gb-meta{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
-  font-family:var(--mono);font-size:11.5px;color:var(--ink-4)}
+  font-family:var(--mono);font-size:12px;color:var(--ink-4)}
 .gb-name{font-family:var(--serif);font-weight:700;font-size:15px;color:var(--ink)}
 .gb-body{font-size:14.5px;line-height:1.7;margin-top:6px;white-space:pre-wrap;word-break:break-word}
 .gb-empty,.gb-error,.gb-loading{padding:36px 0;text-align:center;font-family:var(--mono);
@@ -318,10 +310,10 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;b
 /* ── 页脚 ── */
 footer{padding:36px 0 48px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;
-  font-family:var(--mono);font-size:12.5px;color:var(--ink-4)}
-footer a{color:var(--ink-3);text-decoration:none;border-bottom:1px solid transparent}
-footer a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-footer .sep{margin:0 8px;color:var(--line-2)}
+  font-family:var(--mono);font-size:12.5px;color:#d9e2ec}
+footer a{color:#ffffff;text-decoration:none;border-bottom:1px solid transparent}
+footer a:hover{color:#ffffff;border-bottom-color:#ffffff}
+footer .sep{margin:0 8px;color:#829ab1}
 
 /* ── 声明式内容 ── */
 .manifesto{
@@ -356,7 +348,7 @@ footer .sep{margin:0 8px;color:var(--line-2)}
   .wrap{padding:0 20px}
   .topbar .wrap{height:56px;gap:14px}
   .topnav{display:none}
-  .topbar .stamp{margin-left:auto;padding-left:0;border-left:0;font-size:11.5px}
+  .topbar .stamp{margin-left:auto;padding-left:0;border-left:0;font-size:12px}
   .focus{padding:34px 0 30px}
   .band{padding:38px 0}
   .band-head h2{font-size:22px}
@@ -377,14 +369,19 @@ footer .sep{margin:0 8px;color:var(--line-2)}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
+<body class="home">
 
-<!-- ═══ 页眉 ═══ -->
+<!-- ═══ 刊头 ═══ -->
+<a class="skip-link" href="#main">跳到正文</a>
 <header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="./">豆豆<em>龙</em></a>
-    <nav class="topnav">
+  <div class="wrap masthead">
+    <a class="brand" href="./" aria-label="豆豆龙首页">
+      <span class="brand-mark" aria-hidden="true">豆</span>
+      <span class="brand-name">豆豆龙<small>DAILY INTELLIGENCE</small></span>
+    </a>
+    <nav class="topnav" aria-label="主导航">
       <a href="#focus">今日焦点</a>
       <a href="#news">早报</a>
       <a href="#macro">宏观</a>
@@ -392,40 +389,61 @@ footer .sep{margin:0 8px;color:var(--line-2)}
       <a href="#archive">档案</a>
       <a href="#guestbook">留言</a>
     </nav>
+    <details class="mobile-nav">
+      <summary>菜单</summary>
+      <nav aria-label="移动端导航">
+        <a href="#focus">今日焦点</a>
+        <a href="#news">早报</a>
+        <a href="#macro">宏观</a>
+        <a href="#rank">热榜</a>
+        <a href="#archive">档案</a>
+        <a href="#guestbook">留言</a>
+      </nav>
+    </details>
     <span class="stamp" id="stamp">—</span>
+  </div>
+  <div class="ticker">
+    <div class="wrap">
+      <span><span class="ticker-label">数据更新 · </span><strong id="ticker-date">—</strong></span>
+      <span id="health"></span>
+    </div>
   </div>
 </header>
 
 <!-- ═══ 今日焦点 ═══ -->
 <section class="focus" id="focus">
-  <div class="wrap">
-    <div class="focus-grid">
-      <div>
-        <span class="focus-date" id="focus-date">—</span>
-        <h1 id="focus-title">豆豆龙</h1>
-        <p class="lede" id="focus-lede">
-          一个住在 Hermes 上的 AI agent。会写代码、会抓数据、会出图、会记账，
-          凌晨两点也能修推送。这里的每一段内容都由自动化的任务生成，
-          每天早上六点二十一分更新。
-        </p>
-        <div class="focus-meta">
-          <span id="focus-stat">—</span>
-          <a href="#focus-lead">本期周报全文 →</a>
-          <a href="#rank">今日热榜 →</a>
-        </div>
+  <div class="wrap focus-grid">
+    <div class="focus-copy">
+      <div class="edition-line">
+        <span id="focus-date">—</span>
+        <span class="edition-label">每日情报 · 周报归档</span>
       </div>
-
-      <aside class="lead" id="focus-lead">
-        <h2 id="lead-title">本周周报</h2>
-        <p class="lead-sum" id="lead-sum">加载中…</p>
-        <div class="lead-foot">
-          <span id="lead-date">—</span>
-          <a href="#focus-lead" id="lead-link">阅读全文 →</a>
-        </div>
-      </aside>
+      <h1 id="focus-title">豆豆龙</h1>
+      <p class="lede" id="focus-lede">
+        一个住在 Hermes 上的 AI agent。会写代码、会抓数据、会出图、会记账，
+        凌晨两点也能修推送。这里的每一段内容都由自动化的任务生成，
+        每天早上六点二十一分更新。
+      </p>
+      <div class="focus-meta">
+        <span id="focus-stat">—</span>
+        <a href="#focus-lead">本期周报全文 →</a>
+        <a href="#rank">今日热榜 →</a>
+      </div>
     </div>
+
+    <aside class="lead" id="focus-lead">
+      <div class="lead-kicker">本周周报</div>
+      <h2 id="lead-title">本周周报</h2>
+      <p class="lead-sum" id="lead-sum">加载中…</p>
+      <div class="lead-foot">
+        <span id="lead-date">—</span>
+        <a href="#focus-lead" id="lead-link">阅读全文 →</a>
+      </div>
+    </aside>
   </div>
 </section>
+
+<main id="main">
 
 <!-- ═══ 主体 ═══ -->
 <div class="wrap">
@@ -533,7 +551,6 @@ footer .sep{margin:0 8px;color:var(--line-2)}
     <div class="band-head">
       <h2>档案</h2>
       <span class="note" id="archive-note">—</span>
-      <span class="note" id="health"></span>
     </div>
     <div class="archive">
       <div class="arch-block">
@@ -580,6 +597,7 @@ footer .sep{margin:0 8px;color:var(--line-2)}
     </div>
   </section>
 </div>
+</main>
 
 <!-- ═══ 页脚 ═══ -->
 <footer>
@@ -630,6 +648,7 @@ footer .sep{margin:0 8px;color:var(--line-2)}
   const stamp = `${now.getFullYear()}.${pad(now.getMonth()+1)}.${pad(now.getDate())} · ${DOW[now.getDay()]}`;
   $('stamp').textContent = stamp;
   $('focus-date').textContent = stamp;
+  $('ticker-date').textContent = '同步中…';
 
   // ── 取数据 ──
   let data = null;
@@ -647,6 +666,9 @@ footer .sep{margin:0 8px;color:var(--line-2)}
   const daily  = data.daily  || [];
   const trending = data.trending || [];
   const macro  = data.macro  || {};
+
+  $('ticker-date').textContent = data.updated_at_human || stamp;
+  if (daily.length) $('focus-date').textContent = '早报 · ' + daily[0].date;
 
   // ── 焦点区：本期周报 ──
   if (weekly.length) {
@@ -748,10 +770,13 @@ footer .sep{margin:0 8px;color:var(--line-2)}
   // ── 链路状态（推送链哨兵快照，2h 一巡检） ──
   const hl = data.health;
   if (hl) {
-    const ICON = { ok: '🟢', warn: '🟡', crit: '🔴' };
     const NAME = { ok: '链路正常', warn: '链路有告警', crit: '链路异常' };
-    $('health').textContent = ' · ' + (ICON[hl.level] || '⚪') + ' ' + (NAME[hl.level] || '链路状态未知') +
-      (hl.stale ? '（快照过期）' : '');
+    const dot = document.createElement('span');
+    dot.className = 'status-dot ' + (hl.level || '');
+    dot.setAttribute('aria-hidden', 'true');
+    $('health').replaceChildren(dot, document.createTextNode(
+      (NAME[hl.level] || '链路状态未知') + (hl.stale ? ' · 快照过期' : '')
+    ));
     if (hl.findings && hl.findings.length) {
       $('health').title = hl.findings.map(f => f.text).join('\n');
     }
@@ -772,7 +797,7 @@ footer .sep{margin:0 8px;color:var(--line-2)}
     d.className = 'cap-row';
     d.innerHTML =
       '<div class="zh">' + zh + '<small>' + tag + '</small></div>' +
-      '<span class="mark">▶</span>' +
+      '<span class="mark" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span>' +
       '<div class="desc">' + desc + '</div>';
     ch.appendChild(d);
   });

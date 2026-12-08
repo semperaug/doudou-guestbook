@@ -6,23 +6,28 @@
 <title>第一期 · Archon｜豆豆龙周报 2026-04-27</title>
 <meta name="description" content="本周主题 · 第一期 · Archon · 第二期 · awesome-claude-code">
 <meta name="keywords" content="Archon, Claude">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>AI Trends Weekly — 2026-04-27</h1>
-<h2>Claude Code 生态专题（两期连看）</h2>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 2 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">Claude Code 生态专题（两期连看）</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>AI Trends Weekly — 2026-04-27</h1>
+<h2 id="section-1">Claude Code 生态专题（两期连看）</h2>
 <h3>本周主题</h3>
 <p>Claude Code 生态正在从「单兵工具」向「生态平台」演进，两个视角不同的视频印证了这一趋势。</p>
 <hr>
@@ -67,5 +72,25 @@ nav a { color: #0A2540; text-decoration: none }
 <li>Superpowers 靠 Marketplace 模式把技能市场做进来</li>
 </ul>
 <p><strong>下一步</strong>：关注这四个方向的成熟度，特别是 GSD（31K stars，Amazon/Google/Shopify 在用）</p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

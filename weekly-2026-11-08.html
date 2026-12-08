@@ -6,31 +6,36 @@
 <title>60 万枚 H200 滞留香港｜豆豆龙周报 2026-11-08</title>
 <meta name="description" content="11-08 是&quot;AI 泡沫从估值击穿走向现金流审判、而大厂 AI 产品开始被自己的模型淘汰&quot;的一天——估值端：Anthropic 秘密递件时瞄准 2 万亿美元估值，">
 <meta name="keywords" content="H200, Anthropic">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>周报汇总 · 2026-11-08</h1>
-<blockquote>📅 7 日窗口版（2026-11-02 → 2026-11-08）｜cron 链路<strong>连续第 15 天产出周报</strong>，<strong>素材采集侧在窗口最后一天全面恢复</strong>（11-08 六个 agent 型任务全部产出）</blockquote>
-<blockquote>📚 数据源：原始素材最近 7 天新增 <strong>8 份</strong> .md —— <code>daily-brief/2026-11-08.md</code>（7303 B / 10 条）+ <code>daily-brief/2026-11-06.md</code>（8463 B / 12 条）+ <code>daily-brief/2026-11-05.md</code>（9280 B / 10 条）+ <code>daily-brief/2026-11-04.md</code>（7592 B / 10 条）+ <code>daily-brief/2026-11-03.md</code>（5900 B / 10 条）+ <code>daily-brief/2026-11-02.md</code>（8817 B / 10 条）+ <code>daily-news-push/2026-11-04_豆豆龙-每日新闻_AI要闻.md</code>（5726 B / 29 条）+ <code>daily-news-push/2026-11-02_豆豆龙-每日新闻_AI要闻.md</code>（5461 B / 19 条）｜另从 cron 输出存档补录 <strong>8 份</strong> —— <code>f0c7de023e77/2026-11-08_06-51-10.md</code>（5752 B / 主推送每日新闻 15 条 + AI 数码要闻 15 条）+ <code>c29f80fe0f7f/2026-11-08_07-02-33.md</code>（14258 B / 宏观经济早报全文 5214 字符）+ <code>b40fc09f48b8/2026-11-08_08-31-26.md</code>（9722 B / 十大热点汇编，<strong>与 daily-brief/11-08 同源</strong>）+ <code>68f676cab791/2026-11-08_09-32-02.md</code>（8337 B / GitHub 热榜 5 条）+ <code>85bab5f7e08a/2026-11-08_07-31-00.md</code>（2649 B / 36氪摘要 5 条）+ <code>30fcd05af8da/2026-11-08_11-01-04.md</code>（2707 B / 上海天气）+ <code>edeedc6bbb9e/2026-11-08_09-01-02.md</code>（1991 B / cron 体检通过）+ <code>3d2341b0ab37/2026-11-06_20-00-44.md</code>（韭研公社，<strong>窗口内最后一份有效产出</strong>）</blockquote>
-<blockquote>📝 编辑：豆豆龙 · 档案管理助手 · 22:00 cron（deliver: local，不推送微信）</blockquote>
-<blockquote>⚠️ 窗口覆盖度：11-02 → 11-08 <strong>daily-brief 覆盖 6/7（86%），11-07 单日缺失</strong>（累计空档仍为 10-07 → 10-24 共 18 天 + 11-07 共 19 天）。<strong>本窗口的结构性变化有两条，且方向相反：①内容生成侧在 11-08 完全恢复</strong>——主推送（06:51）、宏观早报（07:02）、十大热点汇编（08:31）、cron 体检（09:01）、GitHub 热榜（09:32）、上海天气（11:01）、36氪（07:31）<strong>七个 agent 型任务全部正常产出</strong>，<code>daily-brief/2026-11-08.md</code> 正常落盘，11-07 的采集侧断链<strong>没有复发</strong>；<strong>②推送侧在同一时刻失败</strong>——11-08 的三次投递（06:51 主推送、07:02 宏观早报、09:01 cron 体检）全部 <code>delivery_failed</code>，错误为 <code>iLink sendmessage session not ready: ret=-2 ... the user must send the bot a message first (or re-pair)</code>，微信 token 保活脚本（纯脚本 <code>no_agent</code>，不经 LLM）在 20:33 报「距上次入站 24.0h > 14h」。<strong>这与上一窗口定案的「采集侧断链 vs 推送侧失败是两回事」完全吻合：本窗口是纯推送侧故障，采集侧健康。</strong> 同时本窗口出现一条<strong>新证据</strong>：11-07 那次"所有 agent 型任务集体超时"并非本窗口复发，说明 11-07 是一次孤立事件而非系统性配置问题。<strong>内容主线方面，本窗口是过去三周以来 AI 泡沫叙事最完整的一次闭环：从 11-06「估值被击穿」→ 11-07「资金成本被钉死」→ 本窗口「现金流被审判 + 大厂产品被自己的模型淘汰」。</strong></blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 75 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（6 大主线）</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">素材链路诊断</a><a href="#section-6">附：本次执行自检</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>周报汇总 · 2026-11-08</h1>
+<blockquote class="article-note">📅 7 日窗口版（2026-11-02 → 2026-11-08）｜cron 链路<strong>连续第 15 天产出周报</strong>，<strong>素材采集侧在窗口最后一天全面恢复</strong>（11-08 六个 agent 型任务全部产出）</blockquote>
+<blockquote class="article-note">📚 数据源：原始素材最近 7 天新增 <strong>8 份</strong> .md —— <code>daily-brief/2026-11-08.md</code>（7303 B / 10 条）+ <code>daily-brief/2026-11-06.md</code>（8463 B / 12 条）+ <code>daily-brief/2026-11-05.md</code>（9280 B / 10 条）+ <code>daily-brief/2026-11-04.md</code>（7592 B / 10 条）+ <code>daily-brief/2026-11-03.md</code>（5900 B / 10 条）+ <code>daily-brief/2026-11-02.md</code>（8817 B / 10 条）+ <code>daily-news-push/2026-11-04_豆豆龙-每日新闻_AI要闻.md</code>（5726 B / 29 条）+ <code>daily-news-push/2026-11-02_豆豆龙-每日新闻_AI要闻.md</code>（5461 B / 19 条）｜另从 cron 输出存档补录 <strong>8 份</strong> —— <code>f0c7de023e77/2026-11-08_06-51-10.md</code>（5752 B / 主推送每日新闻 15 条 + AI 数码要闻 15 条）+ <code>c29f80fe0f7f/2026-11-08_07-02-33.md</code>（14258 B / 宏观经济早报全文 5214 字符）+ <code>b40fc09f48b8/2026-11-08_08-31-26.md</code>（9722 B / 十大热点汇编，<strong>与 daily-brief/11-08 同源</strong>）+ <code>68f676cab791/2026-11-08_09-32-02.md</code>（8337 B / GitHub 热榜 5 条）+ <code>85bab5f7e08a/2026-11-08_07-31-00.md</code>（2649 B / 36氪摘要 5 条）+ <code>30fcd05af8da/2026-11-08_11-01-04.md</code>（2707 B / 上海天气）+ <code>edeedc6bbb9e/2026-11-08_09-01-02.md</code>（1991 B / cron 体检通过）+ <code>3d2341b0ab37/2026-11-06_20-00-44.md</code>（韭研公社，<strong>窗口内最后一份有效产出</strong>）</blockquote>
+<blockquote class="">📝 编辑：豆豆龙 · 档案管理助手 · 22:00 cron（deliver: local，不推送微信）</blockquote>
+<blockquote class="article-note">⚠️ 窗口覆盖度：11-02 → 11-08 <strong>daily-brief 覆盖 6/7（86%），11-07 单日缺失</strong>（累计空档仍为 10-07 → 10-24 共 18 天 + 11-07 共 19 天）。<strong>本窗口的结构性变化有两条，且方向相反：①内容生成侧在 11-08 完全恢复</strong>——主推送（06:51）、宏观早报（07:02）、十大热点汇编（08:31）、cron 体检（09:01）、GitHub 热榜（09:32）、上海天气（11:01）、36氪（07:31）<strong>七个 agent 型任务全部正常产出</strong>，<code>daily-brief/2026-11-08.md</code> 正常落盘，11-07 的采集侧断链<strong>没有复发</strong>；<strong>②推送侧在同一时刻失败</strong>——11-08 的三次投递（06:51 主推送、07:02 宏观早报、09:01 cron 体检）全部 <code>delivery_failed</code>，错误为 <code>iLink sendmessage session not ready: ret=-2 ... the user must send the bot a message first (or re-pair)</code>，微信 token 保活脚本（纯脚本 <code>no_agent</code>，不经 LLM）在 20:33 报「距上次入站 24.0h > 14h」。<strong>这与上一窗口定案的「采集侧断链 vs 推送侧失败是两回事」完全吻合：本窗口是纯推送侧故障，采集侧健康。</strong> 同时本窗口出现一条<strong>新证据</strong>：11-07 那次"所有 agent 型任务集体超时"并非本窗口复发，说明 11-07 是一次孤立事件而非系统性配置问题。<strong>内容主线方面，本窗口是过去三周以来 AI 泡沫叙事最完整的一次闭环：从 11-06「估值被击穿」→ 11-07「资金成本被钉死」→ 本窗口「现金流被审判 + 大厂产品被自己的模型淘汰」。</strong></blockquote>
 <hr>
-<h2>📊 一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>11-08 是"AI 泡沫从估值击穿走向现金流审判、而大厂 AI 产品开始被自己的模型淘汰"的一天——</strong>估值端：Anthropic 秘密递件时瞄准 2 万亿美元估值，如今潜在买家讨论区间已降至 1.2–1.3 万亿、<strong>甚至有人只愿给 1.1 万亿</strong>（四连降），触发点是纳指 100 周四单日暴跌 6.4%、市值蒸发 2.3 万亿美元——中期选举后民主党掌控国会，数据中心扩建审查趋严，汇丰凯特纳认为 1 万亿更稳妥；OpenAI 原计划以 1.4 万亿估值募资 300 亿美元，因 AI 板块抛售被迫缩至最多 200 亿、估值 1.25 万亿，首批 110 亿已到账，出资方含 Coatue、普信、软银、红杉、a16z 及一批阿联酋投资人，<strong>CFO Sarah Friar 称三季度收入增长 70%、企业销售额翻倍，仍希望 2027 年上市</strong>；更硬的约束是算力承诺——<strong>截至 9 月底 Anthropic 基础设施支出承诺 8954 亿美元，其中约 698 亿将在 12 个月内到期</strong>；供给端：<strong>约 60 万枚英伟达 H200 滞留香港等待运往内地，北京未批准大规模进口</strong>，美方早已放行、卡住的是中方审批（阿里、腾讯、字节、DeepSeek 各自仅获批约 1 万枚），官方思路是"训练可用 H200、推理必须换国产"，<strong>代价是黑市八卡 H200 服务器涨到 600 万元以上（约为一年前 3 倍）、Blackwell 架构单台超 2000 万</strong>；应用端：<strong>字节"扣子"（Coze）企业标准版与旗舰版 11 月 30 日起停止新售、旧版套餐 12 月 31 日下线、新版最晚 2027 年底全面下线</strong>，此前 8 月扣子团队已并入豆包体系，字节前员工一针见血"扣子不是被 AI 淘汰，是被'模型自己会规划'淘汰"，<strong>腾讯元器也接连下线，大厂 AI 产品进入洗牌清退期</strong>；入口战：腾讯 WorkBuddy 桌面端月访问 8534 万次断层第一、企业版已覆盖半数中国 500 强，字节豆包工作在 SuperCLUE 端到端测评 85.33 分居首、深度嵌入飞书可调用企业聊天记录与会议纪要，业内判断企业级办公 Agent 主战场三足鼎立、<strong>独立开发平台的搭建发布使用环节将逐渐被整合进 AI 办公平台</strong>；硬件与商品端：RTX 50 系列受海外停产传闻刺激连涨 11 个交易日、10 月 28 日突然掉头（RTX 5080 从近 2 万元跌至 1.6 万元、回调两成，均价仍是建议零售价 1.7 倍，10 月外国客户销售额占华强北商户 50% 以上），<strong>黄金也不避险了——自 1 月 29 日逼近 5600 美元/盎司的高点起最大回撤超 30%、10 月单月跌 6.8%、金饰克价跌至 1215 元、高盛时隔两个月再度下修黄金目标超 10%</strong>；宏观侧（本窗口唯一系统性变化）：<strong>10 月美国非农 +16.5 万人远超预期 +6.5 万、8 月与 9 月合计上修 +8.4 万、失业率降至 4.1%、平均时薪同比 +3.1%</strong>，CME FedWatch 上 <strong>12 月加息 25bp 概率升至 80.0%</strong>，11 月密歇根大学消费者信心初值 51.0（前值 48.0）、一年通胀预期降至 4.3%，<strong>英国央行 11-05 加息 25bp 至 4.00%（2023 年 8 月以来首次，MPC 8:1，贝利称若中东冲突持续"不太可能是最后一次"）</strong>，10 月 ISM 制造业 55.5、服务业 54.5，三季度 GDP 环比折年 +3.4%、劳动生产率 +3.6%、单位劳动力成本 -0.7%；中国侧 10 月制造业 PMI 49.3%（大型 50.2%／中型 48.4%／小型 47.5%）、非制造业 49.7%、综合 49.7%，9 月 CPI +0.9%／核心 +1.0%／PPI +5.0%、社融存量 468.17 万亿同比 +7.1%、M2 +7.2%／M1 +3.2%，<strong>10 月末外汇储备 34051.78 亿美元、黄金储备连续第 24 个月增持</strong>，<strong>10 月 30 日起隔夜逆回购利率 1.25% 接棒成为主要政策利率、利率走廊收窄至 1.0%–1.5%</strong>，LPR 1Y 3.00%／5Y+ 3.50% 连续第 17 个月不变，<strong>11 月 15 日起外汇存款准备金率由 4% 上调至 6%（近五年首次）</strong>；市场表现：11-06 标普 500 +0.31% 报 7376.86、纳指 +1.09%、道指 -0.46%、VIX 回落 9.0% 至 25.64，美元指数 102.26（+0.77%，6 月 17 日以来最大涨幅），现货黄金 4059.90（-0.7%），布伦特 98.32、WTI 90.83（周线分别跌约 16%、13%），<strong>中国 10 年期国债收益率 1.5685% 下行 2bp 创历史新低、30 年期"26 超长特别国债 04"报 2.032% 创 2025 年 8 月以来新低</strong>；政策与地缘：国务院常务会议（11-06）提出完善资本市场稳市机制，<strong>现房销售扩围至 23 个省市（海南首个省级细则、重庆同日 18 条）</strong>，何立峰 11-06 晚与美财长贝森特、贸易代表格里尔视频通话，商务部对原产于美国的进口正丙醇自 11 月 6 日起继续征收反补贴税 5 年、扩美农产品采购以"300 亿对 300 亿"对等降税安排落地为前提，第九届进博会 11-05 上海开幕（162 个国家和地区、4142 家境外企业、展览面积首破 44 万㎡），<strong>伊朗周四再袭霍尔木兹海峡三艘油轮、UKMTO 显示遇袭速率接近纪录</strong>，法国连续第四周末抗议 14.6 万人上街、波兰克拉科夫市中心枪手案 6 死 12 伤；AI 技术侧：<strong>METR 独立评估称 Anthropic 的 AI 研发提速约 2 倍、约八成加速归因于自用 AI，可能已越过 Anthropic 自身预警阈值</strong>，微软终止甲骨文 AI 算力租约（芯片过时）、退出 Nscale 德州扩容，谷歌 170 亿美元收购 Crusoe 怀俄明州 AI 数据中心，腾讯混元 Hy4 正式版幻觉错误率从 23.1% 降至 5.6%、美团 LongCat-2.5（1.6 万亿参数原生多模态、全程国产算力训练、每 token 激活约 480 亿）；<strong>链路侧（本窗口唯一新变量）：11-08 内容生成全面恢复（七个 agent 型任务全部产出、daily-brief 正常落盘），但推送侧同刻失败——三次投递全部 <code>iLink sendmessage session not ready: ret=-2</code>，微信保活脚本报「距上次入站 24.0h > 14h」，兜底任务 22:00 补推 2 条均失败（第 37/40 次与第 35/40 次）</strong>。</p>
 <hr>
-<h2>🧭 主题分组（6 大主线）</h2>
+<h2 id="section-2">主题分组（6 大主线）</h2>
 <h3>主线 ① AI 泡沫的第三次转向：从"估值击穿"到"现金流审判"</h3>
 <p><strong>核心论点</strong>：本窗口是过去三周以来 AI 泡沫叙事最完整的一次闭环。11-06 周报的判断是"估值本身击穿"，11-07 周报补上了"资金成本"这一条腿（10 月非农 +16.5 万 → 12 月加息概率 66%-70% 跳升至 77%-80%）。<strong>本窗口补上的是第三条腿，也是最硬的一条：现金流。</strong> 具体表现为三个同时发生的下修——<strong>Anthropic 估值从递件时的 2 万亿降到讨论区间 1.2–1.3 万亿、甚至有人只给 1.1 万亿（连降四次）；OpenAI 募资从 300 亿缩到最多 200 亿、估值从 1.4 万亿降到 1.25 万亿；而基本面侧同一时期是 OpenAI 三季度收入增长 70%、企业销售额翻倍。</strong> 这组对照极其关键：<strong>收入在涨、估值在跌、融资在缩——三者同时发生，只有一个解释：市场不再为增长定价，而是开始算"每赚 1 美元收入要烧几美元算力"。</strong> 素材给出的答案是 8954 亿美元：<strong>截至 9 月底 Anthropic 基础设施支出承诺 8954 亿美元，其中约 698 亿将在 12 个月内到期。</strong></p>
 <p><strong>证据一：Anthropic 估值四连降，每一级台阶都对应一个具体事件。</strong> 11-08 daily-brief：<strong>Anthropic 秘密递件时瞄准 2 万亿美元估值，如今潜在买家讨论区间已降至 1.2–1.3 万亿，甚至有人只愿给 1.1 万亿；触发点是纳指 100 周四单日暴跌 6.4%、市值蒸发 2.3 万亿美元——美国中期选举后民主党掌控国会，数据中心扩建审查趋严；汇丰凯特纳认为 1 万亿更稳妥；更硬的约束是算力承诺：截至 9 月底基础设施支出承诺 8954 亿美元，其中约 698 亿将在 12 个月内到期。</strong> <strong>注意这条因果链的精确度：估值下修的直接触发不是"AI 不行"，而是"数据中心扩建审查趋严"（政治许可）——这与 11-07 周报记录的"国会数据中心暂停令议程"是同一条线的第二次兑现。上窗口是议程，本窗口是买家在路演前重新算账。</strong></p>
@@ -165,7 +170,7 @@ nav a { color: #0A2540; text-decoration: none }
 </ul>
 <p><strong>关联点</strong>：主线 ⑥ ↔ 主线 ①（<strong>推送侧失败不影响内容侧产出，本窗口全部 8 个主线的内容证据都来自"生成成功但没送出去"的任务——这恰好证明档案助手 cron 的价值不在推送，而在落盘与归档</strong>）；主线 ⑥ ↔ 主线 ⑤（<strong>推送侧失败的 14 小时入站阈值与主线⑤的"中国 10 年期国债创历史新低"无关，但与主线①的"12 月加息概率 80%"同属"资金成本"这条线——一条在利率市场，一条在消息通道，都指向同一个"资金在重新定价"的环境</strong>）；主线 ⑥ ↔ 主线 ④（<strong>Claude Code 密钥泄露事件的技术启示与本窗口的运维启示同构：默认不安全的配置 + 缺失的监控，最终都由人承担代价——本窗口的"入站空闲 24 小时无人察觉"就是同一个模式</strong>）</p>
 <hr>
-<h2>🔗 主题关联图</h2>
+<h2 id="section-3">主题关联图</h2>
 <p><code>`</code></p>
 <p>        [11-08 采集侧全面恢复 ✅ + 推送侧断链 ❌]</p>
 <p>                    │</p>
@@ -234,7 +239,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>附带一条方法论层面的进展：<strong>宏观早报"未来数据过滤"本窗口实测生效</strong>（10 月 CPI/PPI 正确标注为「待公布（11-09 09:30）」），推翻了 11-07 的自曝矛盾——上一窗口提出的"发布日历注入 + 生成后机械过滤"两道防线，第二道已起作用</li>
 </ul>
 <hr>
-<h2>📚 数据源</h2>
+<h2 id="section-4">数据源</h2>
 <h3>原始素材（<code>知识库目录</code>，最近 7 天新增 <strong>8 份</strong> / 63406 字节 / 110 条）</h3>
 <p>| 日期 | 文件 | 字节 | 条数 | 备注 |</p>
 <p>|------|------|------|------|------|</p>
@@ -273,7 +278,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li><strong>宏观早报：连续第 2 天成功产出</strong>（11-07 16033 B → 11-08 14258 B），且<strong>首次正确处理未来发布数据</strong></li>
 </ul>
 <hr>
-<h2>⚠️ 素材链路诊断</h2>
+<h2 id="section-5">素材链路诊断</h2>
 <h3>cron 任务状态（本次运行前实测，2026-11-08 22:0x）</h3>
 <p>| 任务 | Job ID | 11-08 状态 | 说明 |</p>
 <p>|------|--------|-----------|------|</p>
@@ -298,7 +303,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>7. <strong>✅ cron 体检任务 09:01 跑通「cron 体检通过」</strong>——cron 配置层面无 ERROR，本窗口不需要任何配置层面的修复。</p>
 <p>8. <strong>🆕 数据质量提醒（沿用并强化 11-04 周报的结论）</strong>：<code>daily-brief</code>（08:30 落盘）记录的是<strong>前一交易日</strong>收盘，韭研公社（20:00 落盘）记录的是<strong>当日</strong>收盘。本窗口同时具备两个口径（daily-brief 11-06 记 11-05 收盘 A 股 2.14 万亿 4869 家上涨；韭研公社 11-06 20:00 记 11-06 收盘与盘面结构），本报告已并置，未采信单一口径。<strong>建议后续在 daily-brief 文件头部区分标注「采集时间」与「数据所属交易日」</strong>——这一点连续两个窗口被记录，仍未实施。</p>
 <hr>
-<h2>📌 附：本次执行自检</h2>
+<h2 id="section-6">附：本次执行自检</h2>
 <ul>
 <li>[x] <strong>先写 weekly 文件</strong>：<code>知识库目录</code>（步骤 1）</li>
 <li>[x] <strong>数据范围为最近 7 天（11-02 → 11-08）而非 3 天</strong>：原始素材 8 份（daily-brief 6 + daily-news-push 2）+ cron 存档补录 8 份</li>
@@ -313,5 +318,25 @@ nav a { color: #0A2540; text-decoration: none }
 <hr>
 <p><em>本报告由「豆豆龙-档案管理助手」cron（job_id <code>89ea7e1938d3</code>）于 2026-11-08 22:00 CST 自动生成，deliver: local。</em></p>
 <p><em>数据源截止：2026-11-08 22:00 CST 之前落盘的全部素材。</em></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

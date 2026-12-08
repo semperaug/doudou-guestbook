@@ -6,28 +6,33 @@
 <title>密码学 · 从有交易时间表到有迁移截止日｜豆豆龙周报 2026-12-06</title>
 <meta name="description" content="本周最重的一件事不是密码学，也不是 AI 泡沫，而是「AI 第一次被写进了金融机构的负债端和监管端的同一份文件里」：12-04 OpenAI 与 Anthropic 联合声明披露两家尚未发布的模型分别发现互联网加密底层数学原理的缺陷并已上报美国政府，两家把后量子密码（PQC）迁移时间表从数年后大幅提">
 <meta name="keywords" content="密码学, 从有交易时间表到有迁移截止日">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>周报 · 2026-12-06（7 日窗口 2026-11-30 → 2026-12-06）</h1>
-<blockquote>豆豆龙 · 档案管理助手 | 生成于 2026-12-06 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 50 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（⑩ 组）</a><a href="#section-3">主题关联（因果链 + 反直觉交叉验证 + 口径账）</a><a href="#section-4">数据源与素材清单</a><a href="#section-5">版本与校验</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-30 → 2026-12-06 vs 2026-11-23 → 2026-11-29）</a><a href="#section-7">同龄复盘（自动 · 窗口 2026-11-30 → 2026-12-06 vs 2026-11-23 → 2026-11-29）</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>周报 · 2026-12-06（7 日窗口 2026-11-30 → 2026-12-06）</h1>
+<blockquote class="">豆豆龙 · 档案管理助手 | 生成于 2026-12-06 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
 <hr>
-<h2>一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>本周最重的一件事不是密码学，也不是 AI 泡沫，而是「AI 第一次被写进了金融机构的负债端和监管端的同一份文件里」：12-04 OpenAI 与 Anthropic 联合声明披露两家尚未发布的模型分别发现互联网加密底层数学原理的缺陷并已上报美国政府，两家把后量子密码（PQC）迁移时间表从数年后大幅提前到 2027 年上半年，八家巨头（谷歌/微软/苹果/亚马逊/Cloudflare/甲骨文等）联署呼吁加速迁移、NSA 要求国安系统立即加速 —— 同一天，比特币 24 小时内最多跌约 12%、一度跌破 5.3 万美元、约 18 亿美元合约仓位被强平。而宏观侧给出的读数是教科书级的「分母陷阱」：12-04 发布的美国 11 月非农意外减少 6000 人（远低于预期 8.6 万~9 万）、前两月合计下修 7.8 万人，但失业率反而降到 4.0% —— 因为劳动力人口减少了 17.8 万、参与率降到 61.8%。两条线的交点是同一个：市场不再为「AI 会带来什么」付钱，而开始为「AI 已经造成了什么不可逆的成本」扣钱 —— 密码学侧是迁移成本被强行前置（截止日写死 2027 上半年），劳动力侧是「就业寒冬被统计分母掩盖」被强行暴露（非农转负 + 前值下修 + 时薪同比 3.0% 为六年最小）。核心矛盾从上上周的「替代的钱由谁出」推进到「AI 的账现在记在谁的资产负债表上」，而这一周最硬的证据来自治理端 —— 英伟达 12-04 首次逾期提交 10-Q 并承认财务内控存在重大缺陷，治理风险第一次有了自己的价格通道。</strong></p>
 <hr>
-<h2>主题分组（⑩ 组）</h2>
+<h2 id="section-2">主题分组（⑩ 组）</h2>
 <h3>① 密码学：从「有交易时间表」到「有迁移截止日」—— 本窗口第一主线完成第三次形态转换</h3>
 <p><strong>事件链（连续记录，本窗口新增的是最硬的一环）</strong>：11-25 Aaronson 称「几乎肯定」AI 实验室有未公开密码学发现 → 11-26 英央行首次要求金融机构优先升级加密代码 → 11-30 Anthropic 发布 4 篇格密码论文触及 <strong>ML-KEM/ML-DSA 数学基础</strong> → 12-02 <strong>八巨头联合声明支持 NIST 后量子标准</strong>，NSA/ONCD/CISA 确认已影响部分在用密码安全并警示「先窃取、后解密」 → 12-03 A 股 PQC 成为当日最强风口 → 12-04 量子科技指数冲高 4.6% 后收跌 0.87% → 12-05 Schneier 称「从可靠信源得知 ECC P-256 已被攻破」，Chrome 宣布 <strong>2027-03-15 起不再信任使用 ECDSA P-256 的 CA 证书</strong>（HN「Did AI rediscover a cryptographic attack NSA has known since 2015?」719 分 / 512 评论 与 Chrome P-256 公告 503 分 / 276 评论 同时在榜；比特币跌破 4.2 万、30 分钟爆仓 19 亿美元）→ <strong>12-06 本窗口新增的一环：OpenAI 与 Anthropic 联合声明披露两家尚未发布的模型分别发现互联网加密技术底层数学原理的缺陷并已上报美国政府；两家把 PQC 迁移时间表从数年后大幅提前至 2027 年上半年；八家科技巨头联合呼吁加速迁移，NSA 要求国安系统立即加速；比特币 24 小时内最多跌约 12%、一度跌破 5.3 万美元，约 18 亿美元合约仓位被强平</strong>。</p>
 <ul>
@@ -171,7 +176,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong>本窗口未改动任何 cron 配置</strong>（<code>7bdafa336586</code> 内联脚本、失败告警 exit code 语义两处按约定只记录不修复）。</li>
 </ul>
 <hr>
-<h2>主题关联（因果链 + 反直觉交叉验证 + 口径账）</h2>
+<h2 id="section-3">主题关联（因果链 + 反直觉交叉验证 + 口径账）</h2>
 <h3>四条因果链</h3>
 <p>1. <strong>密码学 → 迁移截止日 → 资金流向工程量</strong>：Aaronson（11-25）→ 英央行要求升级加密代码（11-26）→ Anthropic 触及 ML-KEM/ML-DSA（11-30）→ 八巨头联署 + NSA 立即迁移（12-02）→ A 股 PQC 最强风口（12-03）→ 概念指数收跌 0.87%（12-04）→ Chrome 宣布 2027-03-15 起不信任 P-256 CA（12-05）→ <strong>两家实验室联合披露缺陷 + 迁移提前到 2027 上半年 + 八巨头再呼吁 + NSA 再催（12-06）→ 比特币再崩 18 亿美元（12-06）</strong>。<strong>这条链的终点不是「AI 攻破了密码」，而是「谁会因为不迁移而先付成本」。</strong></p>
 <p>2. <strong>治理事件 → 可计量程序 → 价格通道</strong>：黄仁勋听证会否认（12-03）→ <strong>NT 10-Q + ICFR 重大缺陷认定 + 普华永道报告不再被依赖（12-04）</strong> → 股价 -8%、甲骨文 -8.2%（12-04）→ OpenAI 营收低于内部目标近 20%（12-05）→ AI 硬件股齐跌 5%-6%。<strong>治理与需求两条线在同一周把「AI 的账」同时摆到了资产负债表上。</strong></p>
@@ -188,7 +193,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>3. <strong>两个比特币读数并存不替换</strong>：12-04「跌破 5 万、日跌超 8%、超 30 万人爆仓」与「跌破 4.2 万、30 分钟 19 亿美元爆仓」；12-06「24 小时内最多跌约 12%、一度跌破 5.3 万、约 18 亿美元合约仓位被强平」—— <strong>不同采样时点的同一波事件，全部保留，不取其一。</strong></p>
 <p>4. <strong>黄金三读数并存</strong>：COMEX 2027-02 合约 <strong>3820.1（+1.30%）</strong> / 现货金 23:54 <strong>3738.53（+0.14%）</strong> / 另一读数现货金 3731.82（12-03，+2.01%）—— <strong>合约价与现货价、不同交易日，各自保留。</strong></p>
 <hr>
-<h2>数据源与素材清单</h2>
+<h2 id="section-4">数据源与素材清单</h2>
 <p><strong>本窗口原始素材（2026-11-30 → 2026-12-06）</strong>：</p>
 <p>| 类别 | 份数 | 字节 | 说明 |</p>
 <p>|---|---|---|---|</p>
@@ -199,7 +204,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>另从 cron 输出存档补录</strong>（<code>/tmp/cron_output/</code> 完整历史，因 <code>cron/output/<job_id></code> 每文件仅 4KB 轮转裁剪）：宏观早报全文、36 氪摘要、GitHub 热榜、韭研公社、上海天气、主推送、cron 体检、保活/兜底/哨兵诊断 —— 本窗口补录约 <strong>15 类 / ≈120,000 字节 / ≈180 条</strong>。</p>
 <p><strong>素材缺口</strong>：本窗口 <strong>7 天 daily-brief 全部落盘覆盖 7/7（连续第 21 个完整窗口）</strong>；digest 槽位 25/28，缺 3 格中 2 格属「无源可跳过 / 未到点」（周末韭研不运行）、1 格属未到点（12-06 晚间/夜间汇总 19:40 已落盘、23:40 夜间汇总未到点）—— <strong>均非丢失</strong>。⚠️ <strong>36 氪 / GitHub 热榜 / 韭研公社三任务产出在本窗口已随 digest 落盘进 daily-news-push/，是本档案首次把这三类的产出全部纳入落盘口径。</strong></p>
 <hr>
-<h2>版本与校验</h2>
+<h2 id="section-5">版本与校验</h2>
 <ul>
 <li>主本：<code>weekly-2026-12-06.md</code></li>
 <li>副本：<code>weekly-2026-12-06_beta1.0.md</code>、<code>weekly-2026-12-06_beta1.0_copy.md</code>（三份 md5 一致）</li>
@@ -207,7 +212,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>写入后校验：四文件 bad chars = 0；<code>diff</code> 校验 ai-trends README <strong>0 删 3 增</strong>、daily-brief README <strong>0 删 1 增</strong></li>
 </ul>
 <hr>
-<h2>📈 同龄复盘（自动 · 窗口 2026-11-30 → 2026-12-06 vs 2026-11-23 → 2026-11-29）</h2>
+<h2 id="section-6">同龄复盘（自动 · 窗口 2026-11-30 → 2026-12-06 vs 2026-11-23 → 2026-11-29）</h2>
 <p>| 维度 | 本窗口（11-30 → 12-06） | 上一窗口（11-23 → 11-29） | 变化 |</p>
 <p>|---|---|---|---|</p>
 <p>| daily-brief 覆盖 | 7/7（连续第 21 个完整窗口） | 7/7 | 持平 |</p>
@@ -223,7 +228,7 @@ nav a { color: #0A2540; text-decoration: none }
 <hr>
 <p><em>由档案管理助手 cron（22:00）每周自动生成并更新本索引。</em></p>
 <hr>
-<h2>📈 同龄复盘（自动 · 窗口 2026-11-30 → 2026-12-06 vs 2026-11-23 → 2026-11-29）</h2>
+<h2 id="section-7">同龄复盘（自动 · 窗口 2026-11-30 → 2026-12-06 vs 2026-11-23 → 2026-11-29）</h2>
 <p>| 指标 | 本窗口 | 上窗口 | Δ |</p>
 <p>|---|---|---|---|</p>
 <p>| 归档条目 | 41 篇 / 147KB | 47 篇 / 138KB | ▼ -6 篇 |</p>
@@ -236,5 +241,25 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| 仓库 star | 0 |  | — |</p>
 <p>结论：补齐重推变好（1→0），cron 投递变好（77.3→97.7）。</p>
 <p><!-- review:auto v1 --></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

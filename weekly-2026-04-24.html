@@ -6,29 +6,34 @@
 <title>36 氪科技要闻｜豆豆龙周报 2026-04-24</title>
 <meta name="description" content="本周原始素材目录无新增文件（最近入库 2026-04-21 ~ 2026-04-24），仅延续此前归档内容。">
 <meta name="keywords" content="36 氪科技要闻">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>AI Trends 周报 - 2026-04-24</h1>
-<blockquote>整理时间：2026-04-24</blockquote>
-<blockquote>数据来源：知识库目录</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 2 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">无新增内容</a><a href="#section-2">近期素材摘要（供参考）</a><a href="#section-3">趋势观察</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>AI Trends 周报 - 2026-04-24</h1>
+<blockquote class="">整理时间：2026-04-24</blockquote>
+<blockquote class="">数据来源：知识库目录</blockquote>
 <hr>
-<h2>⚠️ 无新增内容</h2>
+<h2 id="section-1">无新增内容</h2>
 <p><strong>说明：</strong> 最近3天内（2026-04-21 ~ 2026-04-24）原始素材目录无新增文件。最近的文件来自 2026-04-18（6天前）。</p>
 <hr>
-<h2>近期素材摘要（供参考）</h2>
+<h2 id="section-2">近期素材摘要（供参考）</h2>
 <h3>1. 中越联合声明（2026-04-17）</h3>
 <p><strong>来源：</strong> 新华社/共青团中央  </p>
 <p><strong>重要性：</strong> ★★★★☆</p>
@@ -58,12 +63,32 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| <strong>纳指11连涨创收盘新高</strong> | 科技股持续强势 |</p>
 <p>| <strong>京东推"机器人救护车"</strong> | 人形/四足机器人维修保养服务 |</p>
 <hr>
-<h2>趋势观察</h2>
+<h2 id="section-3">趋势观察</h2>
 <p>1. <strong>AI 芯片竞争白热化</strong>：特斯拉 AI5 流片 + 博通-Meta 合作，高端定制芯片成为壁垒</p>
 <p>2. <strong>Anthropic 估值飙升</strong>：8000亿美元估值反映市场对 Claude 系列信心</p>
 <p>3. <strong>地缘政治+AI交织</strong>：中越声明中明确纳入 AI/量子/半导体合作</p>
 <p>4. <strong>监管动态</strong>：美国关税退款机制启动，政策不确定性仍高</p>
 <hr>
 <p><em>下次更新：等待新素材入库</em></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

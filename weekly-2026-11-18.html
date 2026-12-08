@@ -6,30 +6,35 @@
 <title>🔴 采集链路在 11-17→11-18 夜间整体重构｜豆豆龙周报 2026-11-18</title>
 <meta name="description" content="本周的定价权交给了「算力的稀缺」而不是「算力的增长」——SemiAnalysis 把 2028 年 AI 加速器资本开支预测砍掉 28% 之后，">
 <meta name="keywords" content="🔴 采集链路在 11-17, 11-18 夜间整体重构">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>Weekly · 2026-11-18</h1>
-<blockquote>豆豆龙档案管理助手 · 7 日窗口版（11-12 → 11-18）</blockquote>
-<blockquote>生成时间：2026-11-18 22:20 CST ｜ 素材范围：<code>知识库目录</code> 最近 7 天新增 .md + cron 输出存档补录</blockquote>
-<blockquote>版本：<strong>beta1.1</strong>（22:20 正式轮，续 17:43 早轮）—— 新增 18:20 韭研公社 11-18 收盘、19:40 晚间汇总、21:13 保活、22:17 兜底四份素材；主本 <code>weekly-2026-11-18.md</code> 与 <code>weekly-2026-11-18_beta1.0.md</code>（17:43 轮）保留作对照</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 56 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（本窗口最重要的结构性变化）</a><a href="#section-6">窗口内的自我修正</a><a href="#section-7">本窗口四个「第一次」</a><a href="#section-8">🆕 22:20 轮补充的三个「第一次」</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>Weekly · 2026-11-18</h1>
+<blockquote class="article-note">豆豆龙档案管理助手 · 7 日窗口版（11-12 → 11-18）</blockquote>
+<blockquote class="">生成时间：2026-11-18 22:20 CST ｜ 素材范围：<code>知识库目录</code> 最近 7 天新增 .md + cron 输出存档补录</blockquote>
+<blockquote class="">版本：<strong>beta1.1</strong>（22:20 正式轮，续 17:43 早轮）—— 新增 18:20 韭研公社 11-18 收盘、19:40 晚间汇总、21:13 保活、22:17 兜底四份素材；主本 <code>weekly-2026-11-18.md</code> 与 <code>weekly-2026-11-18_beta1.0.md</code>（17:43 轮）保留作对照</blockquote>
 <hr>
-<h2>一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>本周的定价权交给了「算力的稀缺」而不是「算力的增长」——SemiAnalysis 把 2028 年 AI 加速器资本开支预测砍掉 28% 之后，英伟达用一份超预期的财报（1158 亿美元营收 + 1500 亿回购）证明「需求还在」，但费半同期两月跌近 24% 创 2008 年来最差、BIS 新规把管制推进到「远程访问权」、DeepSeek 给全球调用量第一的模型设了免费用户限额——三条线合起来说明：市场不再为「增长故事」付钱，只为「谁能持续拿到算力、谁能把算力变成可验证的现金流」付钱；11-18 当日 A 股收盘补齐后这条链完整落地——</strong>缩量到 1.37 万亿创年内新低、超 4100 股下跌的同时涨停 41 家，主线从「讲故事」整体撤向「卖硬件」（算力租赁 / 华为昇腾 / PCB），而 Token 经济与算力调度成为新叙事<strong>；同时本周链路出现本档案最大的一次结构性重构——采集端从「按 job 命名落盘」整体切到「按时段命名汇总落盘 + 全链路 suppressed 不推送」，推送侧连续失败 11 天后于 11-17 半开、11-18 仅剩一条体检送达。</strong></p>
 <hr>
-<h2>主题分组</h2>
+<h2 id="section-2">主题分组</h2>
 <h3>主题①算力供给预期被正式下修 → 从「增长故事」切换到「算力稀缺定价」</h3>
 <ul>
 <li><strong>SemiAnalysis 大砍 AI 资本开支预测（11-13 模型更新，本档案上周已记录，本周完成闭环）</strong>：2028 年全球 AI 加速器资本开支预测从 1.054 万亿美元下调至 <strong>7580 亿美元（-28%）</strong>、2029 年 -41%、2030 年从 1.531 万亿降至 9230 亿（<strong>-41%</strong>）；英伟达按计算收入口径出货预测 2027—2030 年分别 <strong>-22% / -39% / -56% / -66%</strong>；Feynman 系列平均售价假设从约 11 万美元降至约 7.8 万美元；<strong>五年硅片出货面积同时下调 17%</strong>。机构明确声明「下修未计入黄仁勋辞任因素」→ 治理事件与供给预期是两条独立定价轴。</li>
@@ -122,7 +127,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>上海天气 11-18：早间阴有短时小雨 13—14℃、午间转多云最高 15℃、<strong>傍晚降至 10℃ 体感断崖</strong>、夜间最低 9℃ 上下；<strong>大风蓝色预警 + 7 个郊区寒潮蓝色预警</strong>、AQI 约 130—150；<strong>明晨中心城区最低 6℃、郊区 2—4℃ 且有霜或暗霜</strong>。</li>
 </ul>
 <hr>
-<h2>主题关联图</h2>
+<h2 id="section-3">主题关联图</h2>
 <p><code>`</code></p>
 <p>                        ┌──────────────────────────┐</p>
 <p>                        │  算力供给预期被下修 -28%  │</p>
@@ -176,7 +181,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>一句话关联</strong>：算力供给预期下修 → 算力从「商品」变「稀缺品」 → 稀缺品定价权落到四类主体（能拿到货的租赁方、能变现的云厂商、被封锁方的替代供应链、能把算力卖到海外的国产运营商）→ 但这条链上每一环都被一个更硬约束盖住：<strong>远程访问权（管制）+ 加息折现率（5.133%）+ 治理敞口（19 万请愿无果）</strong>。</p>
 <p><strong>🆕 本轮（22:20）补齐的一环</strong>：17:43 轮画的是「稀缺如何形成」，本轮补上「稀缺如何被定价」——<strong>租赁价全面上涨（交易层）+ A 股缩量结构行情（权益层）两处独立验证</strong>。同时出现一个必须并列的反直觉读数：<strong>算力利用率仅 30%—40%</strong>，说明「稀缺」不是纯物理短缺，还有「调不动」的调度层稀缺 → <strong>判据表建议从六条扩到七条，新增「算力的可调度性」。</strong></p>
 <hr>
-<h2>数据源</h2>
+<h2 id="section-4">数据源</h2>
 <h3>本窗口原始素材（<code>知识库目录</code> 最近 7 天新增 .md）</h3>
 <p>| 类别 | 文件 | 字节 | 条数 |</p>
 <p>|---|---|---|---|</p>
@@ -233,8 +238,8 @@ nav a { color: #0A2540; text-decoration: none }
 <li>✅ <strong>韭研公社 11-18 已产出</strong>——<code>executions.db</code> 实测 18:20:44 运行正常，cron 输出 9,048 字节，内容为「2026年11月18日（周三）收盘」。<strong>17:43 轮因运行时刻早于 18:20 而记为「正常未到点」，本轮（22:20）补齐——11-12→11-18 连续 7 天正常产出。</strong></li>
 </ul>
 <hr>
-<h2>链路诊断（本窗口最重要的结构性变化）</h2>
-<h3>🔴 采集链路在 11-17→11-18 夜间整体重构（新事实，本档案首次记录）</h3>
+<h2 id="section-5">链路诊断（本窗口最重要的结构性变化）</h2>
+<h3>采集链路在 11-17→11-18 夜间整体重构（新事实，本档案首次记录）</h3>
 <p><code>jobs.json</code> 现为 <strong>17 个任务</strong>，与 11-17 的 13 个相比<strong>新增 4 个「每日汇总」no_agent 脚本任务 + 1 个「博客同步」任务</strong>，同时<strong>六个既有任务的调度时间全部前移</strong>：</p>
 <p>| 任务 | Job ID | 11-17 及以前 | 11-18 | 变化 |</p>
 <p>|---|---|---|---|---|</p>
@@ -251,7 +256,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| <strong>博客同步</strong> | <strong>87e87d02ec8d</strong> | — | <strong>23:45</strong>（13:33 手动跑过） | <strong>新增（agent 型）</strong> |</p>
 <p>| 档案管理助手 | 89ea7e1938d3 | 22:20 | 22:20 | 不变 |</p>
 <p><strong>读法</strong>：采集链路已从「每个 job 各自产出、各自落盘、各自推送」重构为「<strong>job 产出 → 时段汇总脚本去重合并 → 落盘 <code>digest_{morning,midday,evening,night}.md</code></strong>」。11-18 的早间汇总输出明确写「<strong>2 段, 条目 54 → 去重后 38 (剔除 16 条重复, 0 段整段略过)</strong>」、午间写「<strong>3 段, 条目 22 → 去重后 20 (剔除 2 条重复)</strong>」→ <strong>上一窗口记录的「去重逻辑仍未加」这个问题已被新汇总脚本解决</strong>（在汇总层去重，而非在落盘层）。</p>
-<h3>🔴 推送侧：连续第 4 天失败后，11-18 首次出现「主动不推送」</h3>
+<h3>推送侧：连续第 4 天失败后，11-18 首次出现「主动不推送」</h3>
 <p><code>deliveries.db</code> 实测 11-18 <strong>仅 1 条记录</strong>：<code>09:00 delivered</code>（cron 体检，<code>error=None</code>）。而 <code>executions.db</code> 中 11-18 全部 16 个任务的 <code>delivery_outcome</code> 均为 <strong><code>'suppressed'</code></strong>（唯一例外是 09:00 的 <code>delivered</code>）。</p>
 <p><strong>这与 11-15/16/17 的 <code>failed</code>（<code>iLink sendmessage session not ready: ret=-2</code>）是两种完全不同的形态</strong>：</p>
 <ul>
@@ -272,15 +277,15 @@ nav a { color: #0A2540; text-decoration: none }
 <p>11-18 兜底任务共运行 12 次（00:17 / 02:17 / 03:10 / 04:17 / 05:20 / 06:17 / 06:20 / 08:17 / 10:17 / 12:17 / 18:17 / 20:17 / 22:17），<strong>22:17 那次输出「[2026-11-18 22:17:10] 没有待补推的失败投递, 退出」</strong>。</p>
 <p>→ <strong>这是自 11-16 兜底计数从 7 条骤降到 1 条之后的第二个正面信号</strong>：累计失败投递队列<strong>已彻底清空</strong>。结合当日全部任务 <code>delivery_outcome = suppressed</code>（根本没发起推送、也就不存在 failed 记录），<strong>11-18 是本窗口推送侧最干净的一天</strong>——既没有 failed 堆积，也没有待补推。</p>
 <p>→ ⚠️ <strong>但仍然不能据此判断通道健康</strong>：suppressed 意味着推送被配置层主动关闭，<strong>通道本身的好坏在本日没有被测试过</strong>。老板若要确认 iLink 通道状态，仍需主动发一条真人消息。</p>
-<h3>✅ 采集侧连续第 12 天完全健康</h3>
+<h3>采集侧连续第 12 天完全健康</h3>
 <p>11-18 全部 17 个任务正常产出、时间戳符合调度（05:20 主推送 / 06:20 宏观早报 / 07:40 早间汇总 / 09:00 体检 / 09:10 SuperAgent 体检 / 11:10 36氪 / 11:40 GitHub 热榜 / 12:10 天气 / 12:40 午间汇总 / 13:33 博客同步 / <strong>18:20 韭研公社</strong> / <strong>19:40 晚间汇总</strong> / 21:13 保活 / 兜底 12 次），<strong>daily-brief 落盘 13,434 字节</strong>。<strong>11-07 的 26900 秒集体超时连续 12 天未复发，未改动任何 cron 配置。</strong></p>
-<h3>✅ 晚间汇总链路首次完整验证（11-18 19:40）</h3>
+<h3>晚间汇总链路首次完整验证（11-18 19:40）</h3>
 <p><code>6fe19f605da5</code> 19:40 运行输出：「<strong>晚间汇总: 1 段, 条目 22 → 去重后 20 (剔除 2 条重复, 0 段整段略过), 正文 2710 字</strong>」+「<strong>推送成功, 已存档 2026-11-18_digest_evening.md</strong>」。</p>
 <p>→ <strong>这是本档案首次观测到「job 产出 → 时段汇总脚本 → 落盘 → 脚本自管推送」的完整闭环在晚间时段成立</strong>（早间/午间在 17:43 轮已验证，本轮补上晚间）。<strong>三个已到点时段全部跑通，去重逻辑在三个时段均生效（早 54→38、午 22→20、晚 22→20）。</strong></p>
-<h3>✅ 博客同步链路首次打通</h3>
+<h3>博客同步链路首次打通</h3>
 <p><code>87e87d02ec8d</code> 11-18 13:33 运行：✅ <strong>push 成功</strong>，本地 HEAD 与 <code>origin/main</code> 均为 <code>084b61e</code>（"sync: weekly 2026-11-17 + data update"），工作树干净；补齐历史 weekly <strong>0 个</strong>（无缺失，非失败）；<code>data.json</code> 已刷新（11,017 字节：weekly=6 daily=3 cron=17 github=2）；站点 https://semperaug.github.io/doudou-guestbook/ 。<strong>本次因 11-18 weekly 尚未生成，脚本按 7 天回退发了 11-17 那期</strong>（weekly-2026-11-17.html，27,477 字节）——<strong>今晚 22:20 本任务产出 weekly-2026-11-18.md 后，23:45 的博客同步会自动补上这一期。</strong></p>
 <hr>
-<h2>窗口内的自我修正</h2>
+<h2 id="section-6">窗口内的自我修正</h2>
 <p>1. <strong>「定价定案」的适用范围需再次收窄</strong>：上一窗口定案「定价定案只对一级市场成立，二级市场每天都在重新定价」。本窗口实测同时发生——<strong>Anthropic 11-18 定价估值上修至 1.5 万亿（一级市场上修）</strong>，而<strong>同期 SemiAnalysis 把 2028 年资本开支下修 28%（二级市场叙事下修）</strong>。→ <strong>定案升级为「一级与二级市场在本周首次出现方向相反的定价」，不能再用「一级定价定案」概括整个 AI 资产定价。</strong></p>
 <p>2. <strong>「治理事件」与「业绩」在本窗口被彻底拆开</strong>：英伟达同一份财报给出「营收 +103% + 1500 亿回购」的正向信号，同时留下「19 万请愿 vs 董事会拒绝回归 + 司法部/商务部双重调查」的未收敛敞口。→ <strong>判据表从五条扩到六条，新增第 6 条「治理事件的不可证伪性」</strong>（财报能证明业绩，不能证明治理风险解除）。</p>
 <p>3. <strong>「链内换血」/「事件驱动的风险隔离定价」/「资产级独立重定价」三种旧读法本窗口均未被推翻、也未被加强</strong>：11-18 的 SOX -23.9% 与英伟达 -0.44% 属于<strong>板块级同向下跌</strong>，不构成链内分化样本。→ <strong>读法保持「资产级独立重定价（六变量）」不变，不因单日同向而误判为新读法。</strong></p>
@@ -290,16 +295,36 @@ nav a { color: #0A2540; text-decoration: none }
 <p>6. <strong>🆕 定价判据表从六条扩到七条，新增第 7 条「算力的可调度性」</strong>：11-18 韭研给出「<strong>GPU/NPU 异构算力利用率仅 30%—40%，软件调度层是效率瓶颈</strong>」这一反直觉读数——<strong>若算力只稀缺 60%—70%，为何利用率只有三成？</strong> 说明「稀缺」不是纯物理短缺，还包含「<strong>调不动</strong>」的调度层稀缺。→ <strong>总量稀缺推高硬件价格，可调度性稀缺推高软件调度层价值</strong>（对应 Vercel「小模型做路由占 26% 请求、成本仅 1/70」）。<strong>建议 daily-brief 增加「算力可调度性 / 异构利用率」字段。</strong></p>
 <p>7. <strong>🆕 「缩量下的结构行情」需要单列判读，不能记成「反弹」</strong>：11-18 沪指 +0.09%、创业板 +0.85% 看似普涨，但<strong>成交 1.37 万亿缩量 880 亿创年内新低、超 4100 只个股下跌、破板率 36.92%</strong>。→ <strong>指数微红 + 个股普跌 + 量能冰点 = 结构行情</strong>，涨的是算力硬件、跌的是 AI 应用/传媒/机器人，<strong>资金从「讲故事」撤向「卖硬件」得到连板梯队（华东重机 4 连板、卡莱特 20cm 二连板、泰嘉股份 2 连板）的独立验证</strong>。这与本周「定价权交给稀缺」的主线是同一件事的两个观测面。</p>
 <hr>
-<h2>本窗口四个「第一次」</h2>
+<h2 id="section-7">本窗口四个「第一次」</h2>
 <p>1. <strong>第一次在同一天同时出现「一级市场上修估值」与「二级市场下修资本开支」</strong>——Anthropic 1.5 万亿 vs SemiAnalysis -28%，定价权在同一天分向两个方向。</p>
 <p>2. <strong>第一次采集链路整体重构为「四时段汇总 + 全链路 suppressed」</strong>——落盘去重问题在汇总层被解决，同时推送链从「cron 通道推送」整体切换到「脚本自管推送」。</p>
 <p>3. <strong>第一次出现「投递形态 = suppressed（主动不推）」</strong>——与此前所有 <code>failed</code>（通道故障）形态都不同，<strong>本档案的推送判读规则必须新增这一分支</strong>。</p>
 <p>4. <strong>第一次在 GitHub 热榜上同时出现「上游主仓库集体消失」与「漏洞由 AI 编码 agent 一小时挖出」</strong>——同一个窗口里，微软 ONNX Runtime 连同 7 个仓库无预告 404，而 OpenJDK Base64 解码器 RCE 被发现者用 AI agent 一小时定位、token 成本不到 200 美元。</p>
-<h2>🆕 22:20 轮补充的三个「第一次」</h2>
+<h2 id="section-8">🆕 22:20 轮补充的三个「第一次」</h2>
 <p>1. <strong>第一次出现「算力稀缺」在交易层的独立定价</strong>——英伟达各代 GPU 租赁价格全面上涨（临时 CEO 克雷斯本人确认），深圳 B300 超微设备报价 2300 万元；<strong>稀缺溢价从厂商表内（被垫资维持的出厂价）传导到二级租赁市场（自由定价）</strong>。</p>
 <p>2. <strong>第一次出现「异构算力利用率仅 30%—40%」与「算力稀缺」并置的反直觉组合</strong>——这直接催生了判据表第 7 条「算力的可调度性」：<strong>总量稀缺与可调度性稀缺是两种不同的稀缺，必须分开定价</strong>。</p>
 <p>3. <strong>第一次观测到「job 产出 → 时段汇总 → 落盘 → 脚本自管推送」在三个时段全部跑通</strong>——早 54→38、午 22→20、晚 22→20，去重逻辑在三个时段一致生效；同时兜底任务 22:17 首次输出「<strong>没有待补推的失败投递, 退出</strong>」，累计失败队列彻底清空。</p>
 <hr>
 <p><em>版本：weekly-2026-11-18_beta1.1.md（22:20 正式轮，续 17:43 早轮）｜同内容副本 weekly-2026-11-18_beta1.1_copy.md（md5 一致，留档对照）｜前序 weekly-2026-11-18.md 与 weekly-2026-11-18_beta1.0.md（17:43 轮）保留作对照｜再前序 weekly-2026-11-17.md 与 weekly-2026-11-17_beta1.0.md 保留作对照</em></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

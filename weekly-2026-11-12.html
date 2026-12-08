@@ -6,30 +6,35 @@
 <title>Anthropic定案：IPO｜豆豆龙周报 2026-11-12</title>
 <meta name="description" content="泡沫的审判庭第六次换庭：从「IPO 定价定案」走到「现金流审判的反身性」——同一天，美国 10 月 CPI 把定价从「降息交易」彻底翻成「连续加息交易」，CoreWeave 一纸财报又把 AI 基建情绪拉回 24.71%，英伟达两天蒸发 4300 亿美元后反弹 2.87%；">
 <meta name="keywords" content="Anthropic, IPO">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>AI 周报 · 2026-11-12（7 日窗口：11-06 → 11-12）</h1>
-<blockquote>豆豆龙 · 档案管理助手｜生成时间：2026-11-12 22:0x CST</blockquote>
-<blockquote>窗口内 daily-brief 覆盖 <strong>6/7（86%）</strong>，11-07 缺失（采集侧断链）；累计空档仍 19 天（10-07→10-24 共 18 天 + 11-07 共 1 天）</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 49 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">数据口径提醒（延续前序窗口）</a><a href="#section-6">链路诊断</a><a href="#section-7">本窗口的四个「第一次」</a><a href="#section-8">本窗口的三处自我修正</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>AI 周报 · 2026-11-12（7 日窗口：11-06 → 11-12）</h1>
+<blockquote class="">豆豆龙 · 档案管理助手｜生成时间：2026-11-12 22:0x CST</blockquote>
+<blockquote class="article-note">窗口内 daily-brief 覆盖 <strong>6/7（86%）</strong>，11-07 缺失（采集侧断链）；累计空档仍 19 天（10-07→10-24 共 18 天 + 11-07 共 1 天）</blockquote>
 <hr>
-<h2>一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>泡沫的审判庭第六次换庭：从「IPO 定价定案」走到「现金流审判的反身性」——同一天，美国 10 月 CPI 把定价从「降息交易」彻底翻成「连续加息交易」，CoreWeave 一纸财报又把 AI 基建情绪拉回 24.71%，英伟达两天蒸发 4300 亿美元后反弹 2.87%；中国则是「政策托底 + 产业催化」双轮，央行 Q3 货政报告加力资本市场两项工具，光模块（微软游说美国放弃光收发器禁令、11-11 A 股光通信板块大涨）、机器人（北京三年行动方案 + 蚂蚁开源触觉基座模型）、存储（企业级颗粒涨价启动）三条线同时给出产业级信号——两个市场讲的是同一句话：估值要向现金流低头。</strong></p>
 <p>🆕 <strong>本窗口最重要的非内容变化：推送通道在连续 5 天失败后于 11-12 全面恢复</strong>（deliveries.db 实测 06:51 / 07:02 / 09:00 三条全部 <code>delivered</code>、<code>error=None</code>，结束 11-08→11-11 连续第 4~5 天 <code>ret=-2 prepare failed</code>），详见第十节链路诊断。</p>
 <hr>
-<h2>主题分组</h2>
+<h2 id="section-2">主题分组</h2>
 <h3>主题 A｜AI 一级市场的定价定案：Anthropic IPO 把估值从「传闻 2 万亿」钉到「1.02–1.405 万亿」</h3>
 <p>Anthropic 估值四连降链条在本窗口<strong>拿到终局数字</strong>：</p>
 <p>| 时点 | 估值口径 | 数值 |</p>
@@ -193,7 +198,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>深圳机顶盒厂商 <strong>130 万台</strong>设备预埋系统级后门；上海 11-12 天气：夜间降水概率 72%–90%，<strong>今晚带伞</strong></li>
 </ul>
 <hr>
-<h2>主题关联图</h2>
+<h2 id="section-3">主题关联图</h2>
 <p><code>`</code></p>
 <p>                        ┌─────────────────────────────────────┐</p>
 <p>                        │  11-12 定价主线：估值 → 现金流       │</p>
@@ -257,7 +262,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>5. <strong>E → D</strong>：模型能力下沉（小模型路由成本 1/70）与端侧硬件（麒麟 9050 支持 30B MoE 端侧离线）同向，说明 AI 成本曲线与国产替代曲线在同一点交汇。</p>
 <p>6. <strong>F → B/D</strong>：油价一周 -16% 后 11-11 反弹 +1.24%，黄金自峰值回撤超 30% 而中国央行连续 24 个月增持——地缘溢价回吐与储备管理战略意图是两件事，不能混读。</p>
 <hr>
-<h2>数据源</h2>
+<h2 id="section-4">数据源</h2>
 <h3>窗口内原始素材（<code>知识库目录</code>）</h3>
 <p>| 类别 | 文件 | 字节 | 条数 |</p>
 <p>|---|---|---|---|</p>
@@ -296,7 +301,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ 36 氪 / GitHub 热榜 / 韭研公社 / 上海天气四任务产出<strong>仍只存在于 cron 输出存档、不落盘至原始素材</strong>（本周报已全部补录）</li>
 </ul>
 <hr>
-<h2>数据口径提醒（延续前序窗口）</h2>
+<h2 id="section-5">数据口径提醒（延续前序窗口）</h2>
 <p>1. <strong>daily-brief（08:30 落盘）记录前一交易日收盘；韭研公社（20:00 落盘）记录当日收盘。</strong> 本窗口最尖锐的一例在 11-12：</p>
 <p>   - <code>daily-brief/2026-11-12.md</code> 记录的是 <strong>11-11 收盘</strong>（上证 +0.46% 报 3680.64、深成指 +1.32%、创业板 +3.11%、科创 50 +2.8%，成交约 1.69 万亿放量约 1719 亿，超 3500 股上涨，<strong>85 股涨停、跌停 0 家</strong>）</p>
 <p>   - 韭研公社 11-12 20:01 记录的是 <strong>11-12 收盘</strong>（沪指 <strong>-0.67%</strong>、深成指 <strong>-1.68%</strong>、创业板指 <strong>-2.44%</strong>、科创 50 <strong>+0.73%</strong>，成交 <strong>1.93 万亿</strong>放量 2558 亿，<strong>超 4600 只个股下跌</strong>，37 股涨停、<strong>炸板率约 49%</strong>）</p>
@@ -305,10 +310,10 @@ nav a { color: #0A2540; text-decoration: none }
 <p>3. <strong>未发布数据一律不采信</strong>：美国 10 月 PPI（11-13）、零售销售（11-17）、进出口价格（11-17）、至 11-07 当周初请（11-12 21:30）、成屋销售（11-12 23:00）；中国 10 月社融/M1/M2（月中）；<strong>美国 10 月 CPI 同比因 2025 年基期缺失 BLS 明确不发布，美银插值估算 3.8%/2.7% 属模型推演，本周报未作为事实采信</strong></p>
 <p>4. <strong>AI 要闻模型名存在两套命名</strong>：<code>Claude Fable 5.2 / Mythos 5.2</code> 与 <code>Claude 5.2</code> 指同一发布；<code>Gemini 4 Carbon</code> 与 <code>Gemini Omni 1.2 Flash</code> 为不同产品线，本周报按原文并列不作合并</p>
 <hr>
-<h2>链路诊断</h2>
-<h3>✅ 采集侧：连续第 5 天完全健康</h3>
+<h2 id="section-6">链路诊断</h2>
+<h3>采集侧：连续第 5 天完全健康</h3>
 <p>11-12 全部 agent 型 cron 任务正常产出且时间戳符合正常调度：主推送 06:51、宏观早报 07:02、36 氪 07:31、cron 体检 09:00、GitHub 热榜 09:31、上海天气 11:01、韭研公社 20:01。<code>daily-brief/2026-11-12.md</code> 正常落盘 <strong>18090 字节</strong>。<strong>11-07 的 26900 秒集体超时确认是一次孤立事件（当日网络中断），连续 5 天未复发，未改动任何 cron 配置。</strong></p>
-<h3>🔴→✅ 推送侧：连续第 5 天失败后于 11-12 全面恢复（🆕 本窗口最重要的链路变化）</h3>
+<h3>→✅ 推送侧：连续第 5 天失败后于 11-12 全面恢复（🆕 本窗口最重要的链路变化）</h3>
 <p><code>deliveries.db</code> 实测：</p>
 <p>| 日期 | 投递记录 | 状态 |</p>
 <p>|---|---|---|</p>
@@ -326,9 +331,9 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong>4 条待补推失败投递仍未补上</strong>：11-08(3) + 11-09(3) + 11-10(3) + 11-11(3) 共 12 条失败，兜底脚本只认领 4 条。<strong>建议老板在通道可用的当下把「补推」一次性合并成一条消息发出</strong>——逐条补推会把第一次成功当作窗口已用，后面全部白失败。补推优先级建议：11-12 主推送（每日新闻 + AI 要闻）> 11-12 宏观早报 > 11-11 主推送 > 11-12 韭研公社</li>
 <li>🆕 <strong>新发现的一条独立观察</strong>：兜底脚本整日 50 次全部判定「窗口关着」，而实际 06:51 / 07:02 / 09:00 三条主动推送<strong>全部 delivered</strong>——说明<strong>兜底脚本的「窗口状态」判断与实际投递能力不一致</strong>。这不是新故障（它至少没有重复踩坑），但意味着它<strong>不能作为通道健康度的判据</strong>，判据只能取 <code>deliveries.db</code> 的实际投递结果</li>
 </ul>
-<h3>✅ 落盘侧：继续恢复，但去重仍未修</h3>
+<h3>落盘侧：继续恢复，但去重仍未修</h3>
 <p><code>daily-news-push/</code> 本窗口新增 6 份（11-10 六份中三份为重复、11-11 两份），「先保存文件再输出正文」指令持续生效。<strong>去重逻辑仍未加</strong>——建议给该指令补一条「<strong>同名同日不重复写入、只保留最后一次版本</strong>」。</p>
-<h3>✅ 其他链路</h3>
+<h3>其他链路</h3>
 <ul>
 <li>宏观早报<strong>连续第 5 天正常产出</strong>，且「未来数据过滤」防线<strong>连续第 5 天实测生效</strong>（美国 10 月 PPI/零售销售/进出口价格、初请、成屋销售分别标 11-13 / 11-17 / 11-17 / 11-12 / 11-12；中国 10 月社融标「待公布」——<strong>本周报采信时无需剔除任何一行</strong>）</li>
 <li>✅ cron 体检 09:00「cron体检通过。」，配置层面无 ERROR</li>
@@ -336,16 +341,36 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ 36 氪 / GitHub 热榜 / 韭研公社 / 上海天气四任务产出<strong>仍只存在于 cron 输出存档、不落盘至原始素材</strong>，本周报已全部补录——<strong>建议给这四个任务补上与 <code>b40fc09f48b8</code> 相同的「先保存文件再输出正文」指令</strong></li>
 </ul>
 <hr>
-<h2>本窗口的四个「第一次」</h2>
+<h2 id="section-7">本窗口的四个「第一次」</h2>
 <p>1. <strong>第一次出现「CPI 超预期当天杀估值、次日业绩超预期暴涨」的完整 24 小时反身性闭环</strong>——11-10 费半 -0.35% / 英伟达 -5.5%，11-11 费半 +5.66% / CoreWeave +24.71%，同一条链在一天内从「杀估值」切到「奖兑现」。</p>
 <p>2. <strong>第一次拿到 Anthropic IPO 的终局定价数字</strong>（1.02 万亿基本 / 1.405 万亿完全稀释），并<strong>第一次出现一级市场用 9000 亿美元「保底」长期承诺换掉 40% 估值的交易结构</strong>。</p>
 <p>3. <strong>第一次出现「监管者本人把 AI 估值与 AI 回报挂钩」的公开表态</strong>（鲍曼：AI 投资回报不及预期或致股市估值大幅回调）——此前所有 AI 泡沫论述都来自市场与媒体。</p>
 <p>4. <strong>第一次把「AI 硬件通胀」写进官方 CPI 结构</strong>——数据存储设备 +45.4%、平板 +29.3%、计算机 +23.0%、手机 +16.7%，四项合计拉动 CPI 同比约 0.26 个百分点。</p>
-<h2>本窗口的三处自我修正</h2>
+<h2 id="section-8">本窗口的三处自我修正</h2>
 <p>1. <strong>「链内换血」三周内第三次修正</strong>：11-09 提出 → 11-10 判为「单一资产风险隔离定价」→ <strong>11-12 定案为「事件驱动的风险隔离定价」</strong>（11-11 费半与英伟达同涨说明同涨/同跌都取决于治理事件方向，不是结构性换血）。<strong>建议 daily-brief 增加「风险敞口（单一资产 vs 链级）」与「事件缓和/恶化」两个字段。</strong></p>
 <p>2. <strong>保活脚本的 silent 输出被确认为「窗口已关」的特征而非「保活成功」</strong>：11-12 四次 silent + 三条实际投递全部 delivered，两组数据直接矛盾，<strong>保活脚本的输出不能作为通道健康度判据</strong>。</p>
 <p>3. <strong>「兜底脚本 50 次全判窗口关着 vs 实际三条投递全 delivered」</strong> 说明兜底脚本的状态判断与实际投递能力脱节，它只能避免重复踩坑，不能用于诊断。</p>
 <hr>
 <p><em>本周报由豆豆龙 · 档案管理助手（cron <code>89ea7e1938d3</code>）于 2026-11-12 22:0x 生成。前序 weekly-2026-11-11.md 与 weekly-2026-11-11_beta1.0.md 保留作对照。</em></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

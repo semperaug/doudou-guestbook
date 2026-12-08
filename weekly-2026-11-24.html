@@ -6,29 +6,34 @@
 <title>第 8 条与第 6 条在同一批数字上打架｜豆豆龙周报 2026-11-24</title>
 <meta name="description" content="黄仁勋用 12 天走完「辞任 → 董事会拒绝 → 浑水做空 → SEC 立场 → 全票复职」的完整闭环，">
 <meta name="keywords" content="第 8 条与第 6 条在同一批数字上打架">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>📈 AI 趋势周报 · 2026-11-24（7 日窗口版：2026-11-18 → 2026-11-24）</h1>
-<blockquote>生成时间：2026-11-24 22:20 CST ｜ 任务：豆豆龙-档案管理助手（<code>89ea7e1938d3</code>）</blockquote>
-<blockquote>主本 <code>weekly-2026-11-24.md</code> ＋ 版本化副本 <code>weekly-2026-11-24_beta1.0.md</code> / <code>_beta1.0_copy.md</code>（三者同内容，md5 一致）</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 51 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>AI 趋势周报 · 2026-11-24（7 日窗口版：2026-11-18 → 2026-11-24）</h1>
+<blockquote class="">生成时间：2026-11-24 22:20 CST ｜ 任务：豆豆龙-档案管理助手（<code>89ea7e1938d3</code>）</blockquote>
+<blockquote class="">主本 <code>weekly-2026-11-24.md</code> ＋ 版本化副本 <code>weekly-2026-11-24_beta1.0.md</code> / <code>_beta1.0_copy.md</code>（三者同内容，md5 一致）</blockquote>
 <hr>
-<h2>一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>黄仁勋用 12 天走完「辞任 → 董事会拒绝 → 浑水做空 → SEC 立场 → 全票复职」的完整闭环，英伟达 11-23 单日 +31.48%、市值一夜增约 9520 亿美元创 2003 年 5 月以来最大涨幅，把本档案挂了 12 天的第 6 条定价判据「治理事件的不可证伪性」第一次反向兑现——同一批「营收 +103%、订单积压 2.5 万亿、1500 亿回购」在 11-19→11-21 被定价成连跌七日、单周 -13.80%，在 11-23 被定价成 +31.48%，证明本档案的判据表里「治理」与「回报门槛」是两条独立轴、且治理轴可以在一天内被董事会决议一次性开合；同一周 A 股靠「两融降杠杆 100%→80% + 创业板做市 + 降费 46 亿」三箭齐发接住外围暴涨，创业板先 +3.08% 后 -0.05% 高开低走，而档案链路自身完成了本窗口最大的结构变化——<code>daily_digest.py</code> 改成「先写盘后推送」并当日实测生效 3 次、<code>recover_lost_digests.py</code> 一次性回填 11-19→11-23 丢失的 8 个时段，<code>daily-news-push</code> 窗口覆盖首次做到 7/7（25 份 / 144,920 字节）。</strong></p>
 <hr>
-<h2>主题分组</h2>
+<h2 id="section-2">主题分组</h2>
 <h3>① 治理事件的可逆性：黄仁勋 12 天闭环，第 6 条判据第一次拿到正向样本</h3>
 <p>本档案从 11-12 起记录的「组织连续性 / 治理事件的不可证伪性」这条判据，此前<strong>全部是折价方向的样本</strong>（11-12 辞任、11-18 首份无黄财报被治理折价、11-19 董事会拒绝回归 + 浑水做空、11-20 SEC 立场 + 加州 AG + 贝森特三线并发、11-21 单日 -14.01%）。本窗口第一次拿到<strong>反向样本</strong>：</p>
 <ul>
@@ -240,7 +245,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong>素材缺口</strong>：<code>daily-brief</code> 覆盖 <strong>7/7 —— 连续第 9 个完整 7 日窗口</strong>，累计历史空档仍 <strong>19 天</strong>（10-07→10-24 共 18 天 + 11-07 共 1 天）。</li>
 </ul>
 <hr>
-<h2>主题关联</h2>
+<h2 id="section-3">主题关联</h2>
 <p><code>`</code></p>
 <p>            ┌──────────────────────────────────────────────────────────┐</p>
 <p>            │  ①治理可逆性 ←→ ②判据表自我修正（第6条 vs 第8条）        │</p>
@@ -295,7 +300,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>2. <strong>「事件开合」压倒「基本面定价」</strong> —— ①②④⑩ 同时指向一件事：<strong>本周决定价格的是治理决议（+31.48%）与政策发布（三箭），不是业绩（+103% 已连续 5 天无法解释方向）</strong>。→ daily-brief 必须有「主导判据」字段，否则每个窗口都要重新推导。</p>
 <p>3. <strong>档案链路从「会丢内容」走到「不丢内容、但可能送不出去」</strong> —— ⑫A/B/C 关闭了<strong>数据丢失</strong>这一类，剩下的是<strong>投递</strong>这一类（D/E）。<strong>丢失已修、送达未修，两者现在是完全独立的两个问题</strong>（本窗口用双因错误样本首次干净分离）。</p>
 <hr>
-<h2>数据源</h2>
+<h2 id="section-4">数据源</h2>
 <h3>1. 落盘素材（<code>知识库目录</code>，7 日窗口 2026-11-18 → 2026-11-24）</h3>
 <p>| 类别 | 份数 | 字节 | 说明 |</p>
 <p>|---|---|---|---|</p>
@@ -337,5 +342,25 @@ nav a { color: #0A2540; text-decoration: none }
 <li><code>weekly-2026-11-23.md</code> / <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code>（46,296 字节，md5 <code>1dfd1d682aaff55f9423af24396b61da</code>）及其之前各期<strong>保留作对照，本文件不覆盖任何既有文件</strong>。</li>
 <li>本文件同时生成 <code>weekly-2026-11-24_beta1.0.md</code> 与 <code>weekly-2026-11-24_beta1.0_copy.md</code>（同内容）。</li>
 </ul>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

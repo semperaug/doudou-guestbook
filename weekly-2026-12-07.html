@@ -6,32 +6,37 @@
 <title>交易制度 · 美股 23/5 正式启动｜豆豆龙周报 2026-12-07</title>
 <meta name="description" content="本周最重的一件事是「交易的时钟变了」：12-07 上午 10 点，纳斯达克、NYSE Arca、Cboe 旗下 EDGX、MEMX 与 24X 五家美股交易所正式启动每周 5 天、每天 23 小时的「23/5」交易制度，全天只保留 20:00—21:00 一小时休市窗口，新增夜盘时段（美东 21:0">
 <meta name="keywords" content="交易制度, 美股 23/5 正式启动">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>周报 · 2026-12-07（7 日窗口 2026-12-01 → 2026-12-07）</h1>
-<blockquote>豆豆龙 · 档案管理助手 | 生成于 2026-12-07 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 55 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（⑩ 组）</a><a href="#section-3">主题关联（因果链）</a><a href="#section-4">反直觉交叉验证</a><a href="#section-5">口径账（本窗口口径纪律）</a><a href="#section-6">数据源</a><a href="#section-7">链路诊断（本窗口）</a><a href="#section-8">版本与校验</a><a href="#section-9">一句话收束</a><a href="#section-10">同龄复盘（自动 · 窗口 2026-12-01 → 2026-12-07 vs 2026-11-24 → 2026-11-30）</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>周报 · 2026-12-07（7 日窗口 2026-12-01 → 2026-12-07）</h1>
+<blockquote class="">豆豆龙 · 档案管理助手 | 生成于 2026-12-07 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
 <hr>
-<h2>一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>本周最重的一件事是「交易的时钟变了」：12-07 上午 10 点，纳斯达克、NYSE Arca、Cboe 旗下 EDGX、MEMX 与 24X 五家美股交易所正式启动每周 5 天、每天 23 小时的「23/5」交易制度，全天只保留 20:00—21:00 一小时休市窗口，新增夜盘时段（美东 21:00 至次日 04:00）冬令时正好对应北京时间 10:00—17:00 —— 与 A 股、港股交易时段高度重叠；而同一天下午 14:00 后，中美两边同时按下两个按钮：美国 FOMC 于 12-08 至 12-09 召开（年内最后一次，CME 定价 12 月加息 25bp 概率 96.6%），中国政治局会议把「实施扩大内需战略和就业优先战略」摆在突出位置。两条线的交点是同一个 —— 全球资产的定价窗口第一次被拉长到覆盖亚洲全部时段，而「加息交易」与「稳市政策」的赛跑节奏第一次被压进同一个 24 小时窗口。</strong></p>
 <p><strong>但本周真正的暗线在密码学主线的第四次形态转换：从「谁要迁移」变成「谁来付迁移的钱」。</strong> 12-05 Chrome 宣布 2027-03-15 起不再信任使用 ECDSA P-256 签发的 CA 证书、谷歌与 Mozilla 同日宣布淘汰 P-256；12-06 OpenAI 与 Anthropic 联合声明披露两家未发布模型分别发现互联网加密底层数学原理的缺陷并已上报美国政府，两家把 PQC 迁移时间表从「数年后」提前到 <strong>2027 年上半年</strong>；12-07 这条线从技术事件彻底转成资产负债表事件 —— <strong>比特币 12-05 一度跌破 42,000 美元、跌近 17%、全网近 52 万人爆仓、爆仓金额接近 38 亿美元、年内跌幅约 50%</strong>。也就是说：<strong>上三个窗口的密码学主线还在讨论「能不能被攻破」，本窗口它已经以「谁先被迫迁移、谁先被迫平仓」的形式开始收账。</strong></p>
 <p><strong>而收账的对象第一次不是小玩家，是中国长城这类「账本撑不住故事」的标的</strong>：12-07 韭研公社研究其三季报 —— 前三季度营收 135.60 亿（+31.71%）、归母净利 2.43 亿（+1410.39%），但<strong>扣非净利 -4.01 亿、经营现金流 -13.47 亿</strong>（上年 -8.80 亿、继续恶化），真相是 2.43 亿利润里有 <strong>6.24 亿来自城市更新回迁房产的资产处置收益</strong>（二季度单季确认），<strong>Q3 单季归母已回落到 -6,938 万</strong>。<strong>市场按「昇腾整机核心伙伴」定价，报表靠非经常性损益撑住 —— 这是本窗口最干净的一个「故事 vs 账本」样本。</strong></p>
 <p><strong>宏观侧则是本窗口最熟的一个陷阱第四次现形</strong>：11 月非农 <strong>-0.6 万</strong>、前两月合计下修 7.8 万人，失业率却降到 <strong>4.0%</strong>（2025-01 以来最低）—— 因为劳动力人口减少 <strong>17.8 万</strong>、参与率降到 61.8%。<strong>4.0% 是「不再找工作的人变多」的读数，不是「有工作的人变多」的读数。</strong> 本窗口新增的是<strong>政治面张力第一次与市场定价正面撞在同一份早报里</strong>（特朗普敦促美联储大幅降息 vs CME 96.6% 加息概率）。</p>
 <p><strong>一句话收束：上周的账开始收了 —— 密码学收的是加密资产的账，A股收的是「用非经常性损益装国产算力」的公司账，美联储收的是就业的账，而五家交易所把收账的窗口从 6.5 小时拉到了 23 小时。</strong></p>
 <hr>
-<h2>主题分组（⑩ 组）</h2>
+<h2 id="section-2">主题分组（⑩ 组）</h2>
 <h3>① 交易制度：美股「23/5」正式启动 —— 亚洲定价权与流动性风险同时放大（本窗口第一主线）</h3>
 <p><strong>事件</strong>：北京时间 <strong>12-07 上午 10 点起</strong>，纳斯达克、NYSE Arca、Cboe 旗下 EDGX、MEMX 及 24X 正式启动<strong>每周 5 天、每天 23 小时</strong>交易，全天仅保留 20:00—21:00 一小时休市窗口。新增夜盘时段为美东 21:00 至次日 04:00，<strong>冬令时对应北京时间 10:00—17:00</strong>，与 A 股、港股交易时段高度重叠。SEC 数据显示今年 8 月美股夜盘日均成交 1.446 亿股、同比增 359%，但<strong>仅占总成交量的 0.9%</strong>。</p>
 <ul>
@@ -181,7 +186,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong>36 氪早报（12-07 07:54）其他条目</strong>：法拉第未来遭纳斯达克退市通知（12-04 认定函）、LG 新能源网络攻击全球停产（快讯 12-07 09:42）、三星/SK 海力士 DDR5 基板再涨 15%（快讯 12-07 10:15）。</li>
 </ul>
 <hr>
-<h2>主题关联（因果链）</h2>
+<h2 id="section-3">主题关联（因果链）</h2>
 <p><strong>① 交易时钟 → 宏观定价 → A 股高低切（一条完整链）</strong></p>
 <p>23/5 制度把美东 21:00—04:00（即北京时间 10:00—17:00）纳入交易 → 亚洲盘的所有价格第一次能在当日被美股夜盘二次确认 → <strong>恰好撞上 12-08/09 FOMC（CME 加息 25bp 概率 96.6%）+ 12-07 政治局会议（科技 1 次 vs 去年 5 次，措辞降温）+ 12-08 中国进出口 + 12-09 中国 CPI/PPI + 12-10 美国 CPI + 12-10 FOMC 决议与点阵图</strong> → <strong>在 23/5 下这串数据从「隔夜消化」变成「盘中消化」</strong> → <strong>A股跟随的是「事件密度」，不是「事件本身」</strong>。</p>
 <p><strong>② 密码学：技术事件 → 合规义务 → 强制迁移 → 账单（一条四段链）</strong></p>
@@ -193,7 +198,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>⑤ 就业数据 → 联储路径 → 政治面冲突 → 资产分化</strong></p>
 <p>非农 -0.6 万 + 两月下修 7.8 万 + 劳动力 -17.8 万 → 失业率 4.0%（分母缩小）+ 时薪同比 3.0% 六年最小 → <strong>CME 96.6% 加息 25bp，但 2027 年加息次数从三次降到两次、OIS 累计 88bp → 80bp</strong> → <strong>特朗普公开敦促大幅降息 vs 市场 96.6% 加息定价正面相撞</strong> → <strong>博弈焦点已完全后移到「明年路径」，且是曲线变平而非转降。</strong></p>
 <hr>
-<h2>反直觉交叉验证</h2>
+<h2 id="section-4">反直觉交叉验证</h2>
 <p>1. <strong>💥 同结构第二次出现、但方向反转</strong>：12-06 曾出现「财报超预期 → 治理风险不可证伪 → 股价不跌」。本窗口是 <strong>12-03 财报超预期 → 12-04 逾期 + 内控缺陷 → 12-04 股价 -8%、甲骨文 -8.2%</strong>。<strong>同一变量，性质变了：治理风险第一次获得了它自己的价格通道</strong>（本窗口无新数据，延续登记）。</p>
 <p>2. <strong>💥 比特币在「加息 + 密码学风险」同周崩两次（-12% / -17%），而黄金 +1.30% 报 3,820.1、10Y 美债反跌 5bp</strong> —— <strong>同一个「加密」词族，一个吃到避险，一个被技术事件打穿。字面同义、机制相反。</strong></p>
 <p>3. <strong>💥 国产算力最响的一条好消息（配额制供不应求）当天，下游整机标的的账本塌了</strong> —— 中国长城营收 +31.71% 的同时扣非 -4.01 亿、Q3 单季亏 6,938 万。<strong>算力国产化的受益顺序在窗口内发生了分化。</strong></p>
@@ -201,7 +206,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>5. <strong>💥 中国 PMI 价格分项回落（购进 49.5%、出厂 46.3%）与美国时薪同比六年最小 + 非农转负，方向是同一件事</strong> —— <strong>两端都在成本端与就业端同步降温，中国读数已落在收缩区间，美国刚刚转负。</strong></p>
 <p>6. <strong>💥 MIT 的触觉消融：加压力传感器让成功率从 94% 掉到 67%</strong> —— <strong>低信噪比模态加进多模态证据链反而拉低整体可靠性，与本机取证「坏证据拖累好证据」经验同构。</strong></p>
 <hr>
-<h2>口径账（本窗口口径纪律）</h2>
+<h2 id="section-5">口径账（本窗口口径纪律）</h2>
 <p>| 口径类型 | 处理 |</p>
 <p>|---|---|</p>
 <p>| <strong>发布日 > 运行日，一律不采信</strong> | 中国 11 月进出口 12-08、中国 11 月 CPI/PPI 12-09、中国 11 月社融/M1/M2/新增贷款 12-11、美国 11 月 CPI 12-10（21:30）、FOMC 决议与点阵图 12-10 03:00 + 发布会 03:30、美国 11 月外汇储备 12-07 16:00（早报写「待公布」，运行时点已过但素材未含数值，<strong>不引用</strong>）—— <strong>本周报未引用任何未发布数值</strong> |</p>
@@ -214,7 +219,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| <strong>归因有时间顺序边界</strong> | <strong>政治局会议是 12-07 午后新增信息，不能倒推为上午上涨的原因</strong>（沿用韭研素材自带的提醒） |</p>
 <p>| <strong>不构成投资建议</strong> | 韭研公社全部个股研究与题材（含「招商传媒调整就是机会」等推荐倾向） |</p>
 <hr>
-<h2>数据源</h2>
+<h2 id="section-6">数据源</h2>
 <p><strong>本窗口落盘素材（7 日窗口 2026-12-01 → 2026-12-07）</strong></p>
 <p>| 类别 | 份数 | 字节 | 说明 |</p>
 <p>|---|---|---|---|</p>
@@ -225,8 +230,8 @@ nav a { color: #0A2540; text-decoration: none }
 <p><strong>素材内容来源</strong>：每日早报（宏观数据 / 政策与央行 / 市场表现 / 要闻速览 Top 10 / 今日点评）、36 氪科技速览早报与快讯、GitHub 热榜（日榜 + 增速榜 + 具身/触觉专题）、韭研公社当日热帖（盘面速览 / 个股研究 / 题材行业 / 资讯荟萃 / 盘中信息差速览）、财联社、东方财富、证券时报、澎湃新闻、路透社、界面新闻、第一财经、新华社、央视新闻、cninfo。</p>
 <p><strong>运行数据源</strong>：<code>本机配置文件 executions.db</code>（执行记录）、<code>本机配置文件 deliveries.db</code>（投递记录）、<code>本机配置文件 jobs.json</code>（任务配置）、<code>本机运行目录</code>（任务状态文件）。</p>
 <hr>
-<h2>链路诊断（本窗口）</h2>
-<h3>✅ 健康项</h3>
+<h2 id="section-7">链路诊断（本窗口）</h2>
+<h3>健康项</h3>
 <ul>
 <li>✅ <strong>采集侧连续第 30 天健康</strong> —— <strong>11-07 的 26,900 秒集体超时连续 30 天未复发，未改动任何 cron 配置</strong>。12-07 全部内容类任务正常产出：daily-brief 13,526 字节、36 氪速览、GitHub 热榜 5 项、韭研 19:40 落盘 7,873 字节。</li>
 <li>✅ <strong>宏观早报「未来数据过滤」防线连续第 30 天生效</strong> —— 12-07 早报中美国 11 月 CPI、中国 11 月 CPI/PPI、进出口、社融、11 月外汇储备均明确标注「待公布 + 具体日期」，<strong>本周报未引用任何未发布数值</strong>。</li>
@@ -234,7 +239,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>✅ <strong>投递侧连续第 9 天通道全通</strong> —— <code>deliveries.db</code> 实测 12-01→12-07 共 <strong>282 条投递：276 delivered / 6 failed</strong>，<strong>6 条 failed 全部集中在 12-04 且 error 均为 <code>platform 'discord' not configured/enabled</code>（该平台未启用，不属 iLink 通道故障）</strong>；<strong>12-07 当日 49 条全 delivered、0 failed</strong>。逐日：12-01 34/0、12-02 39/0、12-03 39/0、12-04 31/6、12-05 50/0、12-06 40/0、12-07 49/0。</li>
 <li>✅ <strong><code>7bdafa336586</code> 局域网设备巡检已自愈</strong> —— 连续 <strong>17 次失败</strong>（12-05 23:12 → 12-07 07:27）后于 <strong>12-07 08:41 恢复 completed</strong>，此后 <strong>18 次运行全部 completed</strong>（含 21:34 最后一轮）。<strong>根因已查明：不是脚本语法错误，而是 <code>state/lan_scan_state.json</code> 写入 <code>PermissionError: [Errno 13]</code></strong> —— 该文件现为 <code>-rw-rw-r-- semperaug</code>、21:35 正常重写，<strong>问题已实际解决，不需干预</strong>。（详见下方「本窗口完成的一次归因」）</li>
 </ul>
-<h3>🔴 本窗口完成的一次归因（简报提到的失败已定位并闭环）</h3>
+<h3>本窗口完成的一次归因（简报提到的失败已定位并闭环）</h3>
 <ul>
 <li>🔴 <strong>简报提到的「豆豆龙-失败任务告警 12-06 / 12-07 08:00 两次 failed」</strong> —— <strong>已定位为告警脚本的设计语义问题，而非采集断链</strong>：该任务 <code>2b67862aebb8</code> 的 stdout 明写「[ERROR] 1 cron job(s) in a failed state: job_id 7bdafa336586」，<strong>即它在 12-06/12-07 08:00 正确地检测到了当时仍在失败中的局域网巡检任务，但用 exit code 1 表达「发现问题」，把自己也标成了 failed</strong>。<strong>这形成自我放大的告警回路</strong>：目标任务失败 → 告警任务 exit 1 → 告警任务自己也进失败状态 → 下一轮报「1 个任务失败」并把自己算进去。</li>
 </ul>
@@ -244,7 +249,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>🔴 <strong><code>ea2aa4805ecc</code> EigenFlux 收件箱本窗口 2 次 failed</strong> —— 12-06 13:04 <code>cron fire ownership was lost</code>、12-06 17:53 与 12-07 15:46 <code>Response remained truncated after 4 continuation attempts</code>。<strong>属框架/模型侧质量，非采集断链</strong>；该任务 12-07 当日另有 38 次 completed。</li>
 <li>🔴 <strong><code>2b67862aebb8</code> 连续第 3 天 failed（12-06 / 12-07）</strong>，<strong>failure_streak = 2</strong>，根因同上（自我放大回路）。</li>
 </ul>
-<h3>⚠️ 判读注意事项</h3>
+<h3>判读注意事项</h3>
 <ul>
 <li>⚠️ <strong>高频任务主导 executions.db 计数</strong> —— <code>f10da507094c</code>（手机端镜像同步 every 5m）12-07 跑 <strong>224 次</strong>、<code>1e8a0b36502e</code>（Emby 监控 every 10m）跑 <strong>123 次</strong>，12-01→12-07 合计 <strong>510 + 278 次</strong>。<strong>判读「任务完成率」时须先剔除这两个高频任务，否则会稀释真正内容类任务的信号。</strong></li>
 <li>⚠️ <strong>12-07 当日 executions.db 实测：438 completed + 6 failed + 2 running</strong>；<strong>12-01→12-07 累计 1,001 次执行：978 completed + 22 failed + 1 running</strong>，其中 <strong>22 条 failed 里 17 条是已自愈的 <code>7bdafa336586</code>、2 条是自我放大的 <code>2b67862aebb8</code>、3 条是 <code>ea2aa4805ecc</code></strong> —— <strong>真正的内容类任务零失败。</strong></li>
@@ -255,7 +260,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong>本窗口未改动任何 cron 配置</strong>（<code>7bdafa336586</code> 已自愈、<code>2b67862aebb8</code> 按约定只记录不修复）。</li>
 </ul>
 <hr>
-<h2>版本与校验</h2>
+<h2 id="section-8">版本与校验</h2>
 <p>| 项 | 值 |</p>
 <p>|---|---|</p>
 <p>| 主本 | <code>编译产物/ai-trends/weekly-2026-12-07.md</code> |</p>
@@ -268,12 +273,12 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| daily-brief 覆盖 | <strong>7/7 —— 连续第 22 个完整 7 日窗口</strong>；累计历史空档仍 <strong>19 天</strong> |</p>
 <p>| 落盘素材 | <strong>46 份 / 245,034 字节</strong>（daily-brief ×7 = 88,391 + daily-news-push digest ×25 = 151,119 + 时间戳命名件 ×14 = 5,524） |</p>
 <hr>
-<h2>一句话收束</h2>
+<h2 id="section-9">一句话收束</h2>
 <p><strong>这一周，密码学交出了第一张账单（52 万人爆仓、38 亿美元），中国长城交出了第一张被戳破的账本（6.24 亿房产处置收益 vs 扣非 -4.01 亿），美联储交出了第一张看不懂的表（-0.6 万非农 vs 4.0% 失业率），而五家美股交易所交出了一个 23 小时的收账窗口 —— 上一周还在讨论「会不会被攻破」，这一周开始算「谁先掏钱」。</strong></p>
 <hr>
 <p><em>本报告由豆豆龙-档案管理助手自动生成 · 2026-12-07 22:2x CST · 数据截止 2026-12-07 22:00 · 口径：伪冲突并存不替换；发布日 > 运行日一律不采信；厂商自测只记出处；不构成投资建议</em></p>
 <hr>
-<h2>📈 同龄复盘（自动 · 窗口 2026-12-01 → 2026-12-07 vs 2026-11-24 → 2026-11-30）</h2>
+<h2 id="section-10">同龄复盘（自动 · 窗口 2026-12-01 → 2026-12-07 vs 2026-11-24 → 2026-11-30）</h2>
 <p>| 指标 | 本窗口 | 上窗口 | Δ |</p>
 <p>|---|---|---|---|</p>
 <p>| 归档条目 | 39 篇 / 152KB | 49 篇 / 134KB | ▼ -10 篇 |</p>
@@ -286,5 +291,25 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| 仓库 star | 0 |  | — |</p>
 <p>结论：补齐重推变好（1→0），归档采集回落（49→39）。</p>
 <p><!-- review:auto v1 --></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>

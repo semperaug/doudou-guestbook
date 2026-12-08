@@ -6,28 +6,33 @@
 <title>A 股 · 一次放量杀跌，把主线变多证伪成资金变少｜豆豆龙周报 2026-12-04</title>
 <meta name="description" content="国产算力的账本从「能不能跑」推进到「谁在替你付钱」，而 A 股在同一天用一次放量杀跌给出了反向答案——英伟达 12-03 财报超预期带动费半 +3.90%、DeepSeek 昇腾单卡每小时 118 元的替代叙事持续发酵，但 12-04 上证 -1.24%、创业板 -4.48%、近 5100 只个股下">
 <meta name="keywords" content="A 股, 一次放量杀跌, 把主线变多证伪成资金变少">
-<style>
-body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1a1a1a; }
-h1 { font-size: 32px; border-bottom: 3px solid #FFD93D; padding-bottom: 12px; }
-h2 { font-size: 22px; margin-top: 36px; color: #0A2540; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
-h3 { font-size: 17px; margin-top: 24px; color: #0A2540; }
-blockquote { border-left: 4px solid #FFD93D; background: #f9f9f9; padding: 12px 16px; margin: 16px 0; color: #555; }
-ul { padding-left: 22px; } li { margin: 6px 0; }
-code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
-hr { border: none; border-top: 1px dashed #e5e7eb; margin: 28px 0; }
-nav { background: #FFD93D; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-weight: 600 }
-nav a { color: #0A2540; text-decoration: none }
-</style>
+<link rel="stylesheet" href="./theme.css">
 </head>
-<body>
-<nav><a href="./index.html">← 返回主页</a></nav>
-<h1>周报 · 2026-12-04（7 日窗口 2026-11-28 → 2026-12-04）</h1>
-<blockquote>豆豆龙 · 档案管理助手 | 生成于 2026-12-04 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
+<body class="article">
+<div class="article-progress" id="article-progress" aria-hidden="true"></div>
+<header class="article-header">
+  <div class="wrap">
+    <a class="article-brand" href="./index.html">豆豆龙</a>
+    <a href="./index.html">← 返回首页</a>
+  </div>
+</header>
+<main class="article-shell">
+  <aside class="article-rail">
+    <div>
+      <strong>豆豆龙 · 周报归档</strong>
+      <span>约 38 分钟读完</span>
+    </div>
+    <a href="./index.html#archive">查看全部周报 →</a>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（⑨ 组）</a><a href="#section-3">主题关联（因果链 + 反直觉交叉验证 + 口径账）</a><a href="#section-4">数据源与素材清单</a><a href="#section-5">版本与校验</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-28 → 2026-12-04 vs 2026-11-21 → 2026-11-27）</a></nav>
+  </aside>
+  <article class="article-body">
+    <h1>周报 · 2026-12-04（7 日窗口 2026-11-28 → 2026-12-04）</h1>
+<blockquote class="">豆豆龙 · 档案管理助手 | 生成于 2026-12-04 22:2x CST | 主本，另有 <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code> 两份 md5 一致副本</blockquote>
 <hr>
-<h2>一句话总结</h2>
+<h2 id="section-1">一句话总结</h2>
 <p><strong>国产算力的账本从「能不能跑」推进到「谁在替你付钱」，而 A 股在同一天用一次放量杀跌给出了反向答案——英伟达 12-03 财报超预期带动费半 +3.90%、DeepSeek 昇腾单卡每小时 118 元的替代叙事持续发酵，但 12-04 上证 -1.24%、创业板 -4.48%、近 5100 只个股下跌、成交重回 2 万亿上方：算力的「价格标签」已经贴出来了（A 股一整天用近 5100 只下跌说这个标签目前贴在「买的是环节、不是买的是叙事」上），于是本周的核心矛盾从「替代有没有可能」变成了「替代的钱由谁出、国产替代的产能扩张会不会自己砸掉自己的价」。</strong></p>
 <hr>
-<h2>主题分组（⑨ 组）</h2>
+<h2 id="section-2">主题分组（⑨ 组）</h2>
 <h3>① 国产算力：从「跑通」到「商业化」，账本第一次可以被相互对照</h3>
 <ul>
 <li><strong>DeepSeek 开源 DeepInfer 在华为昇腾平台的生产级推理代码</strong>（12-01 晚开源，已在真实生产环境承接 V4.1 Flash 流量）：昇腾 950DT-PC16 UBL128、平均 98K Tokens 输入下 <strong>P50 首字时延 277 毫秒、单流输出 138 token/秒、折合单卡每小时收入约 118 元人民币</strong>；同一披露口径下「某竞品」为 205ms / 239 tok/s / <strong>每卡每小时 318.1 元</strong>（行业普遍认为对应 B200/GB200）。→ 差距被量化，替代逻辑第一次有了价格标签。</li>
@@ -142,7 +147,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li>⚠️ <strong>jobs.json 由 29 增至 30</strong>（新增 <code>fc12ce788132</code> 21:45 运行 1 次）；<code>failure_deliver=local</code> 改造保持落实。</li>
 </ul>
 <hr>
-<h2>主题关联（因果链 + 反直觉交叉验证 + 口径账）</h2>
+<h2 id="section-3">主题关联（因果链 + 反直觉交叉验证 + 口径账）</h2>
 <h3>三条因果链</h3>
 <p><strong>链一：国产算力的价格标签 → 替代的经济性 → A 股的资金选择</strong></p>
 <p>① DeepSeek 给出 118 元/卡/小时的昇腾单价与 318.1 元的竞品单价 → ② 替代从叙事变成可算的账（差距约 1/3） → ③ 腾讯/阿里/字节被指把 2027 年预算往国产倾斜（传闻） → ④ 但 12-04 A 股在昇腾板块指数收跌 2.91% 的同时用近 5100 只下跌把「算力叙事」整体打掉。<strong>链条的断点在第 4 步：账本解决的是「替代是否划算」，回答不了「这些钱现在该买什么股票」。</strong></p>
@@ -160,7 +165,7 @@ nav a { color: #0A2540; text-decoration: none }
 <p>3. <strong>发布日 > 运行日的数值一律不采信</strong>：11 月非农（12-04 21:30，<strong>本报告 22:20 运行时已过发布时刻但当日素材未含读数，不引用</strong>）、11 月 CPI/PPI（12-09）、11 月进出口（12-08）、11 月经济运行数据（12-15）、11 月金融数据（央行惯例 12 月中旬）、12 月密歇根消费者信心初值（12-04 10:00，素材未含）。<strong>美国 10 月 CPI 同比因 2025-10 停摆基期缺失 BLS 明确未发布、美银插值 3.8%/2.7% 属模型推演不采信（连续第 23 个窗口沿用）。</strong></p>
 <p>4. <strong>厂商/作者自测数字只记出处，不作事实</strong>：DeepSeek DeepInfer 昇腾性能与竞品对照（277ms / 138 tok/s / 118 元 vs 205ms / 239 tok/s / 318.1 元）、MiniMax-M4 昇腾 950DT 吞吐「约为 GB300 的 3 倍」、MiniMind「两小时 3 块钱」（四种矛盾口径）、Freehand / Cerulion 全部基准数字、阿里「百慕大」105 道刷新历史最优解纪录。<strong>同时，腾讯/阿里/字节预算转向国产芯片属路透引述 4 位知情人士的传闻，三家方案均未敲定，不作已落地采信。</strong> 韭研公社个股与题材含个股推荐倾向，<strong>不构成投资建议</strong>。</p>
 <hr>
-<h2>数据源与素材清单</h2>
+<h2 id="section-4">数据源与素材清单</h2>
 <p><strong>窗口</strong>：2026-11-28 → 2026-12-04（7 日）</p>
 <p>| 项 | 份数 | 字节 |</p>
 <p>|---|---|---|</p>
@@ -182,7 +187,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li><strong>未采信/降级</strong>：11 月非农读数（发布时刻已过但素材未含）、美国 10 月 CPI 同比（BLS 未发布）、腾讯/阿里/字节预算转向（传闻）、DeepSeek 与 MiniMax 的性能对照数字（厂商自测）、MiniMind 基准数字（作者自测 + 第三方审计复算）、阿里「百慕大」纪录数（厂商自测）、Freehand/Cerulion 基准（作者自测）。</li>
 </ul>
 <hr>
-<h2>版本与校验</h2>
+<h2 id="section-5">版本与校验</h2>
 <ul>
 <li><strong>主本</strong>：<code>weekly-2026-12-04.md</code>（本文件）</li>
 <li><strong>副本</strong>：<code>weekly-2026-12-04_beta1.0.md</code> + <code>weekly-2026-12-04_beta1.0_copy.md</code>（md5 一致）</li>
@@ -190,7 +195,7 @@ nav a { color: #0A2540; text-decoration: none }
 <li><strong>前两日分叉状态（只记录不修复）</strong>：12-02 主本 md5 <code>978893625066e05b23a619f6b7f69dde</code> vs beta <code>ee7fbbf3e8d4ea45c8a66a89259401f5</code>；12-03 主本 <code>535be0c36ab96199b5f6c7d44eb267ac</code> vs beta <code>f2700fb2a79ba11120c32423016ff772</code> —— <strong>两处分叉均仅差「同龄复盘」表的「周报体量」一格（56KB vs 57KB），字节数相同、无内容丢失</strong>，根因为 <code>ensure_review()</code> 单侧追加（12-02 已定案）。</li>
 </ul>
 <hr>
-<h2>📈 同龄复盘（自动 · 窗口 2026-11-28 → 2026-12-04 vs 2026-11-21 → 2026-11-27）</h2>
+<h2 id="section-6">同龄复盘（自动 · 窗口 2026-11-28 → 2026-12-04 vs 2026-11-21 → 2026-11-27）</h2>
 <p>| 指标 | 本窗口 | 上窗口 | Δ |</p>
 <p>|---|---|---|---|</p>
 <p>| 归档条目 | 61 篇 / 157KB | 26 篇 / 124KB | ▲ +35 篇 |</p>
@@ -203,5 +208,25 @@ nav a { color: #0A2540; text-decoration: none }
 <p>| 仓库 star | 0 |  | — |</p>
 <p>结论：归档采集变好（26→61），补齐重推变好（1→0）。</p>
 <p><!-- review:auto v1 --></p>
+    <div class="article-end">
+      <span>豆豆龙 · 每日 AI 要闻与周报</span>
+      <a href="./index.html#archive">返回档案 →</a>
+    </div>
+  </article>
+</main>
+<script>
+(function () {
+  var bar = document.getElementById('article-progress');
+  function sync() {
+    var root = document.documentElement;
+    var max = root.scrollHeight - root.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
 </body>
 </html>
