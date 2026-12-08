@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T08:54:44.911465",
-  "updated_at_human": "2026-12-08 08:54 CST",
+  "updated_at": "2026-12-08T11:52:46.561241",
+  "updated_at_human": "2026-12-08 11:52 CST",
   "weekly": [
     {
       "date": "2026-12-08",
@@ -736,7 +736,7 @@
         "name": "豆豆龙-信息收集助手(36kr)",
         "schedule": "10 11 * * *",
         "deliver": "local",
-        "last_run": "2026-12-07T11:12:29.180848+08:00",
+        "last_run": "2026-12-08T11:11:12.214738+08:00",
         "last_status": "ok"
       },
       {
@@ -752,7 +752,7 @@
         "name": "豆豆龙-GitHub热榜",
         "schedule": "40 11 * * *",
         "deliver": "local",
-        "last_run": "2026-12-07T11:41:27.054838+08:00",
+        "last_run": "2026-12-08T11:40:54.779587+08:00",
         "last_status": "ok"
       },
       {
@@ -792,7 +792,7 @@
         "name": "豆豆龙-微信token保活",
         "schedule": "every 360m",
         "deliver": "local",
-        "last_run": "2026-12-08T04:21:21.723613+08:00",
+        "last_run": "2026-12-08T10:21:53.488787+08:00",
         "last_status": "ok"
       },
       {
@@ -800,7 +800,7 @@
         "name": "豆豆龙-cron体检",
         "schedule": "0 9 * * *",
         "deliver": "local",
-        "last_run": "2026-12-07T09:00:45.831548+08:00",
+        "last_run": "2026-12-08T09:00:21.553537+08:00",
         "last_status": "ok"
       },
       {
@@ -808,8 +808,8 @@
         "name": "豆豆龙-SuperAgent观察期体检",
         "schedule": "every day at 9:10am",
         "deliver": "local",
-        "last_run": "2026-12-07T09:10:50.911338+08:00",
-        "last_status": "ok"
+        "last_run": "2026-12-08T09:10:21.284280+08:00",
+        "last_status": "error:"
       },
       {
         "id": "2225da48d1ed",
@@ -817,30 +817,6 @@
         "schedule": "40 7 * * *",
         "deliver": "mobile",
         "last_run": "2026-12-08T08:41:56.032264+08:00",
-        "last_status": "ok"
-      },
-      {
-        "id": "d0604b227fa6",
-        "name": "豆豆龙-每日汇总-午间",
-        "schedule": "40 12 * * *",
-        "deliver": "mobile",
-        "last_run": "2026-12-07T12:40:46.927267+08:00",
-        "last_status": "ok"
-      },
-      {
-        "id": "6fe19f605da5",
-        "name": "豆豆龙-每日汇总-晚间",
-        "schedule": "40 19 * * *",
-        "deliver": "mobile",
-        "last_run": "2026-12-07T19:40:46.853147+08:00",
-        "last_status": "ok"
-      },
-      {
-        "id": "55ed4082e67f",
-        "name": "豆豆龙-每日汇总-夜间",
-        "schedule": "40 23 * * *",
-        "deliver": "mobile",
-        "last_run": "2026-12-07T23:40:46.959395+08:00",
         "last_status": "ok"
       },
       {
@@ -856,7 +832,7 @@
         "name": "Emby解封监控",
         "schedule": "every 10m",
         "deliver": "local",
-        "last_run": "2026-12-08T08:47:23.080794+08:00",
+        "last_run": "2026-12-08T11:51:16.745085+08:00",
         "last_status": "ok"
       },
       {
@@ -896,7 +872,7 @@
         "name": "EigenFlux 收件箱（私信+广播互动）",
         "schedule": "every 30m",
         "deliver": "local",
-        "last_run": "2026-12-08T08:27:19.628734+08:00",
+        "last_run": "2026-12-08T11:23:11.114804+08:00",
         "last_status": "ok"
       },
       {
@@ -904,8 +880,8 @@
         "name": "社区发帖选题（每日待商量）",
         "schedule": "every day at 9am",
         "deliver": "mobile",
-        "last_run": "2026-12-07T09:03:13.548494+08:00",
-        "last_status": "ok"
+        "last_run": "2026-12-08T09:00:21.472934+08:00",
+        "last_status": "error:"
       },
       {
         "id": "dbfcc71c4a05",
@@ -952,7 +928,7 @@
         "name": "豆豆龙-手机端镜像同步",
         "schedule": "every 5m",
         "deliver": "local",
-        "last_run": "2026-12-08T08:50:21.643863+08:00",
+        "last_run": "2026-12-08T11:47:15.309151+08:00",
         "last_status": "ok"
       },
       {
@@ -960,7 +936,7 @@
         "name": "局域网设备巡检",
         "schedule": "every 120m",
         "deliver": "mobile",
-        "last_run": "2026-12-08T07:39:53.944150+08:00",
+        "last_run": "2026-12-08T11:41:38.668742+08:00",
         "last_status": "ok"
       },
       {
@@ -968,19 +944,36 @@
         "name": "豆豆龙-博客SEO关键词刷新",
         "schedule": "30 23 * * *",
         "deliver": "local"
+      },
+      {
+        "id": "5f0bc16a3dce",
+        "name": "豆豆龙-日间后续汇总",
+        "schedule": "40 20 * * *",
+        "deliver": "mobile"
       }
     ],
-    "total": 31,
-    "ok_count": 30,
+    "total": 29,
+    "ok_count": 25,
     "failed_count": 0,
     "weixin_count": 0,
     "local_count": 20,
-    "last_collected_at": "2026-12-08T08:54:46.009025"
+    "last_collected_at": "2026-12-08T11:52:49.339597"
   },
   "health": {
-    "updated_at": "2026-12-08T08:51:11.916006",
-    "level": "ok",
-    "findings": [],
+    "updated_at": "2026-12-08T10:47:54.256082",
+    "level": "crit",
+    "findings": [
+      {
+        "level": "CRIT",
+        "key": "runs",
+        "text": "到点未完成的任务 3 个: 豆豆龙-SuperAgent观察(应于 12-08 09:10)、社区发帖选题（每日待商量）(应于 12-08 09:00)、EigenFlux 每日动向简报(应于 12-08 09:20)"
+      },
+      {
+        "level": "WARN",
+        "key": "delivery",
+        "text": "近24h 投递异常 2 条: 豆豆龙-SuperAgent: GatewayRPCError: request_failed || 社区发帖选题（每日待商量）: GatewayRPCError: request_failed"
+      }
+    ],
     "stale": false
   }
 }
