@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:54:35.030340",
+  "updated_at": "2026-12-08T08:54:44.911465",
   "updated_at_human": "2026-12-08 08:54 CST",
   "weekly": [
     {
@@ -975,7 +975,7 @@
     "failed_count": 0,
     "weixin_count": 0,
     "local_count": 20,
-    "last_collected_at": "2026-12-08T08:54:36.107531"
+    "last_collected_at": "2026-12-08T08:54:46.009025"
   },
   "health": {
     "updated_at": "2026-12-08T08:51:11.916006",
