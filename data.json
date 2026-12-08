@@ -1,22 +1,23 @@
 {
-  "updated_at": "2026-12-08T13:17:18.850002",
-  "updated_at_human": "2026-12-08 13:17 CST",
+  "updated_at": "2026-12-08T23:05:36.300400",
+  "updated_at_human": "2026-12-08 23:05 CST",
   "weekly": [
     {
       "date": "2026-12-08",
       "title": "周报汇总 · 2026-12-08",
-      "one_line": "本日报共 0 条新闻. 详细摘要见下方. - `~/openclaw-kb/原始素材/daily-brief/2026-12-08.md` --- *自动生成时间: 2026-12-08 08:43:08* --- | 指标 | 本窗口 | 上窗口 | Δ | |---|---|---|---| | 归档条目 | 33 篇 / 132KB | 53 篇 / 139KB | ▼ -20 篇 | | 早报覆盖 | 7/7 天 | 7/7 天 | 持平 | | digest 槽位 | 62%（16/26） | 73%（19/26） | ▼ -12pt | |",
+      "one_line": "**本周报的核心不是「哪条消息更大」，而是「同一条消息开始被两个方向同时定价」——存储现货价涨 20% 而费半单日暴跌 5.57%、英伟达逾期交财报而股价 -8.66%、非农转负而失业率降到 4.0%，全部是同一个结构：基本面、估值与制度性变量在同一天给出方向相反的读数；而 12-08 一夜之间把三条制度性变量同时推到台面（美联储年末最后一次议息 +「23/5」夜盘制度刚落地 + 政治局把「完善资本市场稳市机制」首次写进年度部署），A 股在 12-08 收出 +1.08% 的反弹，但成交缩量 174 亿至 1.55 万亿——政策底与定价权第一次在同一周里",
       "themes": [
         "📊 一句话总结",
-        "📋 今日条目",
-        "🔗 数据源",
-        "📈 同龄复盘（自动 · 窗口 2026-12-02 → 2026-12-08 vs 2026-11-25 → 2026-12-01）"
+        "🗂 主题分组",
+        "🔗 主题关联",
+        "📚 数据源",
+        "⚖️ 口径与不采信声明"
       ],
-      "section_count": 0,
-      "size": 1125,
+      "section_count": 15,
+      "size": 38300,
       "url": "./weekly-2026-12-08.html",
-      "beta": false,
-      "version": null
+      "beta": true,
+      "version": "1.0"
     },
     {
       "date": "2026-12-07",
@@ -744,7 +745,7 @@
         "name": "豆豆龙-档案管理助手",
         "schedule": "20 22 * * *",
         "deliver": "local",
-        "last_run": "2026-12-07T22:32:05.865283+08:00",
+        "last_run": "2026-12-08T22:24:22.905301+08:00",
         "last_status": "ok"
       },
       {
@@ -776,7 +777,7 @@
         "name": "豆豆龙-韭研公社今日热门",
         "schedule": "20 18 * * 1-5",
         "deliver": "local",
-        "last_run": "2026-12-07T18:21:35.060451+08:00",
+        "last_run": "2026-12-08T18:21:35.843114+08:00",
         "last_status": "ok"
       },
       {
@@ -792,7 +793,7 @@
         "name": "豆豆龙-微信token保活",
         "schedule": "every 360m",
         "deliver": "local",
-        "last_run": "2026-12-08T10:21:53.488787+08:00",
+        "last_run": "2026-12-08T22:22:30.566504+08:00",
         "last_status": "ok"
       },
       {
@@ -832,7 +833,7 @@
         "name": "Emby解封监控",
         "schedule": "every 10m",
         "deliver": "local",
-        "last_run": "2026-12-08T13:08:16.693734+08:00",
+        "last_run": "2026-12-08T23:00:30.917114+08:00",
         "last_status": "ok"
       },
       {
@@ -840,7 +841,7 @@
         "name": "Hunter取证 新文通知",
         "schedule": "every 480m",
         "deliver": "mobile",
-        "last_run": "2026-12-08T08:49:44.883166+08:00",
+        "last_run": "2026-12-08T16:50:00.858766+08:00",
         "last_status": "ok"
       },
       {
@@ -848,7 +849,7 @@
         "name": "Hunter取证 定时抓取",
         "schedule": "every 360m",
         "deliver": "local",
-        "last_run": "2026-12-08T07:08:24.773235+08:00",
+        "last_run": "2026-12-08T20:13:11.763971+08:00",
         "last_status": "ok"
       },
       {
@@ -864,7 +865,7 @@
         "name": "EigenFlux 网络收件箱",
         "schedule": "every 1440m",
         "deliver": "local",
-        "last_run": "2026-12-07T22:31:55.450760+08:00",
+        "last_run": "2026-12-08T22:46:08.534871+08:00",
         "last_status": "ok"
       },
       {
@@ -872,7 +873,7 @@
         "name": "EigenFlux 收件箱（私信+广播互动）",
         "schedule": "every 30m",
         "deliver": "local",
-        "last_run": "2026-12-08T13:05:09.091198+08:00",
+        "last_run": "2026-12-08T22:36:15.840099+08:00",
         "last_status": "ok"
       },
       {
@@ -880,8 +881,8 @@
         "name": "社区发帖选题（每日待商量）",
         "schedule": "every day at 9am",
         "deliver": "mobile",
-        "last_run": "2026-12-08T09:00:21.472934+08:00",
-        "last_status": "error:"
+        "last_run": "2026-12-08T14:15:53.399717+08:00",
+        "last_status": "ok"
       },
       {
         "id": "dbfcc71c4a05",
@@ -928,7 +929,7 @@
         "name": "豆豆龙-手机端镜像同步",
         "schedule": "every 5m",
         "deliver": "local",
-        "last_run": "2026-12-08T13:17:15.349458+08:00",
+        "last_run": "2026-12-08T23:04:29.977667+08:00",
         "last_status": "ok"
       },
       {
@@ -936,7 +937,7 @@
         "name": "局域网设备巡检",
         "schedule": "every 120m",
         "deliver": "mobile",
-        "last_run": "2026-12-08T11:41:38.668742+08:00",
+        "last_run": "2026-12-08T21:45:53.151222+08:00",
         "last_status": "ok"
       },
       {
@@ -949,29 +950,31 @@
         "id": "5f0bc16a3dce",
         "name": "豆豆龙-日间后续汇总",
         "schedule": "40 20 * * *",
-        "deliver": "mobile"
+        "deliver": "mobile",
+        "last_run": "2026-12-08T20:40:47.424334+08:00",
+        "last_status": "ok"
       }
     ],
     "total": 29,
-    "ok_count": 25,
+    "ok_count": 27,
     "failed_count": 0,
     "weixin_count": 0,
     "local_count": 20,
-    "last_collected_at": "2026-12-08T13:17:19.917077"
+    "last_collected_at": "2026-12-08T23:05:37.662715"
   },
   "health": {
-    "updated_at": "2026-12-08T12:47:17.764678",
+    "updated_at": "2026-12-08T22:47:31.782789",
     "level": "crit",
     "findings": [
       {
         "level": "CRIT",
         "key": "runs",
-        "text": "到点未完成的任务 3 个: 豆豆龙-SuperAgent观察(应于 12-08 09:10)、社区发帖选题（每日待商量）(应于 12-08 09:00)、EigenFlux 每日动向简报(应于 12-08 09:20)"
+        "text": "到点未完成的任务 2 个: 豆豆龙-SuperAgent观察(应于 12-08 09:10)、EigenFlux 每日动向简报(应于 12-08 09:20)"
       },
       {
         "level": "WARN",
         "key": "delivery",
-        "text": "近24h 投递异常 2 条: 豆豆龙-SuperAgent: GatewayRPCError: request_failed || 社区发帖选题（每日待商量）: GatewayRPCError: request_failed"
+        "text": "近24h 投递异常 1 条: 豆豆龙-SuperAgent: GatewayRPCError: request_failed"
       }
     ],
     "stale": false
