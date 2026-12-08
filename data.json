@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T12:49:53.976394",
-  "updated_at_human": "2026-12-08 12:49 CST",
+  "updated_at": "2026-12-08T13:17:18.850002",
+  "updated_at_human": "2026-12-08 13:17 CST",
   "weekly": [
     {
       "date": "2026-12-08",
@@ -832,7 +832,7 @@
         "name": "Emby解封监控",
         "schedule": "every 10m",
         "deliver": "local",
-        "last_run": "2026-12-08T12:46:17.225127+08:00",
+        "last_run": "2026-12-08T13:08:16.693734+08:00",
         "last_status": "ok"
       },
       {
@@ -872,7 +872,7 @@
         "name": "EigenFlux 收件箱（私信+广播互动）",
         "schedule": "every 30m",
         "deliver": "local",
-        "last_run": "2026-12-08T12:29:55.670234+08:00",
+        "last_run": "2026-12-08T13:05:09.091198+08:00",
         "last_status": "ok"
       },
       {
@@ -928,7 +928,7 @@
         "name": "豆豆龙-手机端镜像同步",
         "schedule": "every 5m",
         "deliver": "local",
-        "last_run": "2026-12-08T12:47:16.966695+08:00",
+        "last_run": "2026-12-08T13:17:15.349458+08:00",
         "last_status": "ok"
       },
       {
@@ -957,7 +957,7 @@
     "failed_count": 0,
     "weixin_count": 0,
     "local_count": 20,
-    "last_collected_at": "2026-12-08T12:49:55.049648"
+    "last_collected_at": "2026-12-08T13:17:19.917077"
   },
   "health": {
     "updated_at": "2026-12-08T12:47:17.764678",
