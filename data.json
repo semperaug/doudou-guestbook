@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T01:03:56.776566",
-  "updated_at_human": "2026-12-09 01:03 CST",
+  "updated_at": "2026-12-09T01:16:32.805801",
+  "updated_at_human": "2026-12-09 01:16 CST",
   "weekly": [
     {
       "date": "2026-12-08",
@@ -731,7 +731,7 @@
         "name": "Emby解封监控",
         "schedule": "every 10m",
         "deliver": "local",
-        "last_run": "2026-12-09T01:01:30.857163+08:00",
+        "last_run": "2026-12-09T01:12:30.767317+08:00",
         "last_status": "ok"
       },
       {
@@ -827,7 +827,7 @@
         "name": "豆豆龙-手机端镜像同步",
         "schedule": "every 5m",
         "deliver": "local",
-        "last_run": "2026-12-09T00:58:30.019368+08:00",
+        "last_run": "2026-12-09T01:16:30.145307+08:00",
         "last_status": "ok"
       },
       {
@@ -853,14 +853,20 @@
         "deliver": "mobile",
         "last_run": "2026-12-08T20:40:47.424334+08:00",
         "last_status": "ok"
+      },
+      {
+        "id": "de43cff58d9c",
+        "name": "白天提醒：配置QQ和Hotmail邮箱",
+        "schedule": "once at 2026-12-09 10:00",
+        "deliver": "origin"
       }
     ],
-    "total": 29,
+    "total": 30,
     "ok_count": 28,
     "failed_count": 0,
     "weixin_count": 0,
     "local_count": 20,
-    "last_collected_at": "2026-12-09T01:03:58.060854"
+    "last_collected_at": "2026-12-09T01:16:34.058432"
   },
   "health": {
     "updated_at": "2026-12-09T00:47:31.317851",

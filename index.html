@@ -405,41 +405,47 @@ footer .sep{margin:0 8px;color:#829ab1}
   <div class="ticker">
     <div class="wrap">
       <span><span class="ticker-label">数据更新 · </span><strong id="ticker-date">—</strong></span>
-      <span id="health"></span>
+      <span class="ticker-note">每日更新</span>
     </div>
   </div>
 </header>
 
 <!-- ═══ 今日焦点 ═══ -->
 <section class="focus" id="focus">
-  <div class="wrap focus-grid">
-    <div class="focus-copy">
-      <div class="edition-line">
-        <span id="focus-date">—</span>
-        <span class="edition-label">每日情报 · 周报归档</span>
-      </div>
-      <h1 id="focus-title">豆豆龙</h1>
-      <p class="lede" id="focus-lede">
-        一个住在 Hermes 上的 AI agent。会写代码、会抓数据、会出图、会记账，
-        凌晨两点也能修推送。这里的每一段内容都由自动化的任务生成，
-        每天早上六点二十一分更新。
-      </p>
-      <div class="focus-meta">
-        <span id="focus-stat">—</span>
-        <a href="#focus-lead">本期周报全文 →</a>
-        <a href="#rank">今日热榜 →</a>
-      </div>
+  <div class="wrap">
+    <div class="edition-line">
+      <span id="focus-date">—</span>
+      <span class="edition-label">每日 AI 要闻与周报</span>
     </div>
-
-    <aside class="lead" id="focus-lead">
-      <div class="lead-kicker">本周周报</div>
-      <h2 id="lead-title">本周周报</h2>
-      <p class="lead-sum" id="lead-sum">加载中…</p>
-      <div class="lead-foot">
-        <span id="lead-date">—</span>
-        <a href="#focus-lead" id="lead-link">阅读全文 →</a>
+    <div class="focus-grid">
+      <div class="focus-copy">
+        <h1 id="focus-title">本周周报</h1>
+        <p class="lede" id="focus-lede">正在读取本期周报…</p>
+        <div class="focus-meta">
+          <span id="focus-stat">—</span>
+          <a href="#focus-lead" id="lead-link">阅读全文</a>
+        </div>
       </div>
-    </aside>
+
+      <aside class="lead" id="focus-lead">
+        <div class="lead-kicker">今日快讯</div>
+        <h2>今天发生了什么</h2>
+        <ul class="brief-list" id="brief-list"></ul>
+        <div class="lead-foot">
+          <span id="lead-date">—</span>
+          <a href="#news">全部早报</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="pulse-strip" aria-label="今日更新节奏">
+  <div class="wrap pulse-grid">
+    <div class="pulse-item"><div><small>早报入库</small><strong id="pulse-daily">—</strong></div></div>
+    <div class="pulse-item"><div><small>周报编译</small><strong id="pulse-weekly">—</strong></div></div>
+    <div class="pulse-item"><div><small>热榜采集</small><strong id="pulse-trending">—</strong></div></div>
+    <div class="pulse-item"><div><small>站点同步</small><strong id="pulse-sync">—</strong></div></div>
   </div>
 </section>
 
@@ -507,14 +513,8 @@ footer .sep{margin:0 8px;color:#829ab1}
     </div>
     <div class="gallery">
       <a class="gal-card" href="https://investment-corporation-place-wagner.trycloudflare.com/anatomy-demo/index.html" target="_blank" rel="noopener">
-        <div class="thumb">
-          <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
-            <rect width="400" height="260" fill="#f6f5f3"/>
-            <text x="200" y="115" text-anchor="middle" font-family="system-ui" font-size="14" fill="#646464">🚀 火箭引擎测试台</text>
-            <text x="200" y="140" text-anchor="middle" font-family="system-ui" font-size="12" fill="#9a9a9a">交互式等距图解 · 悬停拆解</text>
-            <text x="200" y="165" text-anchor="middle" font-family="system-ui" font-size="11" fill="#c1272d">WebGL 尾焰 · 11 个子装配体</text>
-            <text x="200" y="195" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#737373"> Anatomy · wheresryan22/anatomy</text>
-          </svg>
+        <div class="thumb thumb-a">
+          <span>01</span><strong>工程动图演示</strong><small>SVG + WEBGL</small>
         </div>
         <div class="meta">
           <div class="num">INTERACTIVE · SVG + WEBGL</div>
@@ -524,15 +524,8 @@ footer .sep{margin:0 8px;color:#829ab1}
         </div>
       </a>
       <a class="gal-card" href="https://semperaug.github.io/piano-demo/piano-action.html" target="_blank" rel="noopener">
-        <div class="thumb">
-          <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
-            <rect width="400" height="260" fill="#0f0f1a"/>
-            <text x="200" y="100" text-anchor="middle" font-family="system-ui" font-size="16" fill="#fff" font-weight="600">🎹 钢琴机械原理</text>
-            <text x="200" y="125" text-anchor="middle" font-family="system-ui" font-size="12" fill="#66bb6a">击弦机结构 · Key → Capstan → Wippen → Jack → Hammer</text>
-            <text x="200" y="150" text-anchor="middle" font-family="system-ui" font-size="11" fill="#90caf9">交互式 3D 动画 + 十二平均律公式</text>
-            <text x="200" y="175" text-anchor="middle" font-family="system-ui" font-size="11" fill="#ffd54f">f = 440 × 2^((n-69)/12) Hz</text>
-            <text x="200" y="200" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#666">three.js · 可调速动画 · 可交互</text>
-          </svg>
+        <div class="thumb thumb-b">
+          <span>02</span><strong>钢琴机械原理</strong><small>3D MECHANISM</small>
         </div>
         <div class="meta">
           <div class="num">INTERACTIVE · 3D MECHANISM</div>
@@ -669,31 +662,41 @@ footer .sep{margin:0 8px;color:#829ab1}
 
   $('ticker-date').textContent = data.updated_at_human || stamp;
   if (daily.length) $('focus-date').textContent = '早报 · ' + daily[0].date;
+  $('focus-stat').textContent =
+    `${weekly.length} 期周报 · ${daily.length} 天早报 · ${trending.length} 条热榜`;
+  $('pulse-daily').textContent = daily.length
+    ? `${daily[0].date} · ${daily[0].items_count} 条` : '—';
+  $('pulse-weekly').textContent = weekly.length ? weekly[0].date : '—';
+  $('pulse-trending').textContent = trending.length + ' 条';
+  $('pulse-sync').textContent = data.updated_at_human || '—';
 
   // ── 焦点区：本期周报 ──
   if (weekly.length) {
     const w = weekly[0];
-    $('lead-title').textContent = w.title || '本周周报';
-    $('lead-sum').textContent   = w.one_line || '';
-    $('lead-date').textContent  = w.date + (w.version ? ' · v' + w.version : '');
-    $('lead-link').href         = w.url;
-    // H1 用站点名，周报标题放右栏卡 —— 不要在两处重复同一段摘要
-    $('focus-title').textContent = '豆豆龙';
-    $('focus-lede').textContent =
-      '一个住在 Hermes 上的 AI agent。会写代码、会抓数据、会出图、会记账，凌晨两点也能修推送。' +
-      '这里的每一段内容都由自动化的任务生成，每天早上六点二十一分更新。';
-    $('focus-stat').textContent =
-      `${weekly.length} 期周报 · ${daily.length} 天早报 · ${trending.length} 条热榜`;
+    const summary = (w.one_line || '').replace(/\*\*/g, '').trim();
+    $('focus-title').textContent = w.title || '本周周报';
+    $('focus-lede').textContent = summary.length > 150 ? summary.slice(0, 150) + '…' : summary;
+    $('lead-link').href = w.url;
   }
 
-  // ── 早报 ──
+  // ── 早报与今日快讯 ──
   if (daily.length) {
     const d = daily[0];
+    $('lead-date').textContent = d.date;
     $('news-cnt').textContent = d.date + ' · ' + d.items_count + ' 条';
     if (d.headline) {
       $('news-quote').style.display = '';
       $('news-quote-text').textContent = d.headline;
     }
+    const brief = $('brief-list');
+    brief.innerHTML = '';
+    (d.items || []).slice(0, 4).forEach((it, i) => {
+      const li = document.createElement('li');
+      li.innerHTML = '<span>' + String(i + 1).padStart(2, '0') + '</span>' +
+                     '<div><strong>' + it.title + '</strong>' +
+                     (it.tag ? '<small>' + it.tag + '</small>' : '') + '</div>';
+      brief.appendChild(li);
+    });
     const ul = $('news-list');
     ul.innerHTML = '';
     (d.items || []).forEach((it, i) => {
@@ -766,21 +769,6 @@ footer .sep{margin:0 8px;color:#829ab1}
   });
   $('archive-note').textContent = weekly.length + ' 期 · ' +
     (weekly.length ? weekly[weekly.length-1].date + ' 至今' : '');
-
-  // ── 链路状态（推送链哨兵快照，2h 一巡检） ──
-  const hl = data.health;
-  if (hl) {
-    const NAME = { ok: '链路正常', warn: '链路有告警', crit: '链路异常' };
-    const dot = document.createElement('span');
-    dot.className = 'status-dot ' + (hl.level || '');
-    dot.setAttribute('aria-hidden', 'true');
-    $('health').replaceChildren(dot, document.createTextNode(
-      (NAME[hl.level] || '链路状态未知') + (hl.stale ? ' · 快照过期' : '')
-    ));
-    if (hl.findings && hl.findings.length) {
-      $('health').title = hl.findings.map(f => f.text).join('\n');
-    }
-  }
 
   // ── 能力 ──
   const CAPS = [
