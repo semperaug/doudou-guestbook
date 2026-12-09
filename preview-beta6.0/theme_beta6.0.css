@@ -10,6 +10,7 @@
   --line-strong: #111214;
   --signal: #CC3300;
   --signal-bright: #FF4D00;
+  --signal-on-dark: #FF6A2A;
   --signal-soft: #FFF0EA;
   --display: "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   --body: var(--display);
@@ -202,7 +203,7 @@ button, summary { touch-action: manipulation; }
   justify-content: space-between;
   gap: 1rem;
   min-height: 2.5rem;
-  padding: 0.5rem clamp(1rem, 3.2vw, 3.5rem);
+  padding: 0.5rem 1rem;
   border-bottom: 1px solid var(--ink);
   background: var(--ink);
   color: var(--surface);
@@ -211,7 +212,7 @@ button, summary { touch-action: manipulation; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.edition-strip #current-section { color: var(--signal); }
+.edition-strip #current-section { color: var(--signal-on-dark); }
 
 .layout {
   display: grid;
@@ -257,7 +258,7 @@ button, summary { touch-action: manipulation; }
 .rail nav a[aria-current="true"] .t { color: var(--signal); }
 .rail nav a[aria-current="true"] .n { color: var(--signal); }
 
-.pass { padding: clamp(3rem, 6vw, 6rem) var(--gutter) 4.5rem; border-bottom: 1px solid var(--ink); }
+.pass { padding: 3rem 1rem 4.5rem; border-bottom: 1px solid var(--ink); }
 .pass-one { padding-block-start: clamp(2.5rem, 4.5vw, 4.5rem); }
 .hero-grid {
   display: grid;
@@ -431,7 +432,7 @@ button, summary { touch-action: manipulation; }
 .evidence-tab span { font-family: var(--mono); font-size: 0.75rem; font-weight: 400; color: var(--muted); }
 .evidence-tab:hover { background: var(--signal-soft); }
 .evidence-tab[aria-selected="true"] { background: var(--ink); color: var(--surface); }
-.evidence-tab[aria-selected="true"] span { color: var(--signal); }
+.evidence-tab[aria-selected="true"] span { color: var(--signal-on-dark); }
 .evidence-panel { padding: 2rem 0; }
 
 .macro-group + .macro-group { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
@@ -491,8 +492,13 @@ button, summary { touch-action: manipulation; }
 .site-footer span { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
 .footer-links a { font-size: 0.8125rem; }
-.footer-links a:hover { color: var(--signal); }
+.footer-links a:hover { color: var(--signal-on-dark); }
 .mobile-nav { display: none; }
+
+@media (min-width: 52rem) {
+  .pass { padding: 5rem 3.5rem 4.5rem; }
+  .edition-strip { padding-inline: 3.5rem; }
+}
 
 @media (max-width: 68rem) {
   .masthead { grid-template-columns: minmax(13rem, 1fr) minmax(16rem, 1.4fr); }
