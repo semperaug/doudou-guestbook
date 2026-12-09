@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="豆豆龙每日情报宣读：用三遍阅读，从结论、事实到口径。">
+<meta name="color-scheme" content="light">
+<title>豆豆龙 · 深夜电报版</title>
+<link rel="stylesheet" href="./theme_beta6.0.css">
+</head>
+<body>
+<a class="skip-link" href="#headline">跳到今日结论</a>
+<div class="progress-track" aria-hidden="true"><span id="reading-progress"></span></div>
+<header class="masthead">
+  <a class="brand" href="#pass-1" aria-label="豆豆龙，回到今日结论"><strong>豆豆龙</strong><span>DOUDOU<br>WIRE SERVICE</span></a>
+  <div class="issue">
+    <div class="issue-time"><b id="issue-date">正在取回今日简报</b><span id="issue-updated">数据加载中</span></div>
+    <button class="read-state" id="read-state" type="button" aria-pressed="false" disabled>标记今日已读</button>
+  </div>
+  <nav class="top-nav" aria-label="站点导航">
+    <a href="#pass-1" aria-current="page">今日</a>
+    <a href="#pass-3">归档</a>
+    <a href="./about.html">关于</a>
+    <a href="./guestbook.html">留言</a>
+  </nav>
+</header>
+<div class="edition-strip" aria-hidden="true">
+  <span>LATE EDITION / DAILY INTELLIGENCE</span>
+  <span id="current-section">01 / 结论</span>
+  <span>NO FEED · THREE PASSES</span>
+</div>
+<div class="layout">
+  <aside class="rail" aria-label="桌面三遍阅读导航">
+    <div>
+      <div class="rail-title">READING INDEX</div>
+      <nav aria-label="三遍阅读进度">
+        <a href="#pass-1" aria-current="true"><span class="n">01</span><span class="t">先看结论<small>30 秒</small></span></a>
+        <a href="#pass-2" aria-current="false"><span class="n">02</span><span class="t">再读事实<small>5 分钟</small></span></a>
+        <a href="#pass-3" aria-current="false"><span class="n">03</span><span class="t">查清口径<small>25 分钟</small></span></a>
+      </nav>
+    </div>
+    <div class="rail-foot">ONE BRIEF.<br>THREE PASSES.<br>NO FEED.</div>
+  </aside>
+  <main id="main">
+    <section class="pass pass-one" id="pass-1" aria-labelledby="headline">
+      <div class="hero-grid">
+        <div class="date-column">
+          <div class="dateline"><span id="hero-date">--.--</span><small id="hero-weekday">正在读取日期</small></div>
+          <div class="edition-index"><span>ISSUE</span><span>VOL. 01</span><strong>DAILY BRIEFING</strong><span>3 PASSES</span><span>NO FEED</span></div>
+        </div>
+        <div class="hero-copy">
+          <div class="pass-label" id="hero-label"><span>第一遍 / 结论</span><strong>今天只带走这一句</strong></div>
+          <h1 id="headline" tabindex="-1">正在取回今天的结论…</h1>
+          <p class="hero-summary" id="hero-summary" hidden></p>
+          <div class="hero-actions"><a class="next" href="#pass-2"><span>进入事实清单</span><span aria-hidden="true">→</span></a></div>
+        </div>
+      </div>
+      <div class="signal-strip" id="counts" aria-label="当前数据包内容数量"></div>
+    </section>
+
+    <section class="pass pass-two" id="pass-2" aria-labelledby="facts-title">
+      <div class="section-head">
+        <h2 id="facts-title">把今天摆上桌</h2>
+        <p class="section-note">第二遍不急着相信任何一句话。先看事实，再决定要不要往下挖。标题与摘要可以随时切换。</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="按主题筛选今日事实"></div>
+        <div class="depth" role="group" aria-label="摘要显示方式">
+          <span>阅读密度</span>
+          <button type="button" data-depth="titles" aria-pressed="false">只看标题</button>
+          <button type="button" data-depth="summaries" aria-pressed="true">带上摘要</button>
+        </div>
+      </div>
+      <ol class="ledger" id="ledger" role="list"></ol>
+      <div class="empty-state" id="daily-empty" hidden>今天的事实清单还没有更新。可以先读最新一期周报，或沿日期回看历史归档。</div>
+      <div class="ledger-more" id="ledger-more-wrap">
+        <p class="ledger-status" id="ledger-status" role="status" aria-live="polite">正在载入事实…</p>
+        <button class="text-button" id="ledger-more" type="button" aria-expanded="false" hidden>展开其余条目</button>
+      </div>
+    </section>
+
+    <section class="pass pass-three" id="pass-3" aria-labelledby="evidence-title">
+      <div class="evidence-head">
+        <h2 id="evidence-title">别停在这句话</h2>
+        <p>第三遍去查原始读数、外部热榜与周报。每个数字都保留来源，每个判断都能回到上下文。</p>
+      </div>
+      <div class="evidence-tabs" role="tablist" aria-label="证据类型">
+        <button class="evidence-tab" id="tab-macro" type="button" role="tab" aria-selected="true" aria-controls="panel-macro" tabindex="0">宏观读数<span>MACRO</span></button>
+        <button class="evidence-tab" id="tab-trending" type="button" role="tab" aria-selected="false" aria-controls="panel-trending" tabindex="-1">外部热榜<span>TRENDING</span></button>
+        <button class="evidence-tab" id="tab-weekly" type="button" role="tab" aria-selected="false" aria-controls="panel-weekly" tabindex="-1">本周深报<span>WEEKLY</span></button>
+      </div>
+      <div class="evidence-panel" id="panel-macro" role="tabpanel" aria-labelledby="tab-macro" tabindex="0"><p class="empty-state">正在读取宏观读数…</p></div>
+      <div class="evidence-panel" id="panel-trending" role="tabpanel" aria-labelledby="tab-trending" tabindex="0" hidden></div>
+      <div class="evidence-panel" id="panel-weekly" role="tabpanel" aria-labelledby="tab-weekly" tabindex="0" hidden></div>
+      <div class="archive">
+        <div class="archive-head"><h3>沿着日期回看</h3><p id="archive-count"></p></div>
+        <div class="archive-list" id="archive-list" role="group" aria-label="完整周报归档"></div>
+      </div>
+      <div class="utility-links" aria-label="站点入口">
+        <a href="./about.html">关于豆豆龙</a>
+        <a href="./guestbook.html">留下一条留言</a>
+        <a href="./data.json" target="_blank" rel="noopener">查看原始数据</a>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <div class="wrap"><span>豆豆龙 · 每日情报宣读 / 结论 → 事实 → 口径</span><div class="footer-links"><a href="./about.html">关于</a><a href="./guestbook.html">留言</a><a href="#pass-1">回到今日结论</a></div></div>
+    </footer>
+  </main>
+</div>
+<nav class="mobile-nav" aria-label="移动端三遍阅读导航">
+  <a href="#pass-1" aria-current="true">结论<small>30 秒</small></a>
+  <a href="#pass-2" aria-current="false">事实<small>5 分钟</small></a>
+  <a href="#pass-3" aria-current="false">口径<small>25 分钟</small></a>
+</nav>
+<noscript><div class="error-state">这份简报需要 JavaScript 读取 data.json。你仍然可以直接打开 <a href="./data.json">原始数据</a>。</div></noscript>
+<script>
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const esc = (value = '') => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const clean = (value = '') => String(value)
+    .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}\u{20E3}]/gu, '')
+    .replace(/!?\[([^\]\n]+)\]\([^\s)]+(?:\s+["'][^"']*["'])?\)/g, '$1')
+    .replace(/^\s*(?:>\s*)+/gm, '')
+    .replace(/^\s*(?:[-+*]|\d+[.)])\s+/gm, '')
+    .replace(/^\s*#{1,6}\s*/gm, '')
+    .replace(/\*\*|__|`/g, '')
+    .replace(/(^|[\s(（【「])[*_](?=\S)([^*_\n]+?)(?<=\S)[*_](?=$|[\s，。；、！？:：)）】」])/g, '$1$2')
+    .replace(/^\s*(摘要|一句话总结)\s*[:：]\s*/, '')
+    .replace(/\s+/g, ' ').trim();
+  const safePublicText = (value = '') => clean(value)
+    .replace(/(?:https?:\/\/)?(?:localhost|(?:\d{1,3}\.){3}\d{1,3})(?::\d+)?/gi, '[地址已隐藏]')
+    .replace(/(?:\/home|\/mnt)\/[^\s，。；、）)]+/g, '[路径已隐藏]');
+  const list = value => Array.isArray(value) ? value : [];
+  const state = { data: null, archive: [], filter: '全部', depth: 'summaries', expanded: false, trendingExpanded: false, weeklyIndex: 0, tab: 'macro', readKey: null };
+
+  function showError(message) {
+    $('#headline').textContent = '简报暂时没有取回来';
+    $('#issue-date').textContent = '读取失败';
+    $('#issue-updated').textContent = '请刷新重试';
+    $('#hero-summary').hidden = false;
+    $('#hero-summary').textContent = message;
+    $('#ledger-status').textContent = '数据加载失败，请刷新重试。';
+    $('#read-state').disabled = true;
+    document.documentElement.dataset.ready = 'error';
+  }
+
+  function formatDate(date) {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(date || ''));
+    if (!match) return null;
+    const parsed = new Date(`${date}T12:00:00+08:00`);
+    if (Number.isNaN(parsed.getTime())) return null;
+    return { year: match[1], month: match[2], day: match[3], weekday: new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Shanghai', weekday: 'long' }).format(parsed).toUpperCase() };
+  }
+
+  function renderHero(data) {
+    const daily = list(data.daily)[0];
+    const weekly = list(data.weekly)[0];
+    const date = formatDate(daily?.date || weekly?.date);
+    if (date) {
+      $('#hero-date').textContent = `${date.month}.${date.day}`;
+      $('#hero-weekday').textContent = `${date.weekday} / ${date.year}`;
+    } else {
+      $('#hero-date').textContent = '--.--';
+      $('#hero-weekday').textContent = '日期待更新';
+    }
+    if (daily) {
+      $('#headline').textContent = safePublicText(daily.headline) || '今日结论待更新';
+      $('#hero-summary').hidden = true;
+      $('#issue-date').textContent = `${daily.date} / 今日简报`;
+      $('#hero-label').innerHTML = '第一遍 / 结论<strong>今天只带走这一句</strong>';
+    } else if (weekly) {
+      $('#headline').textContent = safePublicText(weekly.title) || '最新周报';
+      $('#hero-summary').hidden = false;
+      $('#hero-summary').textContent = safePublicText(weekly.one_line) || '今日结论尚未更新，先读最新一期周报。';
+      $('#issue-date').textContent = `${weekly.date} / 今日暂无早报`;
+      $('#hero-label').innerHTML = '第一遍 / 结论<strong>今日早报未更新，先读本周结论</strong>';
+    } else {
+      $('#headline').textContent = '今天的第一句，还在路上';
+      $('#hero-summary').hidden = false;
+      $('#hero-summary').textContent = '暂时没有可读取的早报或周报，请稍后回来。';
+      $('#issue-date').textContent = '暂时没有新简报';
+    }
+    $('#issue-updated').textContent = '更新于 ' + safePublicText(data.updated_at_human || data.updated_at || '时间待更新');
+    const items = list(daily?.items);
+    const counts = [
+      [Number.isFinite(Number(daily?.items_count)) ? Number(daily.items_count) : items.length, '条今日事实'],
+      [list(data.weekly).length, '期周报'],
+      [list(data.trending).length, '条热榜']
+    ];
+    $('#counts').innerHTML = counts.map(([n, label]) => `<span><b>${esc(n)}</b>${label}</span>`).join('');
+    const cta = $('.pass-one .next');
+    cta.textContent = daily && items.length ? '继续读事实' : weekly ? '继续读本周深报' : '查看归档';
+    cta.href = daily && items.length ? '#pass-2' : '#pass-3';
+    state.readKey = daily?.date ? `doudou-brief-read-${daily.date}` : null;
+  }
+
+  function itemMatches(item, filter) {
+    if (filter === '全部') return true;
+    return String(item.tag || '').split(/[／/]/).map(t => t.trim()).includes(filter);
+  }
+
+  function renderFilters(daily) {
+    const tags = ['全部', ...new Set(list(daily?.items).flatMap(item => String(item.tag || '').split(/[／/]/).map(t => t.trim())).filter(Boolean))];
+    state.filter = tags.includes(state.filter) ? state.filter : '全部';
+    $('#filters').innerHTML = tags.map(tag => `<button class="filter" type="button" data-filter="${esc(tag)}" aria-pressed="${tag === state.filter}">${esc(tag)}</button>`).join('');
+    $$('.filter', $('#filters')).forEach(button => button.addEventListener('click', () => {
+      state.filter = button.dataset.filter;
+      state.expanded = false;
+      $$('.filter', $('#filters')).forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      renderLedger();
+    }));
+  }
+
+  function renderLedger() {
+    const daily = list(state.data.daily)[0];
+    const all = list(daily?.items);
+    const items = all.filter(item => itemMatches(item, state.filter));
+    const shown = state.expanded ? items : items.slice(0, 4);
+    $('#ledger').innerHTML = shown.map((item, index) => {
+      const number = Number.isFinite(Number(item.num)) ? Number(item.num) : index + 1;
+      const source = safePublicText(item.source).split(/\s*[／/]\s*标签[：:]/)[0];
+      const summary = safePublicText(item.summary);
+      return `<li><div class="ledger-row"><span class="ledger-num">${String(number).padStart(2,'0')}</span><div class="ledger-title">${esc(safePublicText(item.title))}</div><div class="ledger-meta">${esc(safePublicText(item.tag))}<br>${esc(source)}</div></div><p class="ledger-summary" ${state.depth === 'titles' || !summary ? 'hidden' : ''}>${esc(summary)}</p></li>`;
+    }).join('');
+    $('#daily-empty').hidden = all.length > 0;
+    $('#ledger-more-wrap').hidden = all.length === 0;
+    $('#ledger-status').textContent = all.length ? `显示 ${shown.length} / ${items.length} 条 · ${state.filter}${items.length > 4 ? ' · 默认先看四条' : ''}` : '';
+    const more = $('#ledger-more');
+    more.hidden = items.length <= 4;
+    more.setAttribute('aria-expanded', String(state.expanded));
+    more.textContent = state.expanded ? '收起长清单' : `展开其余 ${items.length - 4} 条`;
+  }
+
+  function renderMacro() {
+    const groups = list(state.data.macro?.groups);
+    if (!groups.length) {
+      $('#panel-macro').innerHTML = '<div class="empty-state">暂时没有可读取的宏观读数。</div>';
+      return;
+    }
+    const renderMacroItem = (item, extra = false) => {
+      const value = safePublicText(item.value);
+      return `<article class="macro-item${extra ? ' macro-extra' : ''}"${extra ? ' hidden' : ''}><h3>${esc(safePublicText(item.title))}</h3>${value ? `<div class="macro-value">${esc(value)}</div>` : ''}<p>${esc(safePublicText(item.body))}${item.source ? `（${esc(safePublicText(item.source))}）` : ''}</p></article>`;
+    };
+    $('#panel-macro').innerHTML = groups.map((group, groupIndex) => {
+      const items = list(group.items);
+      const expanded = false;
+      return `<section class="macro-group" data-group="${groupIndex}"><h3>${esc(safePublicText(group.label))} / ${items.length} 项</h3><div class="macro-grid">${items.slice(0, 6).map(item => renderMacroItem(item)).join('')}</div>${items.slice(6).map(item => renderMacroItem(item, true)).join('')}${items.length > 6 ? `<button class="text-button macro-expand" type="button" data-macro-group="${groupIndex}" aria-expanded="${expanded}">展开其余 ${items.length - 6} 项</button>` : ''}</section>`;
+    }).join('');
+    $$('[data-macro-group]', $('#panel-macro')).forEach(button => button.addEventListener('click', () => {
+      const group = button.closest('.macro-group');
+      const extras = $$('.macro-extra', group);
+      const expand = button.getAttribute('aria-expanded') !== 'true';
+      extras.forEach(item => { item.hidden = !expand; });
+      button.setAttribute('aria-expanded', String(expand));
+      button.textContent = expand ? '收起附加读数' : `展开其余 ${extras.length} 项`;
+    }));
+  }
+
+  function trendingHref(item) {
+    const url = String(item.url || '').trim();
+    return /^https?:\/\//i.test(url) ? url : '';
+  }
+
+  function renderTrending() {
+    const items = list(state.data.trending);
+    const shown = state.trendingExpanded ? items : items.slice(0, 8);
+    $('#panel-trending').innerHTML = items.length ? `<ol class="trend-list" role="list">${shown.map((item, index) => {
+      const href = trendingHref(item);
+      const title = esc(safePublicText(item.title));
+      return `<li><span class="trend-rank">${String(index + 1).padStart(2,'0')}</span><div><h3>${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${title}</a>` : title}</h3><p>${esc(safePublicText(item.summary))}</p></div><div class="trend-source">${esc(safePublicText(item.section))}<br>${esc(safePublicText(item.date))}</div></li>`;
+    }).join('')}</ol><div class="trend-more"><button class="text-button" id="trending-more" type="button" aria-expanded="${state.trendingExpanded}">${state.trendingExpanded ? '收起热榜' : '查看全部'}</button></div>` : '<div class="empty-state">暂时没有可读取的外部热榜。</div>';
+    $('#trending-more')?.addEventListener('click', () => { state.trendingExpanded = !state.trendingExpanded; renderTrending(); });
+  }
+
+  function mergedWeekly() {
+    const archiveByDate = new Map(state.archive.map(item => [item.date, item]));
+    const seen = new Set();
+    return [...state.archive, ...list(state.data.weekly)].filter(item => {
+      if (!item?.date || seen.has(item.date)) return false;
+      seen.add(item.date);
+      return true;
+    }).sort((a, b) => String(b.date).localeCompare(String(a.date))).map(item => ({ ...item, ...(item.date ? archiveByDate.get(item.date) : {}) }));
+  }
+
+  function safeWeeklyHref(value) {
+    const href = String(value || '').trim();
+    return /^\.\/weekly-[\w-]+\.html$/.test(href) ? href : '';
+  }
+
+  function renderWeekly() {
+    const weekly = mergedWeekly();
+    if (!weekly.length) {
+      $('#panel-weekly').innerHTML = '<div class="empty-state">暂时没有可读取的周报。</div>';
+      return;
+    }
+    state.weeklyIndex = Math.min(Math.max(state.weeklyIndex, 0), weekly.length - 1);
+    const item = weekly[state.weeklyIndex];
+    const themes = list(item.themes).map(safePublicText).filter(Boolean);
+    const href = safeWeeklyHref(item.url);
+    $('#panel-weekly').innerHTML = `<div class="weekly-view"><article><h3>${esc(safePublicText(item.title))}</h3><p>${esc(safePublicText(item.one_line)) || '本期一句话总结待更新。'}</p></article><aside class="weekly-side"><h4>本期结构${item.section_count ? ` / ${esc(Number(item.section_count))} 节` : ''}</h4>${themes.length ? `<ul>${themes.map(theme => `<li>${esc(theme)}</li>`).join('')}</ul>` : ''}${href ? `<a class="weekly-link" href="${esc(href)}">打开完整周报</a>` : '<p>完整周报链接待更新。</p>'}</aside></div>`;
+    $$('.archive-button').forEach((button, index) => button.setAttribute('aria-pressed', String(index === state.weeklyIndex)));
+  }
+
+  function renderArchive() {
+    const weekly = mergedWeekly();
+    $('#archive-count').textContent = `完整归档 / ${weekly.length} 期`;
+    $('#archive-list').innerHTML = weekly.length ? weekly.map((item, index) => `<button class="archive-button" type="button" data-weekly="${index}" aria-pressed="${index === state.weeklyIndex}" aria-label="阅读 ${esc(safePublicText(item.date))} 周报">${esc(safePublicText(item.date).slice(5))}</button>`).join('') : '<p class="archive-empty">暂时没有周报归档。</p>';
+    $$('.archive-button').forEach(button => button.addEventListener('click', () => {
+      state.weeklyIndex = Number(button.dataset.weekly);
+      if (isTabAvailable('weekly')) {
+        selectTab('weekly');
+        renderWeekly();
+      } else {
+        selectTab(state.tab);
+      }
+      $$('.archive-button').forEach((b, index) => b.setAttribute('aria-pressed', String(index === state.weeklyIndex)));
+    }));
+  }
+
+  function isTabAvailable(name) {
+    const tab = document.getElementById(`tab-${name}`);
+    return Boolean(tab && !tab.hidden && !tab.disabled && tab.getAttribute('aria-disabled') !== 'true');
+  }
+
+  function selectTab(requestedName) {
+    const visibleTabs = $$('.evidence-tab').filter(tab => isTabAvailable(tab.id.replace('tab-', '')));
+    const name = isTabAvailable(requestedName) ? requestedName : visibleTabs[0]?.id.replace('tab-', '');
+    if (!name) return;
+    state.tab = name;
+    $$('.evidence-tab').forEach(tab => {
+      const active = tab.id === `tab-${name}`;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    ['macro','trending','weekly'].forEach(key => { $(`#panel-${key}`).hidden = key !== name; });
+    if (name === 'weekly') renderWeekly();
+  }
+
+  function setupTabs() {
+    const tabs = $$('.evidence-tab').filter(tab => isTabAvailable(tab.id.replace('tab-', '')));
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => selectTab(tab.id.replace('tab-', '')));
+      tab.addEventListener('keydown', event => {
+        if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+        event.preventDefault();
+        const index = tabs.indexOf(tab);
+        let next = index;
+        if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+        if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+        if (event.key === 'Home') next = 0;
+        if (event.key === 'End') next = tabs.length - 1;
+        tabs[next].focus();
+        selectTab(tabs[next].id.replace('tab-', ''));
+      });
+    });
+  }
+
+  function setupDepth() {
+    $$('[data-depth]').forEach(button => button.addEventListener('click', () => {
+      state.depth = button.dataset.depth;
+      $$('[data-depth]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      renderLedger();
+    }));
+    $('#ledger-more').addEventListener('click', () => { state.expanded = !state.expanded; renderLedger(); });
+  }
+
+  function setupReadState() {
+    const button = $('#read-state');
+    if (!state.readKey) { button.disabled = true; button.textContent = '今日暂无早报'; return; }
+    const update = read => { button.setAttribute('aria-pressed', String(read)); button.textContent = read ? '今日已读' : '标记今日已读'; };
+    let saved = false;
+    try { saved = localStorage.getItem(state.readKey) === '1'; } catch {}
+    update(saved);
+    button.disabled = false;
+    button.addEventListener('click', () => {
+      const next = button.getAttribute('aria-pressed') !== 'true';
+      update(next);
+      try { localStorage.setItem(state.readKey, next ? '1' : '0'); } catch {}
+    });
+  }
+
+  function setupActiveNavigation() {
+    const links = $$('.rail nav a, .mobile-nav a');
+    const sections = ['pass-1','pass-2','pass-3'].map(id => document.getElementById(id));
+    const setActive = id => links.forEach(link => link.setAttribute('aria-current', String(link.getAttribute('href') === `#${id}`)));
+    const updateFromPosition = () => {
+      const marker = window.scrollY + window.innerHeight * 0.4;
+      const current = sections.filter(section => section.offsetTop <= marker).at(-1) || sections[0];
+      setActive(current.id);
+    };
+    const fromHash = () => { if (location.hash) setActive(location.hash.slice(1)); };
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
+    if (!('IntersectionObserver' in window)) {
+      window.addEventListener('scroll', updateFromPosition, { passive: true });
+      return;
+    }
+    const observer = new IntersectionObserver(updateFromPosition, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    sections.forEach(section => observer.observe(section));
+    window.addEventListener('scroll', updateFromPosition, { passive: true });
+    window.addEventListener('resize', updateFromPosition);
+  }
+
+  async function loadJSON(path) {
+    const response = await fetch(path, { cache: 'no-store' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  }
+
+  async function init() {
+    try {
+      const data = await loadJSON('./data.json');
+      if (!data || typeof data !== 'object') throw new Error('数据格式不正确');
+      state.data = data;
+      let archiveWarning = '';
+      try {
+        const archive = await loadJSON('./archive.json');
+        state.archive = Array.isArray(archive) ? archive : [];
+      } catch { archiveWarning = '完整归档暂时不可用，当前显示最近周报。'; }
+      renderHero(data);
+      renderFilters(list(data.daily)[0]);
+      renderLedger();
+      renderMacro();
+      renderTrending();
+      const weeklyAvailable = mergedWeekly().length > 0;
+      $('#tab-weekly').hidden = !weeklyAvailable;
+      $('#panel-weekly').hidden = !weeklyAvailable;
+      if (!weeklyAvailable) state.weeklyIndex = 0;
+      renderWeekly();
+      renderArchive();
+      if (!weeklyAvailable && state.tab === 'weekly') selectTab('macro');
+      setupTabs();
+      setupDepth();
+      setupReadState();
+      setupActiveNavigation();
+      if (archiveWarning) $('#archive-count').textContent += ` / ${archiveWarning}`;
+      document.documentElement.dataset.ready = 'true';
+    } catch (error) {
+      showError('数据没有成功读取。请检查网络后刷新；也可以直接查看原始数据。');
+    }
+  }
+  init();
+})();
+</script>
+<script>
+(() => {
+  const bar = document.getElementById('reading-progress');
+  const label = document.getElementById('current-section');
+  const sections = ['pass-1', 'pass-2', 'pass-3'];
+  const names = ['01 / 结论', '02 / 事实', '03 / 口径'];
+  const update = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    if (bar) bar.style.width = `${(ratio * 100).toFixed(2)}%`;
+    const marker = window.scrollY + window.innerHeight * 0.4;
+    let index = 0;
+    sections.forEach((id, i) => {
+      const el = document.getElementById(id);
+      if (el && el.offsetTop <= marker) index = i;
+    });
+    if (label) label.textContent = names[index];
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+</body>
+</html>
