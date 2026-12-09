@@ -7,8 +7,19 @@
 <meta name="description" content="当政策把「国家队」写进通稿、而产业把「出口管制」写进公告，同一周的 A 股走完了「暴涨—退潮」的两段账——上半场是资金被叙事点燃（11-27 创业板 +11.61%、417 涨停、2.02 万亿），下半场是题材退潮（12-01 创业板 -2.88%、破板率 36.89%、缩量 4242 亿），而真正">
 <meta name="keywords" content="A 股五段账, 政策脉冲, 高位退潮">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">A 股五段账 · 政策脉冲 → 高位退潮｜豆豆龙周报 2026-12-01</h1>
+    <time class="article-hero-date" datetime="2026-12-01">2026.12.01</time>
+    <p class="article-hero-summary">当政策把「国家队」写进通稿、而产业把「出口管制」写进公告，同一周的 A 股走完了「暴涨—退潮」的两段账——上半场是资金被叙事点燃（11-27 创业板 +11.61%、417 涨停、2.02 万亿），下半场是题材退潮（12-01 创业板 -2.88%、破板率 36.89%、缩量 4242 亿），而真正…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（本周报附带）</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-25 → 2026-12-01 vs 2026-11-18 → 2026-11-24）</a></nav>
   </aside>
   <article class="article-body">
-    <h1>豆豆龙 · AI 周报 2026-12-01</h1>
+    <details class="article-mobile-toc"><summary>目录 · 6 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（本周报附带）</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-25 → 2026-12-01 vs 2026-11-18 → 2026-11-24）</a></nav></details>
+    
 <blockquote class="article-note">7 日窗口版（11-25 → 12-01）｜ daily-brief 覆盖 <strong>7/7 —— 连续第 16 个完整 7 日窗口</strong>，累计历史空档仍 19 天（10-07→10-24 共 18 天 + 11-07 共 1 天）</blockquote>
 <blockquote class="">落盘素材 <strong>58 份共 205,314 字节</strong>（daily-brief ×7 = 65,803 字节 / 70 条要闻 + daily-news-push ×51 = 139,511 字节，其中 25 份为四时段 digest 合计 123,215 字节）</blockquote>
 <blockquote class="">生成时间：2026-12-01 22:20 CST</blockquote>
@@ -216,6 +236,7 @@
 <p>| 仓库 star | 0 |  | — |</p>
 <p>结论：归档采集变好（26→51），cron 投递变好（72.7→95.1）。</p>
 <p><!-- review:auto v1 --></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-11-30.html">上一期 ←</a><a rel="next" href="./weekly-2026-12-02.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

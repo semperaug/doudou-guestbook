@@ -7,8 +7,19 @@
 <meta name="description" content="国常会「国家队」明牌 + 融资保证金 100%→80% 于 11-30 落地生效，">
 <meta name="keywords" content="capex, 算力">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">capex拐点｜豆豆龙周报 2026-11-30</h1>
+    <time class="article-hero-date" datetime="2026-11-30">2026.11.30</time>
+    <p class="article-hero-summary">国常会「国家队」明牌 + 融资保证金 100%→80% 于 11-30 落地生效，A 股在窗口内走完「高开低走（11-24）→ 缩量深跌（11-25 失守 3500）→ 缩量磨底（11-26）→ 放量暴力反弹（11-27 沪指 +3.73%、创业板 +11.61%、417 涨停）→ 放量续涨（11-…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a><a href="#section-5">同龄复盘（自动 · 窗口 2026-11-24 → 2026-11-30 vs 2026-11-23 → 2026-11-29）</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-24 → 2026-11-30 vs 2026-11-17 → 2026-11-23）</a></nav>
   </aside>
   <article class="article-body">
-    <h1>AI 趋势周报 · 2026-11-30（7 日窗口版：2026-11-24 → 2026-11-30）</h1>
+    <details class="article-mobile-toc"><summary>目录 · 6 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a><a href="#section-5">同龄复盘（自动 · 窗口 2026-11-24 → 2026-11-30 vs 2026-11-23 → 2026-11-29）</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-24 → 2026-11-30 vs 2026-11-17 → 2026-11-23）</a></nav></details>
+    
 <blockquote class="">生成时间：2026-11-30 22:2x CST ｜ 任务：豆豆龙-档案管理助手（<code>89ea7e1938d3</code>）</blockquote>
 <blockquote class="">主本 <code>weekly-2026-11-30.md</code> ＋ 版本化副本 <code>weekly-2026-11-30_beta1.0.md</code> / <code>_beta1.0_copy.md</code>（三者同内容，md5 一致）。</blockquote>
 <blockquote class="">跑前 <code>ls weekly-2026-11-30*</code> 为空 → 无早轮版本，按主本 + 双副本产出，<strong>不覆盖任何既有文件</strong>（11-26 兜底覆盖主本事故后第 4 次严格执行）。</blockquote>
@@ -199,6 +219,7 @@
 <p>| 仓库 star | 0 |  | — |</p>
 <p>结论：归档采集变好（27→48），digest 槽位变好（80.8→96.2）。</p>
 <p><!-- review:auto v1 --></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-11-29.html">上一期 ←</a><a rel="next" href="./weekly-2026-12-01.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

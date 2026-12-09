@@ -7,8 +7,19 @@
 <meta name="description" content="当「国家队」被写进国常会通稿、而英伟达被写进美国国会的闭门问询室，同一周的两条主线第一次在同一件事上交汇：定价权不再由「谁给钱」决定，而由「谁有资格被允许做这桩生意」决定——A 股用五段账走完「政策脉冲 → 高位退潮」，美国用「加息已成共识、分歧转向加到哪儿」完成风险重定价，而国产算力第一次同时拿到">
 <meta name="keywords" content="A 股六段账, 政策脉冲, 高位退潮, 缩量分化">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">A 股六段账 · 政策脉冲 → 高位退潮 → 缩量分化｜豆豆龙周报 2026-12-02</h1>
+    <time class="article-hero-date" datetime="2026-12-02">2026.12.02</time>
+    <p class="article-hero-summary">当「国家队」被写进国常会通稿、而英伟达被写进美国国会的闭门问询室，同一周的两条主线第一次在同一件事上交汇：定价权不再由「谁给钱」决定，而由「谁有资格被允许做这桩生意」决定——A 股用五段账走完「政策脉冲 → 高位退潮」，美国用「加息已成共识、分歧转向加到哪儿」完成风险重定价，而国产算力第一次同时拿到…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（本周报附带）</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-26 → 2026-12-02 vs 2026-11-19 → 2026-11-25）</a></nav>
   </aside>
   <article class="article-body">
-    <h1>豆豆龙 · AI 周报 2026-12-02</h1>
+    <details class="article-mobile-toc"><summary>目录 · 6 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（本周报附带）</a><a href="#section-6">同龄复盘（自动 · 窗口 2026-11-26 → 2026-12-02 vs 2026-11-19 → 2026-11-25）</a></nav></details>
+    
 <blockquote class="article-note">7 日窗口版（11-26 → 12-02）｜ daily-brief 覆盖 <strong>7/7 —— 连续第 17 个完整 7 日窗口</strong>，累计历史空档仍 19 天（10-07→10-24 共 18 天 + 11-07 共 1 天）</blockquote>
 <blockquote class="">落盘素材 <strong>64 份共 402,378 字节</strong>（daily-brief ×7 = 68,581 字节 / 70 条要闻 + daily-news-push ×56 = 148,690 字节 + daily-brief/README.md 自身 185,099 字节未计入）</blockquote>
 <blockquote class="">实际计入周报正文的数据源：daily-brief ×7 = 68,581 + daily-news-push ×56 = 148,690 = <strong>123,271 字节 / 63 份</strong></blockquote>
@@ -285,6 +305,7 @@
 <p>| 仓库 star | 0 |  | — |</p>
 <p>结论：归档采集变好（26→55），补齐重推变好（1→0）。</p>
 <p><!-- review:auto v1 --></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-12-01.html">上一期 ←</a><a rel="next" href="./weekly-2026-12-03.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

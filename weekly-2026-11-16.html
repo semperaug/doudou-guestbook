@@ -7,8 +7,19 @@
 <meta name="description" content="AI 交易的定价权在本窗口完成第四次换代：从「黄仁勋辞职后谁接班」走到「接班人本身就是答案——英伟达一周跌 13%、连续第六周下跌、市值单周蒸发逾 5730 亿美元并跌破 4 万亿美元；">
 <meta name="keywords" content="加息, 美元">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">B｜加息交易 · 从会不会加走到加多快，再到连续加几次｜豆豆龙周报 2026-11-16</h1>
+    <time class="article-hero-date" datetime="2026-11-16">2026.11.16</time>
+    <p class="article-hero-summary">AI 交易的定价权在本窗口完成第四次换代：从「黄仁勋辞职后谁接班」走到「接班人本身就是答案——英伟达一周跌 13%、连续第六周下跌、市值单周蒸发逾 5730 亿美元并跌破 4 万亿美元；</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（采集侧 ✅ / 推送侧 🔴）</a><a href="#section-6">本窗口的四个「第一次」</a><a href="#section-7">本窗口的三处自我修正</a></nav>
   </aside>
   <article class="article-body">
-    <h1>AI 周报 · 2026-11-16</h1>
+    <details class="article-mobile-toc"><summary>目录 · 7 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（采集侧 ✅ / 推送侧 🔴）</a><a href="#section-6">本窗口的四个「第一次」</a><a href="#section-7">本窗口的三处自我修正</a></nav></details>
+    
 <blockquote class="article-note">7 日窗口版：<strong>11-10 → 11-16</strong>｜生成时间 2026-11-16 22:00 CST｜档案管理助手 cron（job_id <code>89ea7e1938d3</code>）</blockquote>
 <hr>
 <h2 id="section-1">一句话总结</h2>
@@ -250,6 +270,7 @@
 <p>3. 数据口径三重错位中的第三重（韭研缺位）本窗口已解除，但「某一份缺失时不要用另一份顶替」的规则保留。</p>
 <hr>
 <p><em>由档案管理助手 cron（22:00）自动生成。前序 weekly-2026-11-15.md 与 weekly-2026-11-15_beta1.0.md 保留作对照。</em></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-11-15.html">上一期 ←</a><a rel="next" href="./weekly-2026-11-17.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

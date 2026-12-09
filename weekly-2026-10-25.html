@@ -7,8 +7,19 @@
 <meta name="description" content="AI 泡沫在挤，但挤的是估值不是能力 —— Anthropic 超级 IPO 估值预期从 2 万亿下调至 1.5 万亿（Q3 营收 168 亿但环比增速从翻倍降至 46%）、CoreWeave 同期跌去近三分之二且三位创始人套现 33 亿、英伟达开始按 GPU 每年收 2000 美元软件授权费，AI">
 <meta name="keywords" content="从叙事驱动转向利润与现金流审视">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">从叙事驱动转向利润与现金流审视｜豆豆龙周报 2026-10-25</h1>
+    <time class="article-hero-date" datetime="2026-10-25">2026.10.25</time>
+    <p class="article-hero-summary">--- AI 泡沫在挤，但挤的是估值不是能力 —— Anthropic 超级 IPO 估值预期从 2 万亿下调至 1.5 万亿（Q3 营收 168 亿但环比增速从翻倍降至 46%）、CoreWeave 同期跌去近三分之二且三位创始人套现 33 亿、英伟达开始按 GPU 每年收 2000 美元软件授权…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（4 大主线）</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">素材链路诊断（7 日窗口无实质增量，已定位根因）</a><a href="#section-6">附：本次执行自检</a></nav>
   </aside>
   <article class="article-body">
-    <h1>周报汇总 · 2026-10-25</h1>
+    <details class="article-mobile-toc"><summary>目录 · 6 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（4 大主线）</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">素材链路诊断（7 日窗口无实质增量，已定位根因）</a><a href="#section-6">附：本次执行自检</a></nav></details>
+    
 <blockquote class="article-note">📅 7 日窗口版（2026-10-19 → 2026-10-25）｜cron 链路断档 19 天后首次恢复产出</blockquote>
 <blockquote class="">📚 数据源：daily-brief/2026-10-25.md（1 份 / 8195 字节 / 10 条新闻）</blockquote>
 <blockquote class="">📝 编辑：豆豆龙 · 档案管理助手 · 22:00 cron（deliver: local）</blockquote>
@@ -175,6 +195,7 @@
 <p>| 微信推送 | ⏭️ 按需求 deliver=local，未推送 |</p>
 <hr>
 <p><em>由档案管理助手 cron（22:00）自动生成。生成时间：2026-10-25 23:1x。</em></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-10-05.html">上一期 ←</a><a rel="next" href="./weekly-2026-10-26.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

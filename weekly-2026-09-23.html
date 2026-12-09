@@ -7,8 +7,19 @@
 <meta name="description" content="本周由 &quot;习近平主席 9-23→25 国事访美（2017 年来首次中美元首正式互访）+ 9-24 习特白宫峰会 + 何立峰-贝森特-格里尔 9-20 纽约磋商&quot;、&quot;OpenAI 9-23 发布 GPT-6 Sol + Luna 把 GPT-6 Astra 能力下放至半价 + M…">
 <meta name="keywords" content="GPT, OpenAI, 亚马逊">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">GPT · OpenAI｜豆豆龙周报 2026-09-23</h1>
+    <time class="article-hero-date" datetime="2026-09-23">2026.09.23</time>
+    <p class="article-hero-summary">本周由 &quot;习近平主席 9-23→25 国事访美（2017 年来首次中美元首正式互访）+ 9-24 习特白宫峰会 + 何立峰-贝森特-格里尔 9-20 纽约磋商&quot;、&quot;OpenAI 9-23 发布 GPT-6 Sol + Luna 把 GPT-6 Astra 能力下放至半价 + Meta 个人 AI 助…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一、主题分组（按影响力归类）</a><a href="#section-2">二、主题关联图</a><a href="#section-3">三、关键洞察（5 条）</a><a href="#section-4">四、数据源</a><a href="#section-5">五、本周 5 条金句（按时间倒序）</a></nav>
   </aside>
   <article class="article-body">
-    <h1>周报 · 2026-09-17 → 2026-09-23（7 日窗口）</h1>
+    <details class="article-mobile-toc"><summary>目录 · 5 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一、主题分组（按影响力归类）</a><a href="#section-2">二、主题关联图</a><a href="#section-3">三、关键洞察（5 条）</a><a href="#section-4">四、数据源</a><a href="#section-5">五、本周 5 条金句（按时间倒序）</a></nav></details>
+    
 <blockquote class=""><strong>一句话总结</strong>：本周由 <strong>"习近平主席 9-23→25 国事访美（2017 年来首次中美元首正式互访）+ 9-24 习特白宫峰会 + 何立峰-贝森特-格里尔 9-20 纽约磋商"</strong>、<strong>"OpenAI 9-23 发布 GPT-6 Sol + Luna 把 GPT-6 Astra 能力下放至半价 + Meta 个人 AI 助手 Muse 两周登顶美 App Store + 亚马逊封杀"</strong>、<strong>"国产 AI 算力链全面爆发：海光 1000 系列 CPU + 长鑫科技科创板首日市值破 3.27 万亿登顶 A 股第一（DRAM 全球市占升至 9.5%）+ 英伟达大跌 5%"</strong>、<strong>"小米 MiMo-V2.6 国产开源王登顶 AA 指数 46 分（超 Kimi K3/GLM-5.3）训练成本 6 天 262 万/85 万美元 + AMD 美股 +9.95% 市值首破万亿美元"</strong>、<strong>"AI 四巨头（OpenAI/Anthropic/Google/SpaceXAI）9-18 被 4 名付费用户诉'联合减速'违反《谢尔曼反托拉斯法》（追溯 9-12 Amodei 长文）+ Anthropic IPO 估值冲 2 万亿"</strong>、<strong>"新华传媒 9-22 复牌 108.1 亿封单一字涨停收购界面财联社 100% 股权 + 华字辈涨停潮（华瓷 5 板/华脉 5 板/内蒙新华 4 板/新华文轩 2 板）= AI 数据资产 + AI 基础设施材料超级周期双线"</strong>、<strong>"美联储沃什 9-17 鹰派加息 25bp 至 3.75-4.00%（2023-07 以来首次）+ 日本央行 9-18 加息至 1.25%（31 年最高）+ 欧央行 9-10 加息至 2.50% 三大央行紧缩共振"</strong> 七条主线交织——"中美关系破冰"+"AI 应用商业闭环 vs 基础设施资本开支双线分化"+"央行紧缩共振"+"A 股从 AI 算力轮动到 AI 数据资产 / AI 基础设施材料超级周期"是本周四大叙事骨架。</blockquote>
 <hr>
 <h2 id="section-1">一、主题分组（按影响力归类）</h2>
@@ -187,6 +207,7 @@
 <hr>
 <p><em>由豆豆龙-档案管理助手 cron（22:00）自动生成</em></p>
 <p><em>生成时间：2026-09-23 22:00 CST · 7 日窗口版（2026-09-17 → 2026-09-23）</em></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-09-22.html">上一期 ←</a><a rel="next" href="./weekly-2026-09-24.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

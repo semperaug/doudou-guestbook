@@ -7,8 +7,19 @@
 <meta name="description" content="AI 进入&quot;安全限速共识&quot;拐点 + OpenAI 自研芯片正面挑战英伟达 + DeepSeek V4 灰度测试开源断层第一 + A 股本周累跌 1.07% 创业板逆势涨 1.08% 进入美联储议息会议前最后一跌：9-13 Anthropic 创始人 Dario Amodei 罕见发布万字…">
 <meta name="keywords" content="AI, Anthropic, Dario, Altman">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">AI首次：Anthropic｜豆豆龙周报 2026-09-13</h1>
+    <time class="article-hero-date" datetime="2026-09-13">2026.09.13</time>
+    <p class="article-hero-summary">--- AI 进入&quot;安全限速共识&quot;拐点 + OpenAI 自研芯片正面挑战英伟达 + DeepSeek V4 灰度测试开源断层第一 + A 股本周累跌 1.07% 创业板逆势涨 1.08% 进入美联储议息会议前最后一跌：9-13 Anthropic 创始人 Dario Amodei 罕见发布万字长文…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分布（7 日累计，含 9-11/9-12/9-13 当日新事件）</a><a href="#section-3">主题分组（按重要性排序）</a><a href="#section-4">主题关联（跨主题脉络）</a><a href="#section-5">数据源</a></nav>
   </aside>
   <article class="article-body">
-    <h1>周报汇总 · 2026-09-13（7 日窗口版）</h1>
+    <details class="article-mobile-toc"><summary>目录 · 5 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分布（7 日累计，含 9-11/9-12/9-13 当日新事件）</a><a href="#section-3">主题分组（按重要性排序）</a><a href="#section-4">主题关联（跨主题脉络）</a><a href="#section-5">数据源</a></nav></details>
+    
 <blockquote class="article-note">📰 <strong>生成方式</strong>: 档案管理助手 cron (22:00 正式任务) | 数据窗口: 2026-09-07 → 2026-09-13（共 6 份 daily-brief：9-07 / 9-09 / 9-10 / 9-11 / 9-12 / 9-13；9-08 daily-brief 缺失，由 9-07 末段 + 9-09 开篇相互补足）</blockquote>
 <blockquote class="article-note">📌 与 <code>weekly-2026-09-12.md</code>（前一份 7 日窗口版 9-06→9-12）衔接，本期为 9-07 → 9-13 完整滚动窗口；本期最大增量是 <strong>Anthropic 创始人 Dario 罕见发 154 页蒸馏报告后 9-13 再发《We Must Pace the Frontier》万字长文，OpenAI Altman 与马斯克罕见同声支持"放慢节奏"——三大 AI 巨头首次就"安全限速"形成公开共识</strong>、<strong>9-13 OpenAI 官宣自研首颗推理芯片，联手博通三年 10GW "M1 时刻"九个月杀到正面挑战英伟达</strong>、<strong>9-13 DeepSeek V4 全网灰度测试开启（1.6T 总参/49B 激活 Pro + 284B/13B 激活 Flash）百万上下文 LiveCodeBench 93.5 / Codeforces 3206 开源断层第一，输出价仅 Claude Opus 4.6 的 1/30</strong>、<strong>9-13 华为鸿蒙 7 首次亮相 鸿蒙智能体框架升级 2.0 + 复杂任务成功率提升至 90%+ + 首次向开发者开放 GUI 操控能力</strong>、<strong>9-13 沪指本周累计跌 1.07% 创业板逆势涨 1.08% 资金从主板蓝筹切换至成长方向 + 下周美联储议息会议加息定价概率接近 90%</strong>。</blockquote>
 <blockquote class="article-note">🗂️ <strong>窗口外关键延续</strong>：9-11 Anthropic 公开指控 7 家中企"非法蒸馏"Claude 1.51 亿次 + FBI 介入 + 商务部回应"于事无凭于法无据"、9-12 A 股放量普跌 4870 只个股下跌沪指收跌 1.18%、9-12 美股三大指数反弹道指 +509 点美联储加息概率升至 87%、9-11 海银财富 710 亿逾期被上海警方立案实控人韩氏父子被抓、9-11 苹果折叠屏 iPhone Duo 15999 元起、9-11 华为 Pura X View 5999 元首销即罄、9-11 DeepSeek 影子估值飙至 710 亿美元、9-10 京东×摩尔线程十万卡国产智算集群、9-10 DeepSeek-OCR 2 因果流视觉推理超越 Gemini-3 Pro、9-10 Anthropic 3 亿收 Stainless 卡位 SDK 层、9-10 OpenAI 冲刺 2027 万亿 IPO、9-10 财政部 3000 亿特别国债注资 8 家金融央企、9-10 8 月 CPI 0.8% PPI 3.8%、9-10 中东布伦特破 100 美元美伊互击油轮、9-10《金融强国建设"十五五"规划》正式出台、9-09 现货黄金突破 3650 美元再创历史新高、9-09 中芯国际复牌暴跌 10.26%、9-09 A 股两融余额突破 2.3 万亿、9-09 字节 296 亿银团贷款敲定、9-07 特斯拉-SpaceX 3.6 万亿合并传闻、9-07 伊朗设霍尔木兹"禁区"、9-07 美国 8 月非农 16.2 万远超预期、9-07 华为鸿蒙 7 Beta、9-07"Token 贷"百度热搜第一。</blockquote>
@@ -196,6 +216,7 @@
 </ul>
 <hr>
 <p><em>本报告由档案管理助手 cron 自动汇总｜生成时间：2026-09-13 22:00 CST｜窗口：2026-09-07 → 2026-09-13（6 份 daily-brief；9-08 缺失由前后日补足）｜下期预计：2026-09-14 22:00</em></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-09-12.html">上一期 ←</a><a rel="next" href="./weekly-2026-09-14.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

@@ -7,8 +7,19 @@
 <meta name="description" content="11-01 是&quot;AI 账本与 Agent 执行权&quot;两条主线同时收口的分界日——一边是钱：英特尔单日暴跌 28.58%（创 1974 年以来最差单日表现、市值蒸发近 1500 亿美元）之后，">
 <meta name="keywords" content="股价、信用、融资目标、算力芯片">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">股价、信用、融资目标、算力芯片｜豆豆龙周报 2026-11-01</h1>
+    <time class="article-hero-date" datetime="2026-11-01">2026.11.01</time>
+    <p class="article-hero-summary">--- 11-01 是&quot;AI 账本与 Agent 执行权&quot;两条主线同时收口的分界日——一边是钱：英特尔单日暴跌 28.58%（创 1974 年以来最差单日表现、市值蒸发近 1500 亿美元）之后，市场不再只惩罚股价，而是开始给&quot;AI 资本开支&quot;定价（AI 债券违约保护成本飙至历史新高，Meta 拟发…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（6 大主线）</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">素材链路诊断</a><a href="#section-6">附：本次执行自检</a></nav>
   </aside>
   <article class="article-body">
-    <h1>周报汇总 · 2026-11-01</h1>
+    <details class="article-mobile-toc"><summary>目录 · 6 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组（6 大主线）</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">素材链路诊断</a><a href="#section-6">附：本次执行自检</a></nav></details>
+    
 <blockquote class="article-note">📅 7 日窗口版（2026-10-26 → 2026-11-01）｜cron 链路稳定产出第 8 天</blockquote>
 <blockquote class="">📚 数据源：原始素材最近 7 天新增 8 份 .md —— <code>daily-brief/2026-11-01.md</code>（16519 字节 / 10 条）+ <code>daily-news-push/2026-10-30_豆豆龙-每日新闻_AI要闻.md</code>（10652 字节 / 每日新闻 10 条 + AI 数码要闻 12 条）+ <code>daily-brief/2026-10-30.md</code>（8471 字节 / 10 条）+ <code>daily-brief/2026-10-29.md</code>（10498 字节 / 10 条）+ <code>daily-brief/2026-10-28.md</code>（9533 字节 / 10 条）+ <code>daily-brief/2026-10-27.md</code>（7624 字节 / 10 条）+ <code>daily-brief/2026-10-26.md</code>（11649 字节 / 10 条）+ <code>daily-brief/2026-10-25.md</code>（8195 字节 / 10 条）｜另补录 cron 输出存档 5 份 —— <code>f0c7de023e77/2026-11-01_06-51-13.md</code>（6988 字节 / 每日新闻 10 条 + AI 数码要闻 12 条）、<code>f0c7de023e77/2026-10-31_06-51-12.md</code>（7508 字节 / 每日新闻 10 条 + AI 数码要闻 16 条）、<code>85bab5f7e08a/2026-11-01_07-31-10.md</code>（2450 字节 / 36氪 8 条）、<code>68f676cab791/2026-11-01_09-31-52.md</code>（8259 字节 / GitHub 热榜 5 条）、<code>3d2341b0ab37/2026-10-30_20-01-22.md</code>（10150 字节 / 韭研公社 5+ 条）</blockquote>
 <blockquote class="">📝 编辑：豆豆龙 · 档案管理助手 · 22:00 cron（deliver: local，不推送微信）</blockquote>
@@ -305,6 +325,7 @@
 <p>| 素材链路诊断 | ✅ <strong>7/7 天 daily-brief 完整（连续第 2 个完整窗口）</strong>；累计空档仍 18 天（10-07→10-24）；✅ <strong>iLink 会话稳定（主推送连续 2 天 delivered）</strong>；⚠️ <strong><code>daily-news-push/</code> 归档连续第 2 次推送成功却未落盘（10-31、11-01）</strong>；⚠️ <strong>宏观经济早报连续 7 天未推送（iLink 速率限制，非会话问题）</strong>；⚠️ <strong>36氪与 GitHub 热榜任务内容同样不落盘</strong> |</p>
 <hr>
 <p><em>由档案管理助手 cron（22:00）自动生成。生成时间：2026-11-01 22:0x CST。</em></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-10-31.html">上一期 ←</a><a rel="next" href="./weekly-2026-11-02.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

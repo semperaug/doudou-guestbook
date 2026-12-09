@@ -7,8 +7,19 @@
 <meta name="description" content="黄仁勋用 12 天走完「辞任 → 董事会拒绝 → 浑水做空 → SEC 立场 → 全票复职」的完整闭环，">
 <meta name="keywords" content="第 8 条与第 6 条在同一批数字上打架">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">第 8 条与第 6 条在同一批数字上打架｜豆豆龙周报 2026-11-24</h1>
+    <time class="article-hero-date" datetime="2026-11-24">2026.11.24</time>
+    <p class="article-hero-summary">黄仁勋用 12 天走完「辞任 → 董事会拒绝 → 浑水做空 → SEC 立场 → 全票复职」的完整闭环，英伟达 11-23 单日 +31.48%、市值一夜增约 9520 亿美元创 2003 年 5 月以来最大涨幅，把本档案挂了 12 天的第 6 条定价判据「治理事件的不可证伪性」第一次反向兑现——同…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a></nav>
   </aside>
   <article class="article-body">
-    <h1>AI 趋势周报 · 2026-11-24（7 日窗口版：2026-11-18 → 2026-11-24）</h1>
+    <details class="article-mobile-toc"><summary>目录 · 4 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a></nav></details>
+    
 <blockquote class="">生成时间：2026-11-24 22:20 CST ｜ 任务：豆豆龙-档案管理助手（<code>89ea7e1938d3</code>）</blockquote>
 <blockquote class="">主本 <code>weekly-2026-11-24.md</code> ＋ 版本化副本 <code>weekly-2026-11-24_beta1.0.md</code> / <code>_beta1.0_copy.md</code>（三者同内容，md5 一致）</blockquote>
 <hr>
@@ -342,6 +362,7 @@
 <li><code>weekly-2026-11-23.md</code> / <code>_beta1.0.md</code> / <code>_beta1.0_copy.md</code>（46,296 字节，md5 <code>1dfd1d682aaff55f9423af24396b61da</code>）及其之前各期<strong>保留作对照，本文件不覆盖任何既有文件</strong>。</li>
 <li>本文件同时生成 <code>weekly-2026-11-24_beta1.0.md</code> 与 <code>weekly-2026-11-24_beta1.0_copy.md</code>（同内容）。</li>
 </ul>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-11-23.html">上一期 ←</a><a rel="next" href="./weekly-2026-11-25.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

@@ -3,12 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>🔴 采集链路在 11-17→11-18 夜间整体重构｜豆豆龙周报 2026-11-18</title>
+<title>采集链路在 11-17→11-18 夜间整体重构｜豆豆龙周报 2026-11-18</title>
 <meta name="description" content="本周的定价权交给了「算力的稀缺」而不是「算力的增长」——SemiAnalysis 把 2028 年 AI 加速器资本开支预测砍掉 28% 之后，">
 <meta name="keywords" content="🔴 采集链路在 11-17, 11-18 夜间整体重构">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,17 +27,26 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">采集链路在 11-17→11-18 夜间整体重构｜豆豆龙周报 2026-11-18</h1>
+    <time class="article-hero-date" datetime="2026-11-18">2026.11.18</time>
+    <p class="article-hero-summary">本周的定价权交给了「算力的稀缺」而不是「算力的增长」——SemiAnalysis 把 2028 年 AI 加速器资本开支预测砍掉 28% 之后，英伟达用一份超预期的财报（1158 亿美元营收 + 1500 亿回购）证明「需求还在」，但费半同期两月跌近 24% 创 2008 年来最差、BIS 新规把管…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
-      <span>约 56 分钟读完</span>
+      <span>约 55 分钟读完</span>
     </div>
     <a href="./index.html#archive">查看全部周报 →</a>
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（本窗口最重要的结构性变化）</a><a href="#section-6">窗口内的自我修正</a><a href="#section-7">本窗口四个「第一次」</a><a href="#section-8">🆕 22:20 轮补充的三个「第一次」</a></nav>
   </aside>
   <article class="article-body">
-    <h1>Weekly · 2026-11-18</h1>
+    <details class="article-mobile-toc"><summary>目录 · 8 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联图</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（本窗口最重要的结构性变化）</a><a href="#section-6">窗口内的自我修正</a><a href="#section-7">本窗口四个「第一次」</a><a href="#section-8">🆕 22:20 轮补充的三个「第一次」</a></nav></details>
+    
 <blockquote class="article-note">豆豆龙档案管理助手 · 7 日窗口版（11-12 → 11-18）</blockquote>
 <blockquote class="">生成时间：2026-11-18 22:20 CST ｜ 素材范围：<code>知识库目录</code> 最近 7 天新增 .md + cron 输出存档补录</blockquote>
 <blockquote class="">版本：<strong>beta1.1</strong>（22:20 正式轮，续 17:43 早轮）—— 新增 18:20 韭研公社 11-18 收盘、19:40 晚间汇总、21:13 保活、22:17 兜底四份素材；主本 <code>weekly-2026-11-18.md</code> 与 <code>weekly-2026-11-18_beta1.0.md</code>（17:43 轮）保留作对照</blockquote>
@@ -306,6 +326,7 @@
 <p>3. <strong>第一次观测到「job 产出 → 时段汇总 → 落盘 → 脚本自管推送」在三个时段全部跑通</strong>——早 54→38、午 22→20、晚 22→20，去重逻辑在三个时段一致生效；同时兜底任务 22:17 首次输出「<strong>没有待补推的失败投递, 退出</strong>」，累计失败队列彻底清空。</p>
 <hr>
 <p><em>版本：weekly-2026-11-18_beta1.1.md（22:20 正式轮，续 17:43 早轮）｜同内容副本 weekly-2026-11-18_beta1.1_copy.md（md5 一致，留档对照）｜前序 weekly-2026-11-18.md 与 weekly-2026-11-18_beta1.0.md（17:43 轮）保留作对照｜再前序 weekly-2026-11-17.md 与 weekly-2026-11-17_beta1.0.md 保留作对照</em></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-11-17.html">上一期 ←</a><a rel="next" href="./weekly-2026-11-19.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

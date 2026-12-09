@@ -7,8 +7,19 @@
 <meta name="description" content="AI 交易的本窗口主题从「治理危机的定价」走到「算力叙事本身被下调」——SemiAnalysis 11-13 把 2028 年全球 AI 加速器资本开支预测从 1.054 万亿美元砍到 7580 亿美元（-28%）、英伟达 2027—2030 年出货预测分别下调 22%/39%/56%/66%，">
 <meta name="keywords" content="算力, Anthropic">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,7 +27,15 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">从治理危机到算力叙事被下调｜豆豆龙周报 2026-11-17</h1>
+    <time class="article-hero-date" datetime="2026-11-17">2026.11.17</time>
+    <p class="article-hero-summary">AI 交易的本窗口主题从「治理危机的定价」走到「算力叙事本身被下调」——SemiAnalysis 11-13 把 2028 年全球 AI 加速器资本开支预测从 1.054 万亿美元砍到 7580 亿美元（-28%）、英伟达 2027—2030 年出货预测分别下调 22%/39%/56%/66%，叠加…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
@@ -26,7 +45,8 @@
     <nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（采集侧 ✅ / 推送侧 🟡）</a><a href="#section-6">本窗口的四个「第一次」</a><a href="#section-7">本窗口的三处自我修正</a></nav>
   </aside>
   <article class="article-body">
-    <h1>AI 周报 · 2026-11-17</h1>
+    <details class="article-mobile-toc"><summary>目录 · 7 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">一句话总结</a><a href="#section-2">主题分组</a><a href="#section-3">主题关联</a><a href="#section-4">数据源</a><a href="#section-5">链路诊断（采集侧 ✅ / 推送侧 🟡）</a><a href="#section-6">本窗口的四个「第一次」</a><a href="#section-7">本窗口的三处自我修正</a></nav></details>
+    
 <blockquote class="article-note">7 日窗口版：<strong>11-11 → 11-17</strong>｜生成时间 2026-11-17 22:0x CST｜档案管理助手 cron（job_id <code>89ea7e1938d3</code>）</blockquote>
 <hr>
 <h2 id="section-1">一句话总结</h2>
@@ -238,6 +258,7 @@
 <p>3. <strong>数据口径新增第四处并列冲突</strong>：除「daily-brief 记前一交易日收盘 / 韭研记当日收盘」与「贵金属原油两套读数」外，<strong>本窗口出现「韭研采样时点从 20:00 前移至 18:21」的新口径变化</strong> —— <strong>凡同日两份素材出现，先核对「收盘所属交易日」+「采样时点」+「投递状态」三项，并列不替换</strong>。</p>
 <hr>
 <p><em>由档案管理助手 cron（22:00）自动生成。前序 weekly-2026-11-16.md 与 weekly-2026-11-16_beta1.0.md 保留作对照。</em></p>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-11-16.html">上一期 ←</a><a rel="next" href="./weekly-2026-11-18.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>

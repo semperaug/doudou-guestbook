@@ -7,8 +7,19 @@
 <meta name="description" content="特斯拉 AI5 芯片流片成功 · Anthropic 估值飙升，Claude 商业化加速 · 智在无界 H0.7 商用世界模型">
 <meta name="keywords" content="AI5, 特斯拉, 芯片">
 <link rel="stylesheet" href="./theme.css">
+<style>
+.article-hero { background: var(--acid); color: var(--ink); border-bottom: 2px solid var(--ink); }
+.article-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: end; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.article-hero h1 { max-width: 18ch; margin: 0; font-size: clamp(2rem, 1.5rem + 3vw, 4rem); overflow-wrap: anywhere; }
+.article-hero-date { font-family: var(--mono); font-size: clamp(.75rem, 1.5vw, .875rem); white-space: nowrap; }
+.article-hero-summary { grid-column: 1 / -1; max-width: 56ch; margin: 0; font-size: 1rem; line-height: 1.8; }
+.article-mobile-toc { display: none; }
+@media (max-width: 60rem) { .article-mobile-toc { display: block; margin-bottom: 1rem; border: 1px solid var(--ink); } .article-mobile-toc summary { min-height: 2.75rem; padding: .625rem .875rem; cursor: pointer; font-weight: 700; } .article-mobile-toc .article-toc { display: flex; margin: 0; padding: .5rem .875rem; border-top: 1px solid var(--ink); } }
+@media (max-width: 43.75rem) { .article-hero .wrap { grid-template-columns: minmax(0, 1fr); } .article-hero-date { order: -1; } }
+</style>
 </head>
 <body class="article">
+<a class="skip-link" href="#article-content">跳到正文</a>
 <div class="article-progress" id="article-progress" aria-hidden="true"></div>
 <header class="article-header">
   <div class="wrap">
@@ -16,17 +27,26 @@
     <a href="./index.html">← 返回首页</a>
   </div>
 </header>
-<main class="article-shell">
+<section class="article-hero" aria-labelledby="article-title">
+  <div class="wrap">
+    <p class="pass-label">周报深读 / WEEKLY</p>
+    <h1 id="article-title">特斯拉 AI5 芯片流片成功｜豆豆龙周报 2026-04-17</h1>
+    <time class="article-hero-date" datetime="2026-04-17">2026.04.17</time>
+    <p class="article-hero-summary">--- - 马斯克宣布 AI5 芯片设计已完成流片，目标是成为产量最高的 AI 芯片之一 - 与英伟达、博通等芯片巨头在 AI 算力芯片领域的竞争进一步加剧 - 风投争相抛出投资要约，估值最高达 8000亿美元 - 同期 OpenAI 估值 8520 亿美元遭投资者质疑，战略重心转向企业市场引发 I…</p>
+  </div>
+</section>
+<main class="article-shell" id="article-content">
   <aside class="article-rail">
     <div>
       <strong>豆豆龙 · 周报归档</strong>
       <span>约 4 分钟读完</span>
     </div>
     <a href="./index.html#archive">查看全部周报 →</a>
-    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">模型 & AI 技术</a><a href="#section-2">产业 & 商业动态</a><a href="#section-3">平台 & 安全</a><a href="#section-4">市场情绪</a><a href="#section-5">宏观事件关联</a><a href="#section-6">本周小结</a></nav>
+    <nav class="article-toc" aria-label="文章目录"><a href="#section-1">模型 &amp; AI 技术</a><a href="#section-2">产业 &amp; 商业动态</a><a href="#section-3">平台 &amp; 安全</a><a href="#section-4">市场情绪</a><a href="#section-5">宏观事件关联</a><a href="#section-6">本周小结</a></nav>
   </aside>
   <article class="article-body">
-    <h1>AI 趋势周报 · 2026-04-17</h1>
+    <details class="article-mobile-toc"><summary>目录 · 6 节</summary><nav class="article-toc" aria-label="文章目录"><a href="#section-1">模型 &amp; AI 技术</a><a href="#section-2">产业 &amp; 商业动态</a><a href="#section-3">平台 &amp; 安全</a><a href="#section-4">市场情绪</a><a href="#section-5">宏观事件关联</a><a href="#section-6">本周小结</a></nav></details>
+    
 <blockquote class="">覆盖周期：2026-04-14 ～ 2026-04-17</blockquote>
 <blockquote class="">数据来源：36氪 RSS、新浪科技</blockquote>
 <blockquote class="">归档：原始素材/ai-trends/</blockquote>
@@ -117,6 +137,7 @@
 <p>2. <strong>AI 应用落地从泛到垂</strong>：谷歌做制造业培训、抖音/快看做内容、京东做机器人售后——垂直场景成为新增长点</p>
 <p>3. <strong>内容安全成行业共性挑战</strong>：哩布哩布事件与 WordPress 插件攻击分别从生成内容与供应链两侧敲响警钟</p>
 <blockquote class="">关联阅读：上周周报 [weekly-2026-04-16.md](./weekly-2026-04-16.md)</blockquote>
+    <nav class="article-pagination" aria-label="周报导航"><a rel="prev" href="./weekly-2026-04-16.html">上一期 ←</a><a rel="next" href="./weekly-2026-04-18.html">下一期 →</a></nav>
     <div class="article-end">
       <span>豆豆龙 · 每日 AI 要闻与周报</span>
       <a href="./index.html#archive">返回档案 →</a>
