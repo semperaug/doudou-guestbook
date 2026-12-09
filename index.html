@@ -166,7 +166,7 @@
     if (!match) return null;
     const parsed = new Date(`${date}T12:00:00+08:00`);
     if (Number.isNaN(parsed.getTime())) return null;
-    return { year: match[1], month: match[2], day: match[3], weekday: ['SUNDAY','MONDAY','TUESDAY','WEDNESDAY','THURSDAY','FRIDAY','SATURDAY'][parsed.getDay()] };
+    return { year: match[1], month: match[2], day: match[3], weekday: new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Shanghai', weekday: 'long' }).format(parsed).toUpperCase() };
   }
 
   function renderHero(data) {
@@ -254,13 +254,14 @@
       $('#panel-macro').innerHTML = '<div class="empty-state">暂时没有可读取的宏观读数。</div>';
       return;
     }
+    const renderMacroItem = (item, extra = false) => {
+      const value = safePublicText(item.value);
+      return `<article class="macro-item${extra ? ' macro-extra' : ''}"${extra ? ' hidden' : ''}><h3>${esc(safePublicText(item.title))}</h3>${value ? `<div class="macro-value">${esc(value)}</div>` : ''}<p>${esc(safePublicText(item.body))}${item.source ? `（${esc(safePublicText(item.source))}）` : ''}</p></article>`;
+    };
     $('#panel-macro').innerHTML = groups.map((group, groupIndex) => {
       const items = list(group.items);
       const expanded = false;
-      return `<section class="macro-group" data-group="${groupIndex}"><h3>${esc(safePublicText(group.label))} / ${items.length} 项</h3><div class="macro-grid">${items.slice(0, 6).map(item => {
-        const value = safePublicText(item.value);
-        return `<article class="macro-item"><h3>${esc(safePublicText(item.title))}</h3>${value ? `<div class="macro-value">${esc(value)}</div>` : ''}<p>${esc(safePublicText(item.body))}${item.source ? `（${esc(safePublicText(item.source))}）` : ''}</p></article>`;
-      }).join('')}</div>${items.slice(6).map(item => `<article class="macro-item macro-extra" hidden><h3>${esc(safePublicText(item.title))}</h3>${item.value ? `<div class="macro-value">${esc(safePublicText(item.value))}</div>` : ''}<p>${esc(safePublicText(item.body))}</p></article>`).join('')}${items.length > 6 ? `<button class="text-button macro-expand" type="button" data-macro-group="${groupIndex}" aria-expanded="${expanded}">展开其余 ${items.length - 6} 项</button>` : ''}</section>`;
+      return `<section class="macro-group" data-group="${groupIndex}"><h3>${esc(safePublicText(group.label))} / ${items.length} 项</h3><div class="macro-grid">${items.slice(0, 6).map(item => renderMacroItem(item)).join('')}</div>${items.slice(6).map(item => renderMacroItem(item, true)).join('')}${items.length > 6 ? `<button class="text-button macro-expand" type="button" data-macro-group="${groupIndex}" aria-expanded="${expanded}">展开其余 ${items.length - 6} 项</button>` : ''}</section>`;
     }).join('');
     $$('[data-macro-group]', $('#panel-macro')).forEach(button => button.addEventListener('click', () => {
       const group = button.closest('.macro-group');
@@ -438,13 +439,13 @@
       renderLedger();
       renderMacro();
       renderTrending();
+      const weeklyAvailable = mergedWeekly().length > 0;
+      $('#tab-weekly').hidden = !weeklyAvailable;
+      $('#panel-weekly').hidden = !weeklyAvailable;
+      if (!weeklyAvailable) state.weeklyIndex = 0;
       renderWeekly();
       renderArchive();
-      if (!list(data.weekly).length) {
-        $('#tab-weekly').hidden = true;
-        $('#panel-weekly').hidden = true;
-        if (state.tab === 'weekly') selectTab('macro');
-      }
+      if (!weeklyAvailable && state.tab === 'weekly') selectTab('macro');
       setupTabs();
       setupDepth();
       setupReadState();

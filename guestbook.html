@@ -150,7 +150,9 @@
       const meta = element('div', 'guestbook-meta');
       meta.append(element('span', 'guestbook-name', name));
       const date = new Date(issue.created_at);
-      meta.append(element('time', '', Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString('zh-CN')));
+      const time = element('time', '', Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString('zh-CN'));
+      if (!Number.isNaN(date.getTime())) time.setAttribute('datetime', date.toISOString());
+      meta.append(time);
       if (issue.user && issue.user.login) meta.append(element('span', '', '@' + issue.user.login));
       const body = element('div', 'guestbook-body', (issue.body || '').split('\n').filter(line => !line.trimStart().startsWith('<!--')).join('\n').trim());
       content.append(meta, body);
