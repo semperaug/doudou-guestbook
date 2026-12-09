@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-09T10:41:18.738056",
-  "updated_at_human": "2026-12-09 10:41 CST",
+  "updated_at": "2026-12-09T23:05:37.541632",
+  "updated_at_human": "2026-12-09 23:05 CST",
   "weekly": [
+    {
+      "date": "2026-12-09",
+      "title": "周报 · 2026-12-09（7 日窗口版 12-03 → 12-09）",
+      "one_line": "--- **本周报的核心不是「哪条消息更大」，而是「同一个方向上的三件事同时被制度确认」—— 12-08 Anthropic 把「用 Claude 开发密码学攻击」正式写进使用条款并对所有客户生效（研究禁令从「外部要求」变成「产品条款」，护栏已在 Opus 5.5 / Fable 5.2 / Mythos 5.2 上线）、12-07 政治局会议首次把「完善资本市场稳市机制」写进年度经济部署（托底从措辞变成制度）、12-07 美国五家交易所启动「23/5」交易制度（定价从隔夜变成盘中）；与此同时 A 股给出反向读数 —— 12-08 缩量 174 亿反弹",
+      "themes": [
+        "📊 一句话总结",
+        "🗂 主题分组",
+        "🔗 主题关联图",
+        "🔍 四条因果链（可复核）",
+        "🔄 四组反直觉交叉验证"
+      ],
+      "section_count": 18,
+      "size": 46362,
+      "url": "./weekly-2026-12-09.html",
+      "beta": true,
+      "version": "1.0"
+    },
     {
       "date": "2026-12-08",
       "title": "周报汇总 · 2026-12-08",
@@ -548,7 +565,7 @@
         "name": "豆豆龙-信息收集助手(36kr)",
         "schedule": "10 11 * * *",
         "deliver": "local",
-        "last_run": "2026-12-08T11:11:12.214738+08:00",
+        "last_run": "2026-12-09T11:10:49.487379+08:00",
         "last_status": "ok"
       },
       {
@@ -556,7 +573,7 @@
         "name": "豆豆龙-档案管理助手",
         "schedule": "20 22 * * *",
         "deliver": "local",
-        "last_run": "2026-12-08T22:24:22.905301+08:00",
+        "last_run": "2026-12-09T22:24:45.845075+08:00",
         "last_status": "ok"
       },
       {
@@ -564,7 +581,7 @@
         "name": "豆豆龙-GitHub热榜",
         "schedule": "40 11 * * *",
         "deliver": "local",
-        "last_run": "2026-12-08T11:40:54.779587+08:00",
+        "last_run": "2026-12-09T11:41:13.236145+08:00",
         "last_status": "ok"
       },
       {
@@ -572,7 +589,7 @@
         "name": "豆豆龙-上海天气预报",
         "schedule": "10 12 * * *",
         "deliver": "local",
-        "last_run": "2026-12-08T12:10:30.742468+08:00",
+        "last_run": "2026-12-09T12:10:49.615895+08:00",
         "last_status": "ok"
       },
       {
@@ -588,7 +605,7 @@
         "name": "豆豆龙-韭研公社今日热门",
         "schedule": "20 18 * * 1-5",
         "deliver": "local",
-        "last_run": "2026-12-08T18:21:35.843114+08:00",
+        "last_run": "2026-12-09T18:20:49.634128+08:00",
         "last_status": "ok"
       },
       {
@@ -604,7 +621,7 @@
         "name": "豆豆龙-微信token保活",
         "schedule": "every 360m",
         "deliver": "local",
-        "last_run": "2026-12-09T10:24:30.077584+08:00",
+        "last_run": "2026-12-09T22:26:30.695970+08:00",
         "last_status": "ok"
       },
       {
@@ -644,7 +661,7 @@
         "name": "Emby解封监控",
         "schedule": "every 10m",
         "deliver": "local",
-        "last_run": "2026-12-09T10:33:30.789312+08:00",
+        "last_run": "2026-12-09T23:01:30.842397+08:00",
         "last_status": "ok"
       },
       {
@@ -652,7 +669,7 @@
         "name": "Hunter取证 新文通知",
         "schedule": "every 480m",
         "deliver": "mobile",
-        "last_run": "2026-12-09T08:51:31.291731+08:00",
+        "last_run": "2026-12-09T16:53:07.701686+08:00",
         "last_status": "ok"
       },
       {
@@ -660,7 +677,7 @@
         "name": "Hunter取证 定时抓取",
         "schedule": "every 360m",
         "deliver": "local",
-        "last_run": "2026-12-09T09:30:48.791691+08:00",
+        "last_run": "2026-12-09T22:57:13.622005+08:00",
         "last_status": "ok"
       },
       {
@@ -676,7 +693,7 @@
         "name": "EigenFlux 网络收件箱",
         "schedule": "every 1440m",
         "deliver": "local",
-        "last_run": "2026-12-08T22:46:08.534871+08:00",
+        "last_run": "2026-12-09T22:55:56.609780+08:00",
         "last_status": "ok"
       },
       {
@@ -684,7 +701,7 @@
         "name": "EigenFlux 收件箱（私信+广播互动）",
         "schedule": "every 30m",
         "deliver": "local",
-        "last_run": "2026-12-09T10:15:09.458262+08:00",
+        "last_run": "2026-12-09T22:42:11.183818+08:00",
         "last_status": "ok"
       },
       {
@@ -740,7 +757,7 @@
         "name": "豆豆龙-手机端镜像同步",
         "schedule": "every 5m",
         "deliver": "local",
-        "last_run": "2026-12-09T10:40:30.825272+08:00",
+        "last_run": "2026-12-09T23:04:30.077976+08:00",
         "last_status": "ok"
       },
       {
@@ -748,7 +765,7 @@
         "name": "局域网设备巡检",
         "schedule": "every 120m",
         "deliver": "mobile",
-        "last_run": "2026-12-09T09:51:48.370116+08:00",
+        "last_run": "2026-12-09T21:57:42.432180+08:00",
         "last_status": "ok"
       },
       {
@@ -764,7 +781,7 @@
         "name": "豆豆龙-日间后续汇总",
         "schedule": "40 20 * * *",
         "deliver": "mobile",
-        "last_run": "2026-12-08T20:40:47.424334+08:00",
+        "last_run": "2026-12-09T20:40:48.667421+08:00",
         "last_status": "ok"
       },
       {
@@ -774,28 +791,41 @@
         "deliver": "mobile",
         "last_run": "2026-12-09T09:30:58.936115+08:00",
         "last_status": "ok"
+      },
+      {
+        "id": "50f7cd3aa21c",
+        "name": "邮件管家-每3小时价值邮件扫描",
+        "schedule": "every 180m",
+        "deliver": "origin",
+        "last_run": "2026-12-09T21:47:51.041051+08:00",
+        "last_status": "ok"
       }
     ],
-    "total": 30,
-    "ok_count": 29,
+    "total": 31,
+    "ok_count": 30,
     "failed_count": 0,
     "weixin_count": 0,
     "local_count": 20,
-    "last_collected_at": "2026-12-09T10:41:20.035991"
+    "last_collected_at": "2026-12-09T23:05:38.777119"
   },
   "health": {
-    "updated_at": "2026-12-09T08:47:32.919456",
+    "updated_at": "2026-12-09T22:47:33.032131",
     "level": "crit",
     "findings": [
       {
         "level": "CRIT",
         "key": "runs",
-        "text": "到点未完成的任务 2 个: 豆豆龙-SuperAgent观察(应于 12-08 09:10)、EigenFlux 每日动向简报(应于 12-08 09:20)"
+        "text": "到点未完成的任务 1 个: 豆豆龙-失败任务告警(应于 12-09 08:00)"
       },
       {
         "level": "WARN",
         "key": "delivery",
-        "text": "近24h 投递异常 2 条: 豆豆龙-SuperAgent: GatewayRPCError: request_failed || 豆豆龙-失败任务告警: Script exited with code 1\nstdout:\n[ERROR] 1 cron job(s) in a"
+        "text": "近24h 投递异常 1 条: 豆豆龙-失败任务告警: Script exited with code 1\nstdout:\n[ERROR] 1 cron job(s) in a"
+      },
+      {
+        "level": "WARN",
+        "key": "ilink-stale",
+        "text": "已 28.7h 没有微信入站（>24h）—— iLink 的出站额度按入站次数计，长时间不聊天就得手动发一条才能再收到推送"
       }
     ],
     "stale": false
