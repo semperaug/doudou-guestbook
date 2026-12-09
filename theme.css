@@ -1,4 +1,4 @@
-/* 豆豆龙 · 三遍简报 beta5.1
+/* 豆豆龙 · 三遍简报 beta5.2
    首页、周报、关于与留言共用。仅使用系统字体与实线色块。 */
 
 :root {
@@ -347,7 +347,7 @@ button, summary { touch-action: manipulation; }
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
-.next, .text-link {
+.next, .text-link, .watch {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -358,7 +358,8 @@ button, summary { touch-action: manipulation; }
   text-decoration: none;
   white-space: nowrap;
 }
-.next:hover, .text-link:hover { background: var(--ink); color: var(--acid); padding-inline: 0.625rem; }
+.next:hover, .text-link:hover, .watch:hover { background: var(--ink); color: var(--acid); padding-inline: 0.625rem; }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.75rem 1.5rem; }
 
 .pass-two {
   padding: clamp(3rem, 5vw, 5rem) var(--gutter);
@@ -714,6 +715,7 @@ button, summary { touch-action: manipulation; }
   .hero-stage { display: block; }
   .hero-mascot { display: none; }
   .pass-one-foot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .hero-actions { justify-content: flex-start; }
   .counts { gap: 0.625rem 1.125rem; font-size: 0.6875rem; }
   .counts b, .counts strong { font-size: 1.25rem; }
   .next { justify-self: start; }
