@@ -37,9 +37,61 @@
 </style>
 </head>
 <body>
+<svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="body-mint" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#79CBA9"/>
+      <stop offset="1" stop-color="#5BB892"/>
+    </linearGradient>
+    <linearGradient id="face-mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E9"/>
+      <stop offset="1" stop-color="#FFF8E9" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="shadow-mint" x="-40%" y="-40%" width="180%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <symbol id="mint-mascot" viewBox="0 0 1024 1024">
+    <ellipse cx="512" cy="866" rx="258" ry="38" fill="#193F39" opacity="0.16" filter="url(#shadow-mint)"/>
+    <g transform="rotate(0.0 728 656)"><g transform="translate(0 -5) rotate(0.0 512 650)">
+      <path d="M728 656 C850 646 896 706 862 766 C842 803 792 806 770 782 C751 761 769 739 792 744 C816 749 818 772 801 780" fill="none" stroke="#193F39" stroke-width="54" stroke-linecap="round"/>
+      <path d="M728 656 C850 646 896 706 862 766 C842 803 792 806 770 782 C751 761 769 739 792 744 C816 749 818 772 801 780" fill="none" stroke="url(#body-mint)" stroke-width="38" stroke-linecap="round"/>
+      <path d="M849 714 L886 680 L884 735 Z" fill="#FFB35C" stroke="#193F39" stroke-width="10" stroke-linejoin="round"/>
+    </g>
+    <rect x="190" y="524" width="94" height="176" rx="47" fill="#193F39"/>
+    <rect x="200" y="532" width="74" height="156" rx="37" fill="url(#body-mint)"/>
+    <rect x="740" y="524" width="94" height="176" rx="47" fill="#193F39"/>
+    <rect x="750" y="532" width="74" height="156" rx="37" fill="url(#body-mint)"/>
+    <rect x="332" y="782" width="154" height="82" rx="34" fill="#193F39"/>
+    <rect x="342" y="790" width="134" height="62" rx="27" fill="#5BB892"/>
+    <rect x="538" y="782" width="154" height="82" rx="34" fill="#193F39"/>
+    <rect x="548" y="790" width="134" height="62" rx="27" fill="#5BB892"/>
+    <path d="M374 830 H444 M580 830 H650" stroke="#FFF8E9" stroke-width="10" stroke-linecap="round" opacity="0.72"/>
+    <path d="M366 307 C334 262 326 214 350 180 C378 211 395 252 396 294" fill="#FFB35C" stroke="#193F39" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M658 307 C690 262 698 214 674 180 C646 211 629 252 628 294" fill="#FFB35C" stroke="#193F39" stroke-width="14" stroke-linejoin="round"/>
+    <rect x="246" y="278" width="532" height="532" rx="168" fill="#193F39"/>
+    <rect x="262" y="294" width="500" height="500" rx="154" fill="url(#body-mint)"/>
+    <path d="M326 352 C386 318 470 306 534 310" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" opacity="0.24"/>
+    <circle cx="259" cy="545" r="20" fill="#FFB35C" stroke="#193F39" stroke-width="10"/>
+    <circle cx="765" cy="545" r="20" fill="#FFB35C" stroke="#193F39" stroke-width="10"/>
+    <rect x="310" y="358" width="404" height="286" rx="94" fill="#193F39" opacity="0.9"/>
+    <rect x="322" y="370" width="380" height="262" rx="82" fill="url(#face-mint)"/>
+    <rect x="394" y="438" width="54" height="82" rx="27" fill="#193F39"/>
+    <rect x="576" y="438" width="54" height="82" rx="27" fill="#193F39"/>
+    <circle cx="410" cy="459" r="10" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="592" cy="459" r="10" fill="#FFFFFF" opacity="0.92"/>
+    <ellipse cx="366" cy="548" rx="30" ry="17" fill="#F39A83" opacity="0.72"/>
+    <ellipse cx="658" cy="548" rx="30" ry="17" fill="#F39A83" opacity="0.72"/>
+    <path d="M470 542 C488 568 536 568 554 542" fill="none" stroke="#193F39" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="512" cy="706" r="38" fill="#193F39"/>
+    <circle cx="512" cy="706" r="25" fill="#FFB35C"/>
+    <path d="M500 708 C509 695 522 695 528 704 C522 714 509 718 500 708 Z" fill="#193F39"/>
+    </g>
+  </symbol>
+</svg>
 <a class="skip-link" href="#headline">跳到今日结论</a>
 <header class="masthead">
-  <a class="brand" href="#pass-1" aria-label="豆豆龙，回到第一遍"><strong>豆豆龙</strong><span>DAILY<br>BRIEFING</span></a>
+  <a class="brand" href="#pass-1" aria-label="豆豆龙，回到第一遍"><svg class="brand-avatar" viewBox="0 0 1024 1024" aria-hidden="true"><use href="#mint-mascot"/></svg><strong>豆豆龙</strong><span>DAILY<br>BRIEFING</span></a>
   <div class="issue">
     <div class="issue-time"><b id="issue-date">正在取回今日简报</b><span id="issue-updated">数据加载中</span></div>
     <button class="read-state" id="read-state" type="button" aria-pressed="false" disabled>标记今日已读</button>
@@ -63,9 +115,12 @@
         <div class="pass-label" id="hero-label">第一遍 / 结论<strong>今天只带走这一句</strong></div>
         <div class="dateline"><span id="hero-date">--.--</span><small id="hero-weekday">正在读取日期</small></div>
       </div>
-      <div class="hero-copy">
-        <h1 id="headline" tabindex="-1">正在取回今天的结论…</h1>
-        <p class="hero-summary" id="hero-summary" hidden></p>
+      <div class="hero-stage">
+        <div class="hero-copy">
+          <h1 id="headline" tabindex="-1">正在取回今天的结论…</h1>
+          <p class="hero-summary" id="hero-summary" hidden></p>
+        </div>
+        <svg class="hero-mascot" viewBox="0 0 1024 1024" aria-hidden="true"><use href="#mint-mascot"/></svg>
       </div>
       <div class="pass-one-foot">
         <div class="counts" id="counts" aria-label="当前数据包内容数量"></div>

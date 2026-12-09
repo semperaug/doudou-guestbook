@@ -1,4 +1,4 @@
-/* 豆豆龙 · 三遍简报 beta5.0
+/* 豆豆龙 · 三遍简报 beta5.1
    首页、周报、关于与留言共用。仅使用系统字体与实线色块。 */
 
 :root {
@@ -40,6 +40,7 @@ body {
   overflow-wrap: break-word;
 }
 body, main, section, article, aside, header, footer, div, p, ul, ol, li, form { min-width: 0; }
+.svg-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 h1, h2, h3, h4, p, ul, ol, figure, blockquote { margin-top: 0; }
 h1, h2, h3, h4 {
   font-family: var(--display);
@@ -127,6 +128,14 @@ button, summary { touch-action: manipulation; }
   text-decoration: none;
 }
 .brand:hover { background: var(--acid); }
+.brand-avatar {
+  flex: 0 0 auto;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid var(--ink);
+  border-radius: 0.75rem;
+  background: var(--paper);
+}
 .brand strong {
   font-size: 1.5rem;
   font-weight: 900;
@@ -309,6 +318,20 @@ button, summary { touch-action: manipulation; }
   line-height: 1.13;
   letter-spacing: -0.05em;
   overflow-wrap: anywhere;
+}
+.hero-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: center;
+  width: 100%;
+}
+.hero-mascot {
+  width: clamp(11rem, 21vw, 20rem);
+  height: auto;
+  justify-self: end;
+  pointer-events: none;
+  user-select: none;
 }
 .pass-one-foot {
   align-items: end;
@@ -671,6 +694,7 @@ button, summary { touch-action: manipulation; }
   .masthead { flex-wrap: wrap; min-height: 4rem; }
   .brand { flex: 1 1 auto; padding: 0.75rem 1.125rem; border-inline-end: 0; border-bottom: 1px solid var(--ink); }
   .brand strong { font-size: 1.375rem; }
+  .brand-avatar { width: 2.5rem; height: 2.5rem; border-radius: 0.625rem; }
   .brand span, .brand small { font-size: 0.6875rem; }
   .issue { flex: 1 1 100%; justify-content: space-between; gap: 0.75rem; padding: 0.375rem 1.125rem; }
   .issue-time { font-size: 0.6875rem; }
@@ -687,6 +711,8 @@ button, summary { touch-action: manipulation; }
   .dateline { font-size: clamp(3rem, 15vw, 4.25rem); }
   .dateline small { margin-top: 0.5rem; font-size: 0.625rem; }
   .pass-one h1 { font-size: clamp(2rem, 9.6vw, 2.625rem); line-height: 1.18; }
+  .hero-stage { display: block; }
+  .hero-mascot { display: none; }
   .pass-one-foot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .counts { gap: 0.625rem 1.125rem; font-size: 0.6875rem; }
   .counts b, .counts strong { font-size: 1.25rem; }
