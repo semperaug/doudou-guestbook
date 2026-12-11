@@ -29,10 +29,26 @@
   .utility-links a { font-size: 0.875rem; font-weight: 700; }
   .error-state { max-width: 60ch; }
   .evidence-tab[aria-selected="true"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: -0.45rem; }
+  .showcase-wall { margin-top: 4rem; padding-top: 2rem; border-top: 2px solid var(--ink); }
+  .showcase-head { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin-bottom: 1.25rem; }
+  .showcase-head h2 { margin: 0; }
+  .showcase-head p { max-width: 34ch; margin: 0; color: var(--muted); font-size: .875rem; }
+  .showcase-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); border-left: 1px solid var(--ink); }
+  .showcase-item { display: flex; flex-direction: column; min-height: 100%; border-right: 1px solid var(--ink); border-bottom: 1px solid var(--ink); text-decoration: none; }
+  .showcase-item:hover { background: var(--acid); }
+  .showcase-item:hover .showcase-copy span { color: var(--ink); }
+  .showcase-item img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--ink); filter: saturate(.92); }
+  .showcase-copy { display: flex; flex: 1; flex-direction: column; justify-content: space-between; gap: 1rem; padding: 1rem; }
+  .showcase-copy strong { font-size: 1.0625rem; line-height: 1.35; }
+  .showcase-copy span { font-family: var(--mono); font-size: .72rem; color: var(--muted); letter-spacing: .03em; }
+  @media (max-width: 60rem) { .showcase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 43.75rem) {
     .hero-summary { font-size: 0.9375rem; }
     .archive-list { max-height: 13rem; }
     .evidence-tab[aria-selected="true"] { text-underline-offset: -0.3rem; }
+    .showcase-head { display: block; }
+    .showcase-head p { margin-top: .75rem; }
+    .showcase-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -172,11 +188,45 @@
       <div class="utility-links" aria-label="站点入口">
         <a href="./about.html">关于豆豆龙</a>
         <a href="./guestbook.html">留下一条留言</a>
+        <a href="https://37373399.xyz/showcase/">模型与视频</a>
         <a href="./data.json" target="_blank" rel="noopener">查看原始数据</a>
       </div>
     </section>
+
+    <section class="showcase-wall" id="showcase" aria-labelledby="showcase-title">
+      <div class="showcase-head">
+        <h2 id="showcase-title">模型与视频</h2>
+        <p>做过的 3D 模型、互动页面与科普视频，按作品收录。</p>
+      </div>
+      <div class="showcase-grid">
+        <a class="showcase-item" href="https://37373399.xyz/showcase/index.html#dyson-sphere">
+          <img src="https://37373399.xyz/showcase/dyson-sphere/poster.png" alt="戴森球 3D 动画画面" loading="lazy" width="1280" height="720">
+          <span class="showcase-copy"><strong>戴森球：把恒星包起来</strong><span>3D / 03:52</span></span>
+        </a>
+        <a class="showcase-item" href="https://37373399.xyz/showcase/index.html#passive-speaker">
+          <img src="https://37373399.xyz/showcase/passive-speaker/poster.png" alt="无源音响系统 3D 剖面画面" loading="lazy" width="1280" height="720">
+          <span class="showcase-copy"><strong>无源音响系统工作原理</strong><span>3D / 02:53</span></span>
+        </a>
+        <a class="showcase-item" href="https://37373399.xyz/showcase/index.html#tlr-camera">
+          <img src="https://37373399.xyz/showcase/tlr-camera/poster.png" alt="双反相机 3D 剖面画面" loading="lazy" width="1280" height="720">
+          <span class="showcase-copy"><strong>双反相机为什么有两个“眼睛”</strong><span>3D / 03:03</span></span>
+        </a>
+        <a class="showcase-item" href="https://37373399.xyz/showcase/index.html#ai-datacenter">
+          <img src="https://37373399.xyz/showcase/ai-datacenter/poster.png" alt="AI 算力中心动态模型画面" loading="lazy" width="1280" height="720">
+          <span class="showcase-copy"><strong>AI 算力中心是怎么工作的</strong><span>互动 / 03:08</span></span>
+        </a>
+        <a class="showcase-item" href="https://37373399.xyz/showcase/index.html#zipper">
+          <img src="https://37373399.xyz/showcase/zipper/poster.png" alt="拉链结构动效画面" loading="lazy" width="1280" height="720">
+          <span class="showcase-copy"><strong>拉链为什么一拉就合</strong><span>互动 / 00:30</span></span>
+        </a>
+        <a class="showcase-item" href="https://37373399.xyz/showcase/index.html#window-corner">
+          <img src="https://37373399.xyz/showcase/window-corner/poster.png" alt="飞机窗户应力动画画面" loading="lazy" width="1280" height="720">
+          <span class="showcase-copy"><strong>飞机窗户为什么是圆角的</strong><span>互动 / 00:20</span></span>
+        </a>
+      </div>
+    </section>
     <footer class="site-footer">
-      <div class="wrap"><span>豆豆龙 · 每日情报宣读 / 结论 → 事实 → 口径</span><div class="footer-links"><a href="./about.html">关于</a><a href="./guestbook.html">留言</a><a href="#pass-1">回到第一遍</a></div></div>
+      <div class="wrap"><span>豆豆龙 · 每日情报宣读 / 结论 → 事实 → 口径</span><div class="footer-links"><a href="./about.html">关于</a><a href="./guestbook.html">留言</a><a href="https://37373399.xyz/showcase/">模型与视频</a><a href="#pass-1">回到第一遍</a></div></div>
     </footer>
   </main>
 </div>
