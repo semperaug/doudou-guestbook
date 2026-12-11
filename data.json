@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T00:14:25.041728",
-  "updated_at_human": "2026-12-12 00:14 CST",
+  "updated_at": "2026-12-12T00:57:01.167468",
+  "updated_at_human": "2026-12-12 00:57 CST",
   "weekly": [
     {
       "date": "2026-12-11",
@@ -815,8 +815,8 @@
         "name": "豆豆龙-微信token保活",
         "schedule": "every 360m",
         "deliver": "local",
-        "last_run": "2026-12-11T22:34:31.212198+08:00",
-        "last_status": "error:"
+        "last_run": "2026-12-12T00:39:46.796710+08:00",
+        "last_status": "ok"
       },
       {
         "id": "edeedc6bbb9e",
@@ -855,7 +855,7 @@
         "name": "Emby解封监控",
         "schedule": "every 10m",
         "deliver": "local",
-        "last_run": "2026-12-12T00:09:32.432041+08:00",
+        "last_run": "2026-12-12T00:53:31.432582+08:00",
         "last_status": "ok"
       },
       {
@@ -895,7 +895,7 @@
         "name": "EigenFlux 收件箱（私信+广播互动）",
         "schedule": "every 30m",
         "deliver": "local",
-        "last_run": "2026-12-11T23:32:25.600941+08:00",
+        "last_run": "2026-12-12T00:50:10.433362+08:00",
         "last_status": "ok"
       },
       {
@@ -919,8 +919,8 @@
         "name": "豆豆龙-失败任务告警",
         "schedule": "0 8 * * *",
         "deliver": "mobile",
-        "last_run": "2026-12-11T08:00:31.301064+08:00",
-        "last_status": "error:"
+        "last_run": "2026-12-12T00:40:15.762857+08:00",
+        "last_status": "ok"
       },
       {
         "id": "933138715f2d",
@@ -951,7 +951,7 @@
         "name": "豆豆龙-手机端镜像同步",
         "schedule": "every 5m",
         "deliver": "local",
-        "last_run": "2026-12-12T00:10:31.355604+08:00",
+        "last_run": "2026-12-12T00:52:31.075973+08:00",
         "last_status": "ok"
       },
       {
@@ -959,16 +959,16 @@
         "name": "局域网设备巡检",
         "schedule": "every 120m",
         "deliver": "mobile",
-        "last_run": "2026-12-11T22:24:56.420211+08:00",
-        "last_status": "error:"
+        "last_run": "2026-12-12T00:25:55.549984+08:00",
+        "last_status": "ok"
       },
       {
         "id": "82560eb04567",
         "name": "豆豆龙-博客SEO关键词刷新",
         "schedule": "30 23 * * *",
         "deliver": "local",
-        "last_run": "2026-12-11T23:30:31.034523+08:00",
-        "last_status": "error:"
+        "last_run": "2026-12-12T00:39:57.602226+08:00",
+        "last_status": "ok"
       },
       {
         "id": "5f0bc16a3dce",
@@ -1021,7 +1021,7 @@
         "name": "豆豆龙-Lucky健康巡检",
         "schedule": "15 */2 * * *",
         "deliver": "local",
-        "last_run": "2026-12-11T22:15:31.508938+08:00",
+        "last_run": "2026-12-12T00:15:31.950659+08:00",
         "last_status": "ok"
       },
       {
@@ -1045,7 +1045,7 @@
         "name": "打印机可达性监测",
         "schedule": "every 15m",
         "deliver": "origin",
-        "last_run": "2026-12-11T23:58:40.726527+08:00",
+        "last_run": "2026-12-12T00:46:40.383872+08:00",
         "last_status": "ok"
       },
       {
@@ -1056,30 +1056,20 @@
       }
     ],
     "total": 39,
-    "ok_count": 33,
+    "ok_count": 37,
     "failed_count": 0,
     "weixin_count": 0,
     "local_count": 24,
-    "last_collected_at": "2026-12-12T00:14:26.877315"
+    "last_collected_at": "2026-12-12T00:57:02.567424"
   },
   "health": {
-    "updated_at": "2026-12-11T22:47:35.780537",
-    "level": "crit",
+    "updated_at": "2026-12-12T00:47:31.308484",
+    "level": "warn",
     "findings": [
-      {
-        "level": "CRIT",
-        "key": "runs",
-        "text": "到点未完成的任务 3 个: 豆豆龙-失败任务告警(应于 12-11 08:00)、豆豆龙-博客SEO关键词刷新(应于 12-10 23:30)、豆豆龙-AI晚报日更(应于 12-10 23:40)"
-      },
-      {
-        "level": "WARN",
-        "key": "delivery",
-        "text": "近24h 投递异常 6 条: 豆豆龙-微信token保活: Script exited with code 1\nstderr:\nTraceback (most recent cal || EigenFlux 网络收件: RuntimeError: Hermes can't reach the model provider. You may || 豆豆龙-失败任务告警: Script exited with code 1\nstdout:\n[ERROR] 4 cron job(s) in a"
-      },
       {
         "level": "WARN",
         "key": "ilink-stale",
-        "text": "已 29.2h 没有微信入站（>24h）—— iLink 的出站额度按入站次数计，长时间不聊天就得手动发一条才能再收到推送"
+        "text": "已 31.2h 没有微信入站（>24h）—— iLink 的出站额度按入站次数计，长时间不聊天就得手动发一条才能再收到推送"
       }
     ],
     "stale": false
